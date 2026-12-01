@@ -4,6 +4,13 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Tue Dec 1, 2026 — 2 new roles (1 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Strong** | [Sr Data Scientist](https://job-boards.greenhouse.io/public/jobs/8220093003) | Public<br><sub>Multi-asset retail investing platform (stocks, bonds, options, crypto)</sub> | Series D-2, $414M<br><sub>Accel, Greycroft, Tiger Global</sub> | Based in NYC (days not stated) | Nov 30 | $160K–$190K | Churn, conversion and LTV models, incrementality holdouts, DiD and A/B testing, with scores synced to Braze. This closely matches the PrizePicks LTV/churn and experimentation work he built. **Gap:** later-stage (Series D) |
+| 2 | Good | [Data Scientist](https://job-boards.greenhouse.io/edo/jobs/5312019007) | Edo<br><sub>TV advertising analytics and outcome measurement platform</sub> | Series B, ~$92M total ($12M Series A 2018, $80M Series B Apr 2022)<br><sub>Shamrock Capital, Breyer Capital, Vista Equity Partners</sub> | Hybrid, 2 days/wk in any EDO office | Nov 30 | $120K–$150K | Measuring how TV ads change consumer behavior with GBMs, bias adjustment and lift modeling overlaps with his marketing-measurement, LightGBM and causal-inference work at PrizePicks. **Gap:** B2B ad-measurement; lower salary band |
+
 ## Thu Nov 26, 2026 — no new roles
 
 ## Sat Nov 21, 2026 — no new roles

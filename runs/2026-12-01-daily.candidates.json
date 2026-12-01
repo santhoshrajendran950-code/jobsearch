@@ -1,0 +1,68 @@
+[
+ {
+  "id": "5fcd6d990c",
+  "key": "Edo|Data Scientist|https://job-boards.greenhouse.io/edo/jobs/5312019007",
+  "track": "ds",
+  "company": "Edo",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "~$92M total ($12M Series A 2018, $80M Series B Apr 2022)",
+   "investors": [
+    "Shamrock Capital",
+    "Breyer Capital",
+    "Vista Equity Partners"
+   ],
+   "what": "TV advertising analytics and outcome measurement platform",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 1,
+  "title": "Data Scientist",
+  "url": "https://job-boards.greenhouse.io/edo/jobs/5312019007",
+  "locations": [
+   "Los Angeles; New York; San Francisco",
+   "LA",
+   "NY",
+   "SF"
+  ],
+  "workplace": "",
+  "posted_at": "2026-11-30T14:49:18-05:00",
+  "salary": "$120K–$150K",
+  "department": "Data Science ",
+  "degree_mention": false,
+  "description": "Who We Are\n EDO is the TV outcomes company — a leading platform measuring Convergent TV advertising. Combining real-time engagement signals with world-class decision science, EDO maximizes creative and media performance for modern marketers at leading brands, TV networks, entertainment studios, and ad agencies. EDO’s investment-grade data align advertising investments to business results – with detailed competitive, category, historical, and predictive intelligence.\n EDO is headquartered in Los Angeles and New York City. We also have an office space in San Francisco.\n We recognize the benefits of hybrid working and want to create the best balance to ensure we can continue working together effectively. For this role, we have a hybrid work policy of 2 days a week in any EDO office. \n The Role\n Data Scientists at EDO drive EDO's modeling and analytical methodology to measure the effect that television and streaming ads have on consumer behaviors, primarily consumers' online search and website visits.\n What You Will Do\n Enhance EDO's AdEngage platform that measures the effectiveness of linear and streaming TV ads, and enable it to process new types of data and serve new client needs.\n Test out new methods for modeling ad effectiveness on trillion-event data sets spanning millions of households for several years.\n Develop reusable tools and building blocks for connecting data sets.\n Build, diagnose, and tune models, then automate the modeling and diagnostics.\n Work on a small team and take ownership of high impact projects.\n What We Are Looking For\n 3+ years professional experience doing hands-on analysis and writing clean, reusable code in Python.\n Interpersonal and communication skills to work effectively on a distributed team.\n Experience building and tuning XGBoost (or similar GBM) models, and with cross-validation techniques, and familiarity with a handful of other modeling tools.\n Experience with git and exposure to unit testing concepts.\n Understanding of biased data and adjustment methods including weighting and resampling.\n Proficiency with analytic queries in SQL and relational databases (we primarily use Snowflake), with experience interfacing directly with databases from Python (we leverage SQLAlchemy Core heavily).\n Experience we can help you develop\n Building models of sales lift, running controlled experiments, modeling marketing effectiveness.\n Familiarity with panel datasets, especially ones with missing data and attrition.\n Development and test pipelines, continuous integration.\n Development of feature engineering pipelines and DBT.\n Implementing or auditing policy compliance in data pipelines and workflows.\n EDO offers engineering teams a full suite of GenAI tools to assist in developing their work, and resources to best enable use of these tools, as desired.\n Compensation and Benefits EDO offers a competitive compensation package. Components of compensation include:\n Mid-stage equity and competitive salary\n Flexible Time Off\n Medical, dental and vision coverage: EDO provides full coverage for individual medical plans and partial coverage for dependent or family plans.\n 401(k) plan, FSA, HSA\n Commuter Benefits\n When in an office, employee meals, snacks, and more\n In compliance with New York and California Pay Transparency Law, the salary range for this position is $120,000- $150,000 annually plus equity. We note the salary information as a general guideline only, as actual compensation may vary from posting. We will consid",
+  "already_in_pipeline": false
+ },
+ {
+  "id": "39084b84c4",
+  "key": "Public|Sr Data Scientist|https://job-boards.greenhouse.io/public/jobs/8220093003",
+  "track": "ds",
+  "company": "Public",
+  "company_meta": {
+   "stage": "Series D-2",
+   "raised": "$414M",
+   "investors": [
+    "Accel",
+    "Greycroft",
+    "Tiger Global"
+   ],
+   "what": "Multi-asset retail investing platform (stocks, bonds, options, crypto)",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 3,
+  "title": "Sr Data Scientist",
+  "url": "https://job-boards.greenhouse.io/public/jobs/8220093003",
+  "locations": [
+   "New York, New York",
+   "New York City"
+  ],
+  "workplace": "",
+  "posted_at": "2026-11-30T18:31:51-05:00",
+  "salary": "$160K–$190K",
+  "department": "Data",
+  "degree_mention": false,
+  "description": "About Us\n Public is the world’s first agentic brokerage, combining a comprehensive multi-asset investing experience with all the advantages of AI Agents.\n Members can invest in stocks, options, bonds, crypto, and event contracts, and manage a variety of accounts including their personal brokerage, margin, retirement accounts, and business accounts—all in the same place.\n Since 2019, Public has raised $400 million. Investors include Accel, Tiger Global, Will Smith's Dreamers VC, The Chainsmokers' Mantis VC, as well as renowned figures in business and culture, like Maria Sharapova, Tony Hawk, and NYU Stern professor Scott Galloway.\n About the Role\n As a Senior Data Scientist on Public's data team, you will help Public use data to drive product, marketing, and operational decisions. You'll build models that predict churn, conversion, and customer lifetime value, measure what our marketing and product launches actually drive, and help build a culture of testing. Working closely with product, marketing, finance, and brokerage ops, your work will directly shape how Public grows.\n This role is based in New York City and reports directly to the Director of Data.\n What You'll Do\n Build and maintain predictive models for churn, conversion, and funding behavior, and turn their outputs into actions for product and lifecycle marketing\n Develop customer lifetime value (LTV) models that guide acquisition spend, payback targets, and retention investment\n Segment customers by behavior and value to inform targeting, personalization, and product strategy\n Measure incrementality — how many customers a campaign actually added versus those who would have come anyway — using holdouts and lift tests\n Measure the impact of product launches and campaigns where randomized tests aren't practical, using regression, difference-in-differences, and other causal inference methods\n Design and analyze A/B tests when we run them, and help build our experimentation tooling (Braze cohorts, LaunchDarkly) so we can test more over time\n Monitor model performance over time and document assumptions so results stay trustworthy\n Work with analytics engineering to land model outputs in Snowflake and Omni, and sync scores to Braze for targeting\n Communicate results in clear written readouts that non-technical partners can act on\n Who You Are\n 3–5 years of experience in data science or product analytics, preferably in fintech, brokerage, or consumer tech\n Experience building and validating predictive models such as churn, conversion, propensity, or LTV, using regression and tree-based methods (e.g. gradient boosting)\n Experience with marketing measurement: attribution, incrementality testing, or marketing mix modeling\n Strong foundation in applied statistics: hypothesis testing, linear and logistic regression, and causal inference methods such as difference-in-differences\n Working knowledge of A/B test design and analysis, including power and sample sizing\n Strong SQL and Python (pandas, statsmodels, scikit-learn); experience with a cloud warehouse such as Snowflake\n Hands-on experience using AI coding tools such as Claude Code or Cursor in your data work, such as writing analyses, building models, and speeding up exploration\n Clear communicator who can explain statistical results and trade-offs to non-technical partners, in writing and in person\n Quick learner with an investigative mindset who can grasp the key drivers behind company metrics\n Bonus Points\n Interest in personal finan",
+  "already_in_pipeline": false
+ }
+]
