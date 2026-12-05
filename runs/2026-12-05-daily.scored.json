@@ -1,0 +1,44 @@
+[
+ {
+  "id": "b85b825e6e",
+  "key": "Avoca|Forward Deployed Product Engineer|https://jobs.ashbyhq.com/avoca/0fc22fe4-6b8c-4c93-9b3f-fa3738054601",
+  "track": "ai",
+  "company": "Avoca",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$125M+ total",
+   "investors": [
+    "Meritech Capital (Series B co-lead)",
+    "General Catalyst (Series B co-lead)",
+    "Kleiner Perkins (Series A lead)"
+   ],
+   "what": "AI voice agents for home-services businesses; engineering openings seen, but no explicit DS or ML role.",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Product Engineer",
+  "url": "https://jobs.ashbyhq.com/avoca/0fc22fe4-6b8c-4c93-9b3f-fa3738054601",
+  "locations": [
+   "New York HQ "
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2025-11-17T17:09:23.649000+00:00",
+  "salary": "$160K - $300K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "ABOUT AVOCA\n\nAvoca is transforming how home service companies engage with their customers. Our AI-powered conversational agents handle every high-value inbound call, from booking jobs, qualifying leads, and driving higher revenue, all at a speed and consistency unmatched by human call centers.\n\nWe're a Series B startup backed by Kleiner Perkins, Meritech Capital, General Catalyst, and other top-tier investors, with $125M raised and a $1B valuation. We grew 10x in 2025 and have scaled to 170+ employees in under two years across our NYC headquarters and Santa Barbara office.\n\nIn a $1T+ market where 85% of missed calls go to competitors, we're building the category-defining platform for AI-driven customer engagement, serving the largest brands in home services. With high-energy, in-office teams in both locations, every hire here has an immediate and visible impact.\n\n\n\n\nABOUT THE ROLE\n\nAs a Forward Deployed Product Engineer, you'll embed directly with the largest brands in home services — learning how their businesses actually run, then designing and shipping the AI systems that run their front lines. This isn't a solutions role where you hand off specs and stop coding: you own the build end-to-end, from the first customer conversation to a live deployment handling real call volume. And because you have the deepest view of what customers actually encounter, what you learn in the field feeds directly into our core product roadmap.\n\n\n\nRecent recognition:\n\n - How a chance encounter in Texas sparked a $1 billion Kleiner Perkins-backed AI startup | Fortune (2026) https://fortune.com/2026/04/27/avoca-ai-agents-missed-calls-hvac-plumbing-roofing-kleiner-perkins-chen-shrivastava-braswell/\n\n - Should you join: Avoca | Next Play (2026) https://nextplayso.substack.com/p/should-you-join-avoca\n\n - Brody Pennell Partners with Avoca to Take On the Full Customer Experience | Yahoo Finance (2026) https://finance.yahoo.com/small-business/articles/brody-pennell-partners-avoca-full-133000847.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAHeUirkv4HWbM90y3rZrET7lZnVIDsrXfVrtcXP2PwMzvm8L3xhB0_N_G4YT5_vNHIn-7gI9gBBQ5WadJmI9jsbSzwiQ0WR4YuztRxHi9vUWZZe8PRbjwLUSaEtaxVT_mZ7TVuTJrGqzpohDYQ1hNhmTWGQJyRW5pR0BV5zMYuYp\n\n \n\n\nWHAT YOU’LL DO\n\n - Embed with customers to deeply understand how their business runs, then design and deploy AI voice agents that work from day one.\n\n - Build production integrations into customer CRM/FSM systems (APIs, webhooks, and data flows) plus the monitoring and feedback loops that keep them healthy.\n\n - Translate messy, real-world business requirements into clean technical architecture and shipped code.\n\n - Spot patterns across deployments and turn them into reusable tooling and product improvements that scale beyond a single customer.\n\n - Operate with high autonomy in high-stakes, ambiguous environments.\n\n - Serve as the on-site technical presence for strategic accounts.\n\n\n\n\nWHAT YOU’LL BRING \n\n - 3+ years of software engineering experience with strong full-stack or backend fundamentals. We are open to hiring mid-level, senior-level and staff-level candidates for this role. \n\n - Computer Science, Computer Engineering, Electrical Engineering degree or equivalent experience.\n\n - Proficient | Advanced in TypeScript/JavaScript (Next.js, React, Node/Fastify); comfortable with PostgreSQL and AWS; ships production-grade code.\n\n - Excel at communicating complex technical concepts to non-technical stakeholders.\n\n ",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "b85b825e6e",
+   "rating": "Stretch",
+   "reason": "Embedded customer problem-solving and deploying AI agents fit his stakeholder-facing production ML work, but the day job centers on full-stack TypeScript/React integration engineering.",
+   "gap": "requires advanced TypeScript/React/Node, SWE track record",
+   "office": "In-person NYC (OnSite)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI voice agents for home-services businesses; engineering openings seen, but no explicit DS or ML role."
+  }
+ }
+]

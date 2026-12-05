@@ -3350,3 +3350,66 @@
   verified: true
   source: discover 2026-11-26
   nyc_office: true
+
+# ── auto-discovered 2026-12-05 ──
+- name: Triomics
+  ats: ashby
+  slug: triomics
+  stage: Series B
+  raised: $22M Series B (2026); total unverified
+  investors:
+  - Battery Ventures (lead)
+  - Lightspeed
+  - Nexus Venture Partners
+  - Y Combinator
+  hq: New York, NY
+  what: Oncology AI for cancer-center EHR data; has an ML Model Evaluation Engineer
+    opening.
+  verified: true
+  source: discover 2026-12-05
+  nyc_office: true
+- name: Nelo
+  ats: ashby
+  slug: nelo
+  stage: unverified (Tracxn says Series A)
+  raised: unverified equity; $100M credit facility from Victory Park Capital
+  investors:
+  - Two Sigma Ventures
+  - Homebrew
+  - Victory Park Capital (debt lead)
+  hq: Mexico City (NYC office)
+  what: Consumer lending fintech with NYC Data Scientist openings in credit underwriting
+    and causal inference.
+  verified: false
+  source: discover 2026-12-05
+  nyc_office: true
+- name: Avoca
+  ats: ashby
+  slug: avoca
+  stage: Series B
+  raised: $125M+ total
+  investors:
+  - Meritech Capital (Series B co-lead)
+  - General Catalyst (Series B co-lead)
+  - Kleiner Perkins (Series A lead)
+  hq: New York, NY
+  what: AI voice agents for home-services businesses; engineering openings seen, but
+    no explicit DS or ML role.
+  verified: true
+  source: discover 2026-12-05
+  nyc_office: true
+- name: Courier Health
+  ats: greenhouse
+  slug: courierhealth
+  stage: Series B
+  raised: $50M Series B (April 2026); total unverified
+  investors:
+  - Oak HC/FT (lead)
+  - Norwest
+  - Work-Bench
+  hq: New York, NY
+  what: Patient CRM for biopharma; data engineering openings seen (some possibly stale),
+    but no DS or ML role.
+  verified: true
+  source: discover 2026-12-05
+  nyc_office: true
