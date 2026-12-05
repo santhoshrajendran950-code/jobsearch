@@ -1,0 +1,35 @@
+[
+ {
+  "id": "e7e533f944",
+  "key": "Brigit|Lead Data Scientist|https://jobs.ashbyhq.com/brigit/b10f0fae-4ed0-4474-9ddb-72ec69da868e",
+  "track": "ds",
+  "company": "Brigit",
+  "company_meta": {
+   "stage": "Series A+",
+   "raised": "$35M+",
+   "investors": [
+    "Lightspeed",
+    "DCM",
+    "Hummingbird"
+   ],
+   "what": "Consumer cash-advance and credit-building app",
+   "verified": false,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Lead Data Scientist",
+  "url": "https://jobs.ashbyhq.com/brigit/b10f0fae-4ed0-4474-9ddb-72ec69da868e",
+  "locations": [
+   "San Francisco (Hybrid)",
+   "New York City (Hybrid)",
+   "Remote"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-04T17:12:36.133000+00:00",
+  "salary": null,
+  "department": "Data",
+  "degree_mention": false,
+  "description": "Hi, we're Brigit! A holistic financial health company helping everyday Americans build a brighter financial future. With a business model that is aligned with our customers, we create transparent, fair, and simple financial products that put money back in the hands of our members, help them spend wisely, avoid unfair fees and build their credit quickly. If autonomy, ownership, and having meaningful input at the company you work for is important to you, come join our growing team!\n\n\n\nBrigit is doing innovative and exciting work, but don’t just take our word for it, our work is being recognized by others:\n\n - Built In's 2026 Best Midsize Companies to Work For in New York City https://builtin.com/awards/new-york-city/2026/best-midsize-places-to-work#brigit\n\n - Built In's 2025 Best Places to Work For In New York City https://builtin.com/awards/new-york-city/2025/best-places-to-work#brigit\n\n - Built In’s 2024 & 2025 Best Startups to Work For In the U.S. https://builtin.com/awards/us/2025/best-startup-places-to-work#brigit\n\n - Built In’s 2023 - 2025 Best Startups to Work For In New York City https://builtin.com/awards/new-york-city/2025/best-startup-places-to-work#brigit\n\n - Fast Company’s Most Innovative Companies of 2022 https://www.fastcompany.com/90724459/most-innovative-companies-personal-finance-2022\n\n - Business Insider’s Most Promising Consumer Startups 2022 https://www.businessinsider.com/most-promising-consumer-tech-startups-of-2022-8#brigit-a-automated-money-lender-5\n\n - Forbes Fintech 50 2022 https://www.forbes.com/sites/isabelcontreras/2022/06/07/the-future-of-personal-finance-fintech-50-2022/?sh=1fbbd36d5235\n\n\n\nRole Overview:\n\nAt Brigit we’re focused on giving the 100M Americans who live paycheck to paycheck access to more affordable financial services and getting them on the path to better financial wellness. As a Data Scientist on our team you’ll be responsible for building, improving and maintaining the key ML models that enable our services. The key problem spaces we are focused on are:\n\n - Identifying credit risk of customers so that we can help more people in need when they need it\n\n - Identify fraud early, so we can focus on customers that rely on us for support\n\n - Optimizing our transaction timing so we aren’t causing our customers to overdraw their accounts.\n\nWe have access to rich, structured data that we can use to derive insights and build complex models. In addition to supporting new use cases when needed, you will also have the opportunity to help us stand-up best practices and collaborate across Data Science. Analytics, Product and Engineering teams.\n\n\n\nWhat you’ll be doing:\n\n - Build, test and roll out new underwriting and risk models to better predict risk\n\n - You’ll have ownership of the full modeling lifecycle from conception through to production and realize every bit of impact along the way.\n\n - Build, test and roll out new or improved models related to fraud and payments.\n\n - Contribute to building best practices for feature development, model training and model testing and monitoring.\n\n - Analyze how our customer base is shifting as we grow and pinpoint areas we can improve.\n\n - Help our existing engineering and business teams achieve our cross-functional goals.\n\n - Mentor more junior data scientists or aspiring data scientists across the data team.\n   \n   \n\nWhat you have:\n\n - 6+ years of experience doing data science (modeling + analysis)\n\n - Advanced degree in data science, statistics, computer science,",
+  "already_in_pipeline": false
+ }
+]

@@ -4,6 +4,12 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Fri Dec 4, 2026 — 1 new role (0 strong · 0 good · 1 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Stretch | [Lead Data Scientist](https://jobs.ashbyhq.com/brigit/b10f0fae-4ed0-4474-9ddb-72ec69da868e) | Brigit<br><sub>Consumer cash-advance and credit-building app</sub> | Series A+, $35M+<br><sub>Lightspeed, DCM, Hummingbird · funding unverified</sub> | Hybrid NYC (days not stated); remote also listed | Dec 4 |  | Ownership of the full production modeling lifecycle matches his LightGBM pipeline work, but the core is credit underwriting, fraud and payments rather than LTV/growth. **Gap:** credit-risk/fraud domain; 6+ yrs; advanced degree listed |
+
 ## Tue Dec 1, 2026 — 2 new roles (1 strong · 1 good · 0 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |

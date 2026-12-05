@@ -1,0 +1,266 @@
+[
+ {
+  "id": "e7e533f944",
+  "key": "Brigit|Lead Data Scientist|https://jobs.ashbyhq.com/brigit/b10f0fae-4ed0-4474-9ddb-72ec69da868e",
+  "track": "ds",
+  "company": "Brigit",
+  "company_meta": {
+   "stage": "Series A+",
+   "raised": "$35M+",
+   "investors": [
+    "Lightspeed",
+    "DCM",
+    "Hummingbird"
+   ],
+   "what": "Consumer cash-advance and credit-building app",
+   "verified": false,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Lead Data Scientist",
+  "url": "https://jobs.ashbyhq.com/brigit/b10f0fae-4ed0-4474-9ddb-72ec69da868e",
+  "locations": [
+   "San Francisco (Hybrid)",
+   "New York City (Hybrid)",
+   "Remote"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-04T17:12:36.133000+00:00",
+  "salary": null,
+  "department": "Data",
+  "degree_mention": false,
+  "description": "Hi, we're Brigit! A holistic financial health company helping everyday Americans build a brighter financial future. With a business model that is aligned with our customers, we create transparent, fair, and simple financial products that put money back in the hands of our members, help them spend wisely, avoid unfair fees and build their credit quickly. If autonomy, ownership, and having meaningful input at the company you work for is important to you, come join our growing team!\n\n\n\nBrigit is doing innovative and exciting work, but don’t just take our word for it, our work is being recognized by others:\n\n - Built In's 2026 Best Midsize Companies to Work For in New York City https://builtin.com/awards/new-york-city/2026/best-midsize-places-to-work#brigit\n\n - Built In's 2025 Best Places to Work For In New York City https://builtin.com/awards/new-york-city/2025/best-places-to-work#brigit\n\n - Built In’s 2024 & 2025 Best Startups to Work For In the U.S. https://builtin.com/awards/us/2025/best-startup-places-to-work#brigit\n\n - Built In’s 2023 - 2025 Best Startups to Work For In New York City https://builtin.com/awards/new-york-city/2025/best-startup-places-to-work#brigit\n\n - Fast Company’s Most Innovative Companies of 2022 https://www.fastcompany.com/90724459/most-innovative-companies-personal-finance-2022\n\n - Business Insider’s Most Promising Consumer Startups 2022 https://www.businessinsider.com/most-promising-consumer-tech-startups-of-2022-8#brigit-a-automated-money-lender-5\n\n - Forbes Fintech 50 2022 https://www.forbes.com/sites/isabelcontreras/2022/06/07/the-future-of-personal-finance-fintech-50-2022/?sh=1fbbd36d5235\n\n\n\nRole Overview:\n\nAt Brigit we’re focused on giving the 100M Americans who live paycheck to paycheck access to more affordable financial services and getting them on the path to better financial wellness. As a Data Scientist on our team you’ll be responsible for building, improving and maintaining the key ML models that enable our services. The key problem spaces we are focused on are:\n\n - Identifying credit risk of customers so that we can help more people in need when they need it\n\n - Identify fraud early, so we can focus on customers that rely on us for support\n\n - Optimizing our transaction timing so we aren’t causing our customers to overdraw their accounts.\n\nWe have access to rich, structured data that we can use to derive insights and build complex models. In addition to supporting new use cases when needed, you will also have the opportunity to help us stand-up best practices and collaborate across Data Science. Analytics, Product and Engineering teams.\n\n\n\nWhat you’ll be doing:\n\n - Build, test and roll out new underwriting and risk models to better predict risk\n\n - You’ll have ownership of the full modeling lifecycle from conception through to production and realize every bit of impact along the way.\n\n - Build, test and roll out new or improved models related to fraud and payments.\n\n - Contribute to building best practices for feature development, model training and model testing and monitoring.\n\n - Analyze how our customer base is shifting as we grow and pinpoint areas we can improve.\n\n - Help our existing engineering and business teams achieve our cross-functional goals.\n\n - Mentor more junior data scientists or aspiring data scientists across the data team.\n   \n   \n\nWhat you have:\n\n - 6+ years of experience doing data science (modeling + analysis)\n\n - Advanced degree in data science, statistics, computer science,",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "e7e533f944",
+   "rating": "Stretch",
+   "reason": "Ownership of the full production modeling lifecycle matches his LightGBM pipeline work, but the core is credit underwriting, fraud and payments rather than LTV/growth.",
+   "gap": "credit-risk/fraud domain; 6+ yrs; advanced degree listed",
+   "office": "Hybrid NYC (days not stated); remote also listed",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Consumer cash-advance and credit-building app"
+  }
+ },
+ {
+  "id": "ef0a8f28bc",
+  "key": "Clear Street|Senior / Staff Data Scientist, Applied AI|https://job-boards.greenhouse.io/clearstreet/jobs/8223266",
+  "track": "ai",
+  "company": "Clear Street",
+  "company_meta": {
+   "stage": "Series B (extended)",
+   "raised": "~$700M",
+   "investors": [
+    "Prysm Capital",
+    "NextGen Venture Partners"
+   ],
+   "what": "Cloud-native prime brokerage and clearing",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 1,
+  "title": "Senior / Staff Data Scientist, Applied AI",
+  "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8223266",
+  "locations": [
+   "New York City",
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-09-25T09:09:42-04:00",
+  "salary": "$200K–$500K",
+  "department": "Retail Engineering",
+  "degree_mention": false,
+  "description": "Clear Street is modernizing the brokerage ecosystem. Founded in 2018, Clear Street is a diversified financial services firm replacing the legacy infrastructure used across capital markets.\n We started from scratch by building a completely cloud-native clearing and custody system designed for today's complex, global market. Our platform is fully integrated with central clearing houses and exchanges to support billions in trading volume per day. We've agonized about our data model abstractions, created horizontal scalability, and crafted thoughtful APIs. All so we can provide a best-in-class experience for our clients.\n By combining highly-skilled product and engineering talent with seasoned finance professionals, we're building the essentials to compete in today's fast-paced markets.\n &nbsp;\n The Team: The mission of the Clear Street Active team is to provide best execution for every asset class in every market. Active is currently building a new, state-of-the-art, cloud-based trading platform providing high-performance traders access to liquidity venues across multiple asset classes, cutting-edge charting capabilities, and sophisticated order handling with the flexibility to service both the active trader and institutional workflows. \n The Role: \n You will own the reliability and quality bar for an AI copilot embedded in an trading platform used by sophisticated investors\n You will design and build evaluation systems that measure correctness, safety, latency, and regression risk across market analysis, portfolio/risk reasoning, and trading workflows (including order placement)\n You will develop and maintain benchmarks: curated “golden sets,” scenario suites, stress/adversarial cases, and continuously refreshed market/regime-based test corpora\n You will build automated quality gates and regression workflows that block releases when key metrics degrade\n You will partner with engineering and product to define safe tool/action contracts (deterministic previews, confirmations, auditability) and ensure predictable assistant behavior\n You will own model improvement loops tied to evals: data collection/labeling strategies, error taxonomy, prompt/tooling changes, and when appropriate, fine-tuning or preference optimization to measurably improve benchmark performance\n You will design and operate monitoring + incident response for AI: telemetry, alerting, RCA, and “fix-forward” processes\n You will develop a deep understanding of trading concepts (margin, shorting, portfolio margin, risk, execution) and how to express them accurately and understandably to users\n Tech Stack: Rust, TypeScript, Postgres, React (Web), React Native (Mobile), observability/telemetry tooling, LLM APIs + model serving, eval/training pipelines \n Requirements: \n At least Eight (8) years of experience shipping production software; strong proficiency with any programming language\n Strong knowledge of computer science fundamentals, testing methodology, and systems design\n Experience building evaluation frameworks, test harnesses, and benchmark suites for complex systems (LLMs/agents/search/retrieval/ranking/recommenders)\n Experience running model improvement cycles: dataset curation, labeling/QA, offline experimentation, and deploying changes with measurable impact on benchmarks\n Ability to define metrics, build measurement pipelines, and drive engineering/product decisions from data\n Comfort working across the stack: debugging model/tooling failures, instrumenting services, an",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "ef0a8f28bc",
+   "rating": "Stretch",
+   "reason": "His experiment design, metrics pipelines and production ML map to LLM eval and quality gates, but the posting asks for a senior software engineer on a Rust/TypeScript trading copilot.",
+   "gap": "8+ yrs shipping production software; LLM evals; trading domain",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Cloud-native prime brokerage and clearing"
+  }
+ },
+ {
+  "id": "2076624f28",
+  "key": "Nourish|Lead Data Scientist|https://job-boards.greenhouse.io/usenourish/jobs/5500242008",
+  "track": "ds",
+  "company": "Nourish",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "unverified (~$109M)",
+   "investors": [
+    "Thrive",
+    "Index",
+    "J.P. Morgan Growth Equity"
+   ],
+   "what": "Telehealth marketplace matching patients with in-network registered dietitians",
+   "verified": false,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Lead Data Scientist",
+  "url": "https://job-boards.greenhouse.io/usenourish/jobs/5500242008",
+  "locations": [
+   "New York, NY",
+   "Headquarters"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-03T10:13:31-05:00",
+  "salary": null,
+  "department": "Analytics",
+  "degree_mention": false,
+  "description": "About Us \n Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up.\n Our mission is to improve people’s health by making it easy to live a healthy lifestyle. \n Nourish is the country's largest dietitian-led metabolic health clinic. We’re an AI-native digital health system matching patients with 10,000+ Registered Dietitians, physicians, medications, lab testing, and AI agents to deliver insurance-covered care across all 50 states. Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+ Americans across 250+ health systems.\n In 2026 we raised a $100M Series C , bringing total funding to $215M. The round was led by&nbsp; Menlo Ventures , with participation from&nbsp; Thrive Capital ,&nbsp; Index Ventures ,&nbsp; J.P. Morgan Growth Equity Partners ,&nbsp; Maverick Ventures ,&nbsp; Y Combinator ,&nbsp; BoxGroup ,&nbsp; Atomico ,&nbsp; Daybreak , and&nbsp; Operator Partners .\n Learn more about our Series C here: Nourish Blog , Bloomberg , Fierce Healthcare , Digital Native , The Pulse Podcast . \n This is not a job for everyone. We hold an extremely high bar because we believe talent density is our biggest competitive advantage. We're looking for people who actively choose hard, ambiguous problems, who run toward unglamorous work, give and receive candid feedback, and bring relentless resilience without the ego. Our work is important, but we are not self-important. We do this because we’re solving one of the hardest problems in the world, and the problem matters. If that's you, we disproportionately reward it.\n About the Role \n We're scaling quickly, and data is one of our most important strategic levers for unlocking growth and improving patient outcomes. As a Lead Data Scientist, you'll embed with our Product team and own analytics for a specific, business-critical function—developing a deep understanding of our patients and their needs and turning that understanding into business opportunities.\n This role blends product analytics, experimentation, and predictive modeling in a marketplace setting: you'll build and validate production-ready models, use causal inference to isolate the impact of features and feature adoption, and produce deep dives that end in clear recommendations with sized business opportunities. You'll also contribute to the development of our experimentation platform, and collaborate closely across our Product, Engineering, Design &amp; Growth teams.\n Our data team is based in NYC and goes into the office 2-3 days a week. While we don't require a specific number of days in office, we're looking for people who would be excited to join us onsite.\n Key Responsibilities \n Own data and analytics end-to-end: Define the metrics and surface the insights that shape our understanding of our business and inform the product roadmap\n Develop production-ready predictive models: Build, validate, and maintain models of churn, resurrection, and targeting\n Deliver high-impact analyses: Break down complex topics into clear narratives and recommendations with sized business opportunities\n Drive scientific decision-making: Design and analyze experiments, and where experiments aren't feasible, apply causal inference methods to measure the impact of features and feature adoption\n Be a thought partner to Product: Work backwar",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "2076624f28",
+   "rating": "Strong",
+   "reason": "Production churn, resurrection and targeting models plus experimentation and causal inference in a consumer marketplace closely mirror his PrizePicks LTV/churn and A/B testing work.",
+   "gap": "healthcare domain; later-stage (Series C)",
+   "office": "Hybrid NYC, 2-3 days/wk in office",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Telehealth marketplace matching patients with in-network registered dietitians"
+  }
+ },
+ {
+  "id": "f0e0e39aa8",
+  "key": "Socure|Staff AI Engineer, New Ventures|https://jobs.ashbyhq.com/socure/9f8910cf-ccce-4cb0-82d0-6cc9261e67a9",
+  "track": "ai",
+  "company": "Socure",
+  "company_meta": {
+   "stage": "Series E+",
+   "raised": "~$900M",
+   "investors": [
+    "Summit Partners",
+    "Goldman Sachs Alternatives",
+    "Accel",
+    "Capital One Ventures"
+   ],
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub",
+   "verified": true,
+   "hq": "Incline Village, NV"
+  },
+  "vc_rank": 3,
+  "title": "Staff AI Engineer, New Ventures",
+  "url": "https://jobs.ashbyhq.com/socure/9f8910cf-ccce-4cb0-82d0-6cc9261e67a9",
+  "locations": [
+   "Hub - San Francisco",
+   "Hub - New York",
+   "Hub - Seattle"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-01T17:07:03.922000+00:00",
+  "salary": "$220K - $260K",
+  "department": "Tech",
+  "degree_mention": true,
+  "description": "WHY SOCURE?\n\nSocure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.\n\nWe hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.\n\n\n\n\nABOUT THE JOB\n\nBuild the AI agents that decide who's real. Every day, Socure helps businesses decide whether to trust the person on the other side of a screen. Fraud, risk, and compliance teams still spend most of their time on manual case review. Agents can take that work on.\n\nAs a Staff AI Engineer on the New Ventures Agentic Investigation bet, you will design the agents that gather evidence, reason over it, and recommend outcomes with a human in control, as part of RiskOS_Agents. You will work cross-functionally with RiskOS, Product, Forward Deployed Engineering, and customers' risk and compliance teams.\n\n\n\nWHAT YOU WILL DO\n\n - Own the design of agent architectures for fraud, risk, and compliance investigations.\n\n - Build the orchestration, tool use, and memory that let agents work a case end to end.\n\n - Create evaluation and oversight systems so agent decisions are measurable, explainable, and auditable.\n\n - Control cost and latency per case as agent volume grows.\n\n - Mentor engineers and set the technical bar for agent quality.\n\n - Willing to come into our tech hubs in SF, NYC or Seattle twice a week.\n\n\nWHAT YOU WILL BRING\n\n - Bachelor's or Master's degree in Computer Science, Data Engineering, or related field\n\n - 8+ years of software or ML engineering experience, with recent depth building LLM-based agents in production\n\n - Strong Python and system design skills\n\n - Experience with evaluation, guardrails, observability, and human-in-the-loop design\n\n - Background in fraud, risk, compliance, or case management workflows is a plus\n\n - A record of leading technical work across teams\n\n\nWHAT THIS JOB IS NOT\n\n - Not a research-only role. Agents ship to customers.\n\n - Not an automate-everything role. Humans stay in control of the outcomes that matter.\n\n - Not a maintenance role. You are building a new product line.\n\nSocure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nIf you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.\n\n\n\n\nFollow Us!\n\nYouTube https://www.youtube.com/c/Socure  |  LinkedIn https://www.linkedin.com/company/socure/ |  X (Twitter) https://x.com/socureme  |  Facebook https://www.facebook.com/socure/",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "f0e0e39aa8",
+   "rating": "Stretch",
+   "reason": "Python and production ML ownership are relevant, but the core work is staff-level design of agent orchestration, memory and tool use for fraud investigations.",
+   "gap": "8+ yrs SWE/ML with production LLM agents; fraud domain; late-stage",
+   "office": "Hybrid, 2 days/wk at NYC/SF/Seattle hub",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub"
+  }
+ },
+ {
+  "id": "395cb88d93",
+  "key": "Socure|Staff Machine Learning Engineer, New Ventures|https://jobs.ashbyhq.com/socure/1308bc19-1316-4112-bd49-470bceff9447",
+  "track": "ds",
+  "company": "Socure",
+  "company_meta": {
+   "stage": "Series E+",
+   "raised": "~$900M",
+   "investors": [
+    "Summit Partners",
+    "Goldman Sachs Alternatives",
+    "Accel",
+    "Capital One Ventures"
+   ],
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub",
+   "verified": true,
+   "hq": "Incline Village, NV"
+  },
+  "vc_rank": 3,
+  "title": "Staff Machine Learning Engineer, New Ventures",
+  "url": "https://jobs.ashbyhq.com/socure/1308bc19-1316-4112-bd49-470bceff9447",
+  "locations": [
+   "Hub - San Francisco",
+   "Hub - New York",
+   "Hub - Seattle"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-01T17:04:48.975000+00:00",
+  "salary": "$220K - $260K",
+  "department": "Tech",
+  "degree_mention": true,
+  "description": "WHY SOCURE?\n\nSocure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.\n\nWe hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.\n\n\n\n\nABOUT THE JOB\n\nBuild the models that decide who's real. Every day, Socure helps businesses decide whether to trust the person on the other side of a screen. Our investigation agents get better when the models behind them learn from every resolved case.\n\nAs a Staff Machine Learning Engineer on the New Ventures Agentic Investigation bet, you will build and own the models that power investigation agents in RiskOS_Agents. You will work cross-functionally with AI engineering, RiskOS, Product, and data science.\n\n\n\n\nWHAT YOU WILL DO\n\n - Own the modeling strategy for case triage, evidence ranking, and outcome recommendation.\n\n - Train, fine-tune, and evaluate models that learn from resolved cases and analyst feedback.\n\n - Build the evaluation framework that tells us when a model or agent is ready for customers.\n\n - Take models from prototype to real-time production, with monitoring for drift and quality.\n\n - Mentor engineers and set the standard for ML practice on the team.\n\n - Willing to come into our tech hubs in SF, NYC or Seattle twice a week.\n\n\nWHAT YOU WILL BRING\n\n - Bachelor's or Master's degree in Computer Science, Data Engineering, or related field\n\n - 8+ years of experience building ML systems in production\n\n - Strong Python and ML fundamentals, with depth in LLMs, ranking, or classification\n\n - Experience with evaluation design, feature pipelines, and model monitoring\n\n - Background in fraud, risk, or compliance data is a plus\n\n - A record of technical leadership across teams\n\n\nWHAT THIS JOB IS NOT\n\n - Not a notebook-only role. Your models run in production.\n\n - Not a maintenance role. You are building a new product line.\n\n - Not a role that stops at accuracy. Explainability and auditability are part of the job.\n\nSocure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nIf you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.\n\n\n\n\nFollow Us!\n\nYouTube https://www.youtube.com/c/Socure  |  LinkedIn https://www.linkedin.com/company/socure/ |  X (Twitter) https://x.com/socureme  |  Facebook https://www.facebook.com/socure/",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "395cb88d93",
+   "rating": "Stretch",
+   "reason": "His production ML, drift monitoring and feature-pipeline experience is relevant, but the role is LLM fine-tuning and agent evaluation for fraud investigations at staff level.",
+   "gap": "LLM-heavy; fraud domain; 8+ yrs",
+   "office": "Hybrid, 2 days/wk in NYC/SF/Seattle hub",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub"
+  }
+ },
+ {
+  "id": "36f04d957d",
+  "key": "Socure|Staff Forward Deployment Engineer, New Ventures|https://jobs.ashbyhq.com/socure/af4287f1-41bc-4774-8f1f-072071d80590",
+  "track": "ai",
+  "company": "Socure",
+  "company_meta": {
+   "stage": "Series E+",
+   "raised": "~$900M",
+   "investors": [
+    "Summit Partners",
+    "Goldman Sachs Alternatives",
+    "Accel",
+    "Capital One Ventures"
+   ],
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub",
+   "verified": true,
+   "hq": "Incline Village, NV"
+  },
+  "vc_rank": 3,
+  "title": "Staff Forward Deployment Engineer, New Ventures",
+  "url": "https://jobs.ashbyhq.com/socure/af4287f1-41bc-4774-8f1f-072071d80590",
+  "locations": [
+   "Hub - New York",
+   "Hub - San Francisco",
+   "Hub - Seattle"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-01T17:01:56.085000+00:00",
+  "salary": "$220K - $260K",
+  "department": "Tech",
+  "degree_mention": true,
+  "description": "WHY SOCURE?\n\nSocure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.\n\nWe hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.\n\n\n\n\nABOUT THE JOB\n\nBuild the deployments that decide who's real. Every day, Socure helps businesses decide whether to trust the person on the other side of a screen. RiskOS_Agents only works when it works inside a customer's own workflows, data, and policies.\n\nAs a Staff Forward Deployed Engineer on the New Ventures Agentic Investigation bet, you will deploy RiskOS_Agents into customer environments and make them work in production. You will work cross-functionally with AI engineering, Product, RiskOS, and customers' fraud, risk, and compliance teams.\n\n\n\nWHAT YOU WILL DO\n\n - Lead technical deployments of RiskOS_Agents with customers, from scoping through production.\n\n - Build the integrations, configurations, and custom agents each customer's policies require.\n\n - Work directly with customers' analysts to turn how they investigate into agents that do the same work.\n\n - Bring what you learn in the field back to Product and engineering to shape the roadmap.\n\n - Set the playbook for deployments and mentor engineers joining the team.\n\n - Willing to come into our tech hubs in SF, NYC or Seattle twice a week.\n\n\nWHAT YOU WILL BRING\n\n - Bachelor's or Master's degree in Computer Science, Data Engineering, or related field\n\n - 8+ years of software engineering experience, including customer-facing technical work\n\n - Strong Python and API integration skills\n\n - Hands-on experience building with LLMs or agent frameworks\n\n - Background in fraud, risk, compliance, or financial services workflows is a plus\n\n - Clear communication with engineers, analysts, and executives\n\n\nWHAT THIS JOB IS NOT\n\n - Not a support role. You build and ship.\n\n - Not a pre-sales role. You own the deployment through to production.\n\n - Not a role that works alone. You are the bridge between customers and the engineering team.\n\nSocure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nIf you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.\n\n\n\n\nFollow Us!\n\nYouTube https://www.youtube.com/c/Socure  |  LinkedIn https://www.linkedin.com/company/socure/ |  X (Twitter) https://x.com/socureme  |  Facebook https://www.facebook.com/socure/",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "36f04d957d",
+   "rating": "Stretch",
+   "reason": "Customer-facing FDE work with Python, data integrations and LLM agents fits his stakeholder and pipeline background, but it is staff level and requires 8+ years of software engineering.",
+   "gap": "8+ yrs SWE required; fraud/compliance domain; late-stage",
+   "office": "Hybrid, 2 days/wk at NYC/SF/Seattle hub",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI identity verification and fraud platform (RiskOS); major NYC hub"
+  }
+ }
+]
