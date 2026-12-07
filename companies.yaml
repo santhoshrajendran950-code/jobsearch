@@ -3413,3 +3413,75 @@
   verified: true
   source: discover 2026-12-05
   nyc_office: true
+
+# ── auto-discovered 2026-12-07 ──
+- name: Coral AI
+  ats: ashby
+  slug: coralai
+  stage: Seed or Series A (sources disagree)
+  raised: $12.5M round (April 2026)
+  investors:
+  - Lightspeed
+  - Z47
+  hq: New York, NY
+  what: AI agents for specialty healthcare admin work; ML Engineer (New York) listing
+  verified: true
+  source: discover 2026-12-07
+  nyc_office: true
+- name: Kaizen Labs
+  ats: ashby
+  slug: kaizenlabs
+  stage: Series A
+  raised: ~$35M total ($21M Series A)
+  investors:
+  - NEA
+  - Andreessen Horowitz
+  - Accel
+  - '776'
+  hq: New York, NY
+  what: Software for public services; hybrid AI/ML Engineer listing in New York
+  verified: true
+  source: discover 2026-12-07
+  nyc_office: true
+- name: Reflexivity
+  ats: greenhouse
+  slug: toggleai
+  stage: Series B
+  raised: $30M Series B (2024); total unverified
+  investors:
+  - Greycroft
+  - Interactive Brokers
+  - General Catalyst
+  hq: New York, NY
+  what: AI investment research (formerly Toggle AI); Machine Learning and AI Engineer
+    listing in New York
+  verified: true
+  source: discover 2026-12-07
+  nyc_office: true
+- name: Bedrock Robotics
+  ats: ashby
+  slug: bedrock-robotics
+  stage: Series B
+  raised: $350M+ total ($270M Series B)
+  investors:
+  - CapitalG
+  - Valor Atreides AI Fund
+  hq: San Francisco, CA (data scientist roles listed in New York)
+  what: Autonomous construction equipment; several Data Scientist listings
+  verified: true
+  source: discover 2026-12-07
+  nyc_office: true
+- name: David AI
+  ats: ashby
+  slug: david-ai
+  stage: Series B
+  raised: $50M Series B (2025); total unverified
+  investors:
+  - Meritech
+  - NVIDIA
+  - First Round Capital
+  hq: San Francisco, CA (job listing cites a New York City team)
+  what: Audio data research lab for AI models; Research Scientist listing
+  verified: true
+  source: discover 2026-12-07
+  nyc_office: true

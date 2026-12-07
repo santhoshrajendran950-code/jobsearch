@@ -14,7 +14,7 @@
    "March Capital",
    "Emergence Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Mountain View",
    "Mountain View",
@@ -120,7 +120,7 @@
    "Khosla Ventures",
    "Elad Gil"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "SF Office",
    "NYC Office"
@@ -191,7 +191,7 @@
    "OpenAI Startup Fund",
    "NVentures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -260,7 +260,7 @@
    "Bessemer",
    "Canapi"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, Remote",
    "Alloy New York"
@@ -296,7 +296,7 @@
    "Bessemer",
    "Canapi"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "Alloy New York"
@@ -331,7 +331,7 @@
    "J.P. Morgan Asset Management",
    "D.E. Shaw Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York, United States",
    "Remote - United States"
@@ -443,7 +443,7 @@
    "GV",
    "OMERS Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Brooklyn, NY",
    "Brooklyn, NY"
@@ -479,7 +479,7 @@
    "GV",
    "OMERS Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Brooklyn, NY; Washington, DC",
    "Brooklyn, NY",
@@ -557,7 +557,7 @@
    "GV",
    "OMERS Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Brooklyn, NY",
    "Brooklyn, NY"
@@ -618,7 +618,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "health insurance/actuarial domain",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -678,7 +678,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "infra-heavy MLE; Spark/serving; insurance domain",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -963,7 +963,7 @@
    "General Catalyst (Series B co-lead)",
    "Kleiner Perkins (Series A lead)"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York HQ "
   ],
@@ -998,7 +998,7 @@
    "IVP",
    "CapitalG"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York"
@@ -1034,7 +1034,7 @@
    "IVP",
    "CapitalG"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "Remote",
@@ -1096,6 +1096,176 @@
   "what": "AI inference infrastructure; large NYC office",
   "workplace": "Hybrid"
  },
+ "Bedrock Robotics|Data Scientist, Bedrock Intelligence|https://jobs.ashbyhq.com/bedrock-robotics/1b0a1c72-4f0e-4912-a295-a4076511e81e": {
+  "already_in_pipeline": false,
+  "company": "Bedrock Robotics",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "B2B/telemetry domain; asks 5+ yrs",
+  "investors": [
+   "CapitalG",
+   "Valor Atreides AI Fund"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "office": "Hybrid NYC or SF (days not stated)",
+  "open": true,
+  "posted_at": "2026-11-25T19:43:01.414000+00:00",
+  "raised": "$350M+ total ($270M Series B)",
+  "rating": "Good",
+  "reason": "A foundational, ambiguous DS role that defines customer-facing metrics and forecasts throughput and ROI, a close match to his metric-definition and forecasting work at PrizePicks.",
+  "salary": null,
+  "stage": "Series B",
+  "status": "",
+  "title": "Data Scientist, Bedrock Intelligence",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/1b0a1c72-4f0e-4912-a295-a4076511e81e",
+  "vc_rank": 1,
+  "verified": true,
+  "what": "Autonomous construction equipment; several Data Scientist listings",
+  "workplace": "Hybrid"
+ },
+ "Bedrock Robotics|Data Scientist, Data Understanding|https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b": {
+  "already_in_pipeline": false,
+  "company": "Bedrock Robotics",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "AV/video-data labeling domain",
+  "investors": [
+   "CapitalG",
+   "Valor Atreides AI Fund"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "office": "Hybrid NYC or SF (days not stated)",
+  "open": true,
+  "posted_at": "2026-12-01T22:00:16.857000+00:00",
+  "raised": "$350M+ total ($270M Series B)",
+  "rating": "Stretch",
+  "reason": "His sampling and metric skills apply, but the work is labeling and golden-set design for AV or video model data, with LLM/VLM review he has not done.",
+  "salary": null,
+  "stage": "Series B",
+  "status": "",
+  "title": "Data Scientist, Data Understanding",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b",
+  "vc_rank": 1,
+  "verified": true,
+  "what": "Autonomous construction equipment; several Data Scientist listings",
+  "workplace": "Hybrid"
+ },
+ "Bedrock Robotics|Data Scientist, Safety|https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a": {
+  "already_in_pipeline": false,
+  "company": "Bedrock Robotics",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "safety-critical/AV domain; degree mentioned",
+  "investors": [
+   "CapitalG",
+   "Valor Atreides AI Fund"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "office": "Hybrid NYC or SF (days not stated)",
+  "open": true,
+  "posted_at": "2026-12-02T13:35:42.290000+00:00",
+  "raised": "$350M+ total ($270M Series B)",
+  "rating": "Stretch",
+  "reason": "His statistical depth and survival-style rate modeling help, but the role wants prior safety-critical systems experience and rare-event risk estimation for autonomy.",
+  "salary": null,
+  "stage": "Series B",
+  "status": "",
+  "title": "Data Scientist, Safety",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a",
+  "vc_rank": 1,
+  "verified": true,
+  "what": "Autonomous construction equipment; several Data Scientist listings",
+  "workplace": "Hybrid"
+ },
+ "Bedrock Robotics|Data Scientist, Simulation|https://jobs.ashbyhq.com/bedrock-robotics/17436796-0449-4dc2-81da-1e25e83fcb3f": {
+  "already_in_pipeline": false,
+  "company": "Bedrock Robotics",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "physical-systems/simulation domain; degree mentioned",
+  "investors": [
+   "CapitalG",
+   "Valor Atreides AI Fund"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "office": "Hybrid NYC or SF (days not stated)",
+  "open": true,
+  "posted_at": "2026-11-25T19:45:45.797000+00:00",
+  "raised": "$350M+ total ($270M Series B)",
+  "rating": "Good",
+  "reason": "His experiment design, variance reduction and causal-inference skills carry over to powering simulator comparisons, though calibrating against physical systems is a new domain.",
+  "salary": null,
+  "stage": "Series B",
+  "status": "",
+  "title": "Data Scientist, Simulation",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/17436796-0449-4dc2-81da-1e25e83fcb3f",
+  "vc_rank": 1,
+  "verified": true,
+  "what": "Autonomous construction equipment; several Data Scientist listings",
+  "workplace": "Hybrid"
+ },
+ "Bedrock Robotics|Machine Learning Engineer: Evaluation|https://jobs.ashbyhq.com/bedrock-robotics/5c2c834d-61f1-4ec9-812b-8665a9f5024d": {
+  "already_in_pipeline": false,
+  "company": "Bedrock Robotics",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "robotics/AV eval; 5+ yrs SWE required",
+  "investors": [
+   "CapitalG",
+   "Valor Atreides AI Fund"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "San Francisco, CA",
+   "New York, NY"
+  ],
+  "office": "Hybrid NYC or SF (days not stated)",
+  "open": true,
+  "posted_at": "2026-01-31T03:47:45.924000+00:00",
+  "raised": "$350M+ total ($270M Series B)",
+  "rating": "Stretch",
+  "reason": "He designs statistical tests between system versions, but this role evaluates autonomy systems for robotics and requires a 5+ year senior SWE track record.",
+  "salary": null,
+  "stage": "Series B",
+  "status": "",
+  "title": "Machine Learning Engineer: Evaluation",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/5c2c834d-61f1-4ec9-812b-8665a9f5024d",
+  "vc_rank": 1,
+  "verified": true,
+  "what": "Autonomous construction equipment; several Data Scientist listings",
+  "workplace": "Hybrid"
+ },
  "Bluefish AI|Customer AI Strategist|https://job-boards.greenhouse.io/bluefishai/jobs/4922863008": {
   "already_in_pipeline": false,
   "company": "Bluefish AI",
@@ -1108,7 +1278,7 @@
    "NEA",
    "Salesforce Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, Hybrid",
    "New York"
@@ -1142,7 +1312,7 @@
    "NEA",
    "Salesforce Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, Hybrid",
    "New York"
@@ -1176,7 +1346,7 @@
    "NEA",
    "Salesforce Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, Hybrid",
    "New York"
@@ -1210,7 +1380,7 @@
    "Gil Capital",
    "Affinity Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY"
   ],
@@ -1244,7 +1414,7 @@
    "Cardumen Capital",
    "G20 Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -1312,7 +1482,7 @@
    "DCM",
    "Hummingbird"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco (Hybrid)",
    "New York City (Hybrid)",
@@ -1348,7 +1518,7 @@
    "DCM",
    "Hummingbird"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City (Hybrid)",
    "San Francisco (Hybrid)"
@@ -1381,7 +1551,7 @@
   "investors": [
    "Insight Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC, New York"
   ],
@@ -1415,7 +1585,7 @@
    "Motive Partners",
    "Franklin Templeton"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York City"
@@ -1491,7 +1661,7 @@
    "BoxGroup",
    "Y Combinator"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York City"
@@ -1527,7 +1697,7 @@
    "Accel",
    "83North"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, US, New York",
    "New York, US, New York"
@@ -1599,7 +1769,7 @@
    "Adams Street",
    "RARE Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "New York"
@@ -1738,7 +1908,7 @@
    "Meritech",
    "Sapphire Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -1843,7 +2013,7 @@
    "Meritech",
    "Sapphire Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -1876,7 +2046,7 @@
    "Prysm Capital",
    "NextGen Venture Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "New York"
@@ -1912,7 +2082,7 @@
    "CRV",
    "Y Combinator"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -1947,7 +2117,7 @@
    "CRV",
    "Y Combinator"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -1983,7 +2153,7 @@
    "Watchfire",
    "Boulder Food Group"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC Office"
   ],
@@ -2055,7 +2225,7 @@
    "Watchfire",
    "Boulder Food Group"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC Office"
   ],
@@ -2091,7 +2261,7 @@
    "Watchfire",
    "Boulder Food Group"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC Office"
   ],
@@ -2326,6 +2496,111 @@
   "what": "Enterprise AI/ML platform (co-HQ Paris)",
   "workplace": ""
  },
+ "David AI|Data Scientist|https://jobs.ashbyhq.com/david-ai/cb13e6d8-541a-407f-954f-ec59085ab127": {
+  "already_in_pipeline": false,
+  "company": "David AI",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "B2B AI-data business, not consumer",
+  "investors": [
+   "Meritech",
+   "NVIDIA",
+   "First Round Capital"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "office": "On-site NYC or SF",
+  "open": true,
+  "posted_at": "2026-11-03T22:54:08.186000+00:00",
+  "raised": "$50M Series B (2025); total unverified",
+  "rating": "Strong",
+  "reason": "An early, ~70-person team where he would own A/B experimentation end to end, define company metrics, forecast and build dbt pipelines, all of which match his PrizePicks foundational DS work.",
+  "salary": "$155K - $220K",
+  "stage": "Series B",
+  "status": "",
+  "title": "Data Scientist",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/david-ai/cb13e6d8-541a-407f-954f-ec59085ab127",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "Audio data research lab for AI models; Research Scientist listing",
+  "workplace": "OnSite"
+ },
+ "David AI|Deployment Strategist|https://jobs.ashbyhq.com/david-ai/411e7a65-238a-4756-b427-a79d2e8f27b7": {
+  "already_in_pipeline": false,
+  "company": "David AI",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "account-management/sales-heavy, AI training-data domain",
+  "investors": [
+   "Meritech",
+   "NVIDIA",
+   "First Round Capital"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "office": "On-site SF or NYC",
+  "open": true,
+  "posted_at": "2026-10-20T19:44:03.585000+00:00",
+  "raised": "$50M Series B (2025); total unverified",
+  "rating": "Stretch",
+  "reason": "His stakeholder partnering and SQL/Python skills are only bonus points. The core job is consultative account strategy and revenue growth with AI-lab customers.",
+  "salary": "$160K - $240K",
+  "stage": "Series B",
+  "status": "",
+  "title": "Deployment Strategist",
+  "track": "ai",
+  "url": "https://jobs.ashbyhq.com/david-ai/411e7a65-238a-4756-b427-a79d2e8f27b7",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "Audio data research lab for AI models; Research Scientist listing",
+  "workplace": "OnSite"
+ },
+ "David AI|Forward Deployed Engineer, Evals|https://jobs.ashbyhq.com/david-ai/57b91ae0-0fd8-42f2-b91f-5224ef3f177c": {
+  "already_in_pipeline": false,
+  "company": "David AI",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "voice/audio model evals domain",
+  "investors": [
+   "Meritech",
+   "NVIDIA",
+   "First Round Capital"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "office": "In-person SF or NYC",
+  "open": true,
+  "posted_at": "2026-11-24T18:58:01.418000+00:00",
+  "raised": "$50M Series B (2025); total unverified",
+  "rating": "Strong",
+  "reason": "The role explicitly welcomes applied data scientists and centers on experiment design, statistics, metric validity and building with AI agents, which match his A/B-testing and causal-inference record. It is an early-team role.",
+  "salary": "$165K - $225K",
+  "stage": "Series B",
+  "status": "",
+  "title": "Forward Deployed Engineer, Evals",
+  "track": "ai",
+  "url": "https://jobs.ashbyhq.com/david-ai/57b91ae0-0fd8-42f2-b91f-5224ef3f177c",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "Audio data research lab for AI models; Research Scientist listing",
+  "workplace": "OnSite"
+ },
  "Distributed Spectrum|Machine Learning Research, RF Foundation Models Specialist|https://jobs.ashbyhq.com/distributed-spectrum/b7ce811d-29bc-4207-af7b-ab6cf5ef428b": {
   "already_in_pipeline": false,
   "company": "Distributed Spectrum",
@@ -2339,7 +2614,7 @@
    "Shield Capital",
    "Felicis"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -2373,7 +2648,7 @@
    "Breyer Capital",
    "Vista Equity Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Los Angeles; New York; San Francisco",
    "LA",
@@ -2489,7 +2764,7 @@
    "Bessemer",
    "Sapphire"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -2559,7 +2834,7 @@
    "Capital One Growth Ventures",
    "Third Point"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY or Los Angeles, CA",
    "New York, NY"
@@ -2595,7 +2870,7 @@
    "Capital One Growth Ventures",
    "Third Point"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY or Los Angeles, CA",
    "New York, NY"
@@ -2629,7 +2904,7 @@
    "General Catalyst",
    "Left Lane Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -2695,7 +2970,7 @@
    "General Catalyst",
    "Left Lane Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -2860,7 +3135,7 @@
   "first_seen": "2026-10-12T17:48:49+00:00",
   "gap": "7+ yrs asked; analytics-engineering heavy; credit domain",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "New York, NY"
@@ -2891,7 +3166,7 @@
   "first_seen": "2026-10-12T17:48:49+00:00",
   "gap": "analytics/BI-leaning; GTM/account-mgmt focus",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "New York, NY"
@@ -2925,7 +3200,7 @@
    "Index Ventures",
    "QED"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -2961,7 +3236,7 @@
    "Insight",
    "Heartcore"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "New York City"
@@ -3144,7 +3419,7 @@
    "Sanofi",
    "Sequoia"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Boston, MA; New York, NY",
    "Boston",
@@ -3180,7 +3455,7 @@
    "Sanofi",
    "Sequoia"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Boston, MA; New York, NY",
    "Boston",
@@ -3288,7 +3563,7 @@
    "Sanofi",
    "Sequoia"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY; Boston, MA; San Francisco, CA; Raleigh-Durham, NC",
    "Boston",
@@ -3432,7 +3707,7 @@
    "Redpoint",
    "Maverick"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, New York",
    "Headquarters"
@@ -3467,7 +3742,7 @@
    "Redpoint",
    "Maverick"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, New York",
    "Headquarters"
@@ -3502,7 +3777,7 @@
    "Redpoint",
    "Maverick"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, New York",
    "Headquarters"
@@ -3537,7 +3812,7 @@
    "Redpoint",
    "Maverick"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, New York",
    "Headquarters"
@@ -3572,7 +3847,7 @@
    "Redpoint",
    "Maverick"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, New York",
    "Headquarters"
@@ -3642,7 +3917,7 @@
    "T. Rowe Price",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",
    "Denver, CO - Hybrid"
@@ -3677,7 +3952,7 @@
    "T. Rowe Price",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco, CA - Hybrid",
    "New York, NY - Hybrid"
@@ -3713,7 +3988,7 @@
    "GIC",
    "Diffusion"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -3748,7 +4023,7 @@
    "GIC",
    "Diffusion"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -3783,7 +4058,7 @@
    "GIC",
    "Diffusion"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -3818,7 +4093,7 @@
    "GIC",
    "Diffusion"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -3888,7 +4163,7 @@
    "Accel",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "San Francisco, CA",
@@ -4000,7 +4275,7 @@
    "Index Ventures",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -4068,7 +4343,7 @@
    "Index Ventures",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -4102,7 +4377,7 @@
    "Index Ventures",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -4136,7 +4411,7 @@
    "Index Ventures",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -4170,7 +4445,7 @@
    "Index Ventures",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC",
    "San Francisco"
@@ -4243,7 +4518,7 @@
    "Vesey Ventures",
    "Two Sigma Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -4277,7 +4552,7 @@
    "Union Square Ventures",
    "Comcast Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York, United States",
    "New York Office"
@@ -4350,7 +4625,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York, United States",
    "New York, NY"
@@ -4385,7 +4660,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
    "Remote"
@@ -4420,7 +4695,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
    "Remote"
@@ -4455,7 +4730,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
    "Charlotte, NC",
@@ -4492,7 +4767,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
    "Charlotte, NC",
@@ -4529,7 +4804,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
    "Charlotte, NC",
@@ -4566,7 +4841,7 @@
    "General Catalyst",
    "Goldman Sachs Growth"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York, United States",
    "New York, NY"
@@ -4601,7 +4876,7 @@
    "FirstMark",
    "Bain Capital Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York, NY"
@@ -4671,7 +4946,7 @@
    "FirstMark",
    "Bain Capital Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York, NY"
@@ -4706,7 +4981,7 @@
    "FirstMark",
    "Bain Capital Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York, NY"
@@ -4763,6 +5038,113 @@
   "what": "PEO/HR, payroll and benefits platform for SMBs",
   "workplace": ""
  },
+ "Kaizen Labs|AI/ML Engineer|https://jobs.ashbyhq.com/kaizenlabs/9d7babf0-5bf7-4629-9d0c-f2095d4bf749": {
+  "already_in_pipeline": false,
+  "company": "Kaizen Labs",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "LLM fine-tuning/model-weights heavy",
+  "investors": [
+   "NEA",
+   "Andreessen Horowitz",
+   "Accel",
+   "776"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY"
+  ],
+  "office": "Hybrid, Mon\u2013Thu in NYC office",
+  "open": true,
+  "posted_at": "2026-11-12T20:20:51.712000+00:00",
+  "raised": "~$35M total ($21M Series A)",
+  "rating": "Stretch",
+  "reason": "His production ML pipeline experience is relevant, but the core job is fine-tuning and distilling open-weight LLMs in PyTorch, which he has not done.",
+  "salary": "$240K - $280K",
+  "stage": "Series A",
+  "status": "",
+  "title": "AI/ML Engineer",
+  "track": "ds",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/9d7babf0-5bf7-4629-9d0c-f2095d4bf749",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "AI-native software replacing legacy systems for US federal agencies",
+  "workplace": "Hybrid"
+ },
+ "Kaizen Labs|Deployment Strategist (Cleared)|https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb": {
+  "already_in_pipeline": false,
+  "company": "Kaizen Labs",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "requires active TS/SCI clearance; implementation-consulting background",
+  "investors": [
+   "NEA",
+   "Andreessen Horowitz",
+   "Accel",
+   "776"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York, NY",
+   "Washington, D.C."
+  ],
+  "office": "Hybrid, 4 days/wk (Mon\u2013Thu) in NYC or DC office",
+  "open": true,
+  "posted_at": "2026-10-02T19:20:45.727000+00:00",
+  "raised": "~$35M total ($21M Series A)",
+  "rating": "Stretch",
+  "reason": "He has data-migration, pipeline and cross-functional delivery experience, but the job is federal SaaS rollout and training, not applied ML or data problem-solving.",
+  "salary": "$140K - $180K",
+  "stage": "Series A",
+  "status": "",
+  "title": "Deployment Strategist (Cleared)",
+  "track": "ai",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+  "workplace": "Hybrid"
+ },
+ "Kaizen Labs|Senior Deployment Strategist, Cleared (TS/SCI)|https://jobs.ashbyhq.com/kaizenlabs/218a20e2-b5ee-4cbb-b7ed-7c1a0afc5a86": {
+  "already_in_pipeline": false,
+  "company": "Kaizen Labs",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "requires active TS/SCI clearance; implementation-consulting background",
+  "investors": [
+   "NEA",
+   "Andreessen Horowitz",
+   "Accel",
+   "776"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "Washington, D.C.",
+   "New York, NY"
+  ],
+  "office": "Hybrid, 4 days/wk (Mon\u2013Thu) in NYC or DC office",
+  "open": true,
+  "posted_at": "2026-09-16T14:53:25.808000+00:00",
+  "raised": "~$35M total ($21M Series A)",
+  "rating": "Stretch",
+  "reason": "The role owns federal deployments, which fits his stakeholder-facing pipeline work, but it is mostly SaaS implementation and change management and needs 5+ years of delivery experience.",
+  "salary": "$170K - $220K",
+  "stage": "Series A",
+  "status": "",
+  "title": "Senior Deployment Strategist, Cleared (TS/SCI)",
+  "track": "ai",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/218a20e2-b5ee-4cbb-b7ed-7c1a0afc5a86",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+  "workplace": "Hybrid"
+ },
  "Kalepa|Forward Deployed Engineer - Kalepa for IT|https://job-boards.greenhouse.io/kalepa/jobs/6207800004": {
   "already_in_pipeline": false,
   "company": "Kalepa",
@@ -4776,7 +5158,7 @@
    "IA Ventures",
    "Inspired Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "Kalepa HQ",
@@ -4813,7 +5195,7 @@
    "a16z",
    "Paradigm"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York Office"
   ],
@@ -4889,7 +5271,7 @@
    "General Catalyst",
    "Inception Health"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Boston or NYC",
    "Boston",
@@ -4967,7 +5349,7 @@
    "General Catalyst",
    "Inception Health"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Boston or NYC",
    "Boston",
@@ -5005,7 +5387,7 @@
    "General Catalyst",
    "Redpoint"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5041,7 +5423,7 @@
    "General Catalyst",
    "Redpoint"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5077,7 +5459,7 @@
    "General Catalyst",
    "Redpoint"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5113,7 +5495,7 @@
    "General Catalyst",
    "Redpoint"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5182,7 +5564,7 @@
    "Bain Capital Ventures",
    "Coatue"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "London, England, United Kingdom; New York, New York, United States; San Francisco, California, United States",
    "London, UK",
@@ -5219,7 +5601,7 @@
    "Bain Capital Ventures",
    "Coatue"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York, United States",
    "New York, New York"
@@ -5318,7 +5700,7 @@
    "Kleiner Perkins",
    "Lightspeed"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -5352,7 +5734,7 @@
    "General Catalyst",
    "Sequoia"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY; Remote, US (Hub cities)",
    "New York, NY"
@@ -5385,7 +5767,7 @@
   "investors": [
    "AI x IA"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5489,7 +5871,7 @@
    "Felicis",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -5524,7 +5906,7 @@
    "Insight",
    "Canapi"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York"
@@ -5560,7 +5942,7 @@
    "Insight",
    "Canapi"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York"
@@ -5596,7 +5978,7 @@
    "Insight",
    "Canapi"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York"
@@ -5632,7 +6014,7 @@
    "Sequoia",
    "Kleiner Perkins"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Union Square, New York City"
   ],
@@ -5666,7 +6048,7 @@
    "Redpoint",
    "Amplify Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York",
    "San Francisco"
@@ -5701,7 +6083,7 @@
    "Redpoint",
    "Amplify Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York",
    "San Francisco"
@@ -5736,7 +6118,7 @@
    "Redpoint",
    "Amplify Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York",
    "San Francisco"
@@ -5771,7 +6153,7 @@
    "Fidelity",
    "EDBI"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Menlo Park, California, United States; New York, United States",
    "Menlo Park - Office",
@@ -5807,7 +6189,7 @@
    "Sequoia",
    "Coatue"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "San Francisco, California"
@@ -5842,7 +6224,7 @@
    "Sequoia",
    "Coatue"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco, California",
    "New York, New York"
@@ -5877,7 +6259,7 @@
    "Index",
    "J.P. Morgan Growth Equity"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "Headquarters"
@@ -5912,7 +6294,7 @@
    "Index",
    "J.P. Morgan Growth Equity"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "Headquarters"
@@ -6019,7 +6401,7 @@
    "QED",
    "Oak HC/FT"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States",
    "Remote - US"
@@ -6056,7 +6438,7 @@
    "Apollo",
    "Motive Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York",
    "New York"
@@ -6091,7 +6473,7 @@
    "CRV",
    "S32"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -6163,7 +6545,7 @@
    "Script Capital",
    "Cadenza"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Brooklyn"
   ],
@@ -6484,7 +6866,7 @@
    "SoftBank",
    "Nvidia"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -6553,7 +6935,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States",
    "New York"
@@ -6625,7 +7007,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States",
    "New York"
@@ -6805,7 +7187,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States ",
    "New York"
@@ -6841,7 +7223,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States",
    "USA"
@@ -6877,7 +7259,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States",
    "New York"
@@ -6913,7 +7295,7 @@
    "NVentures",
    "General Catalyst"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, United States ",
    "New York"
@@ -6950,7 +7332,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office"
   ],
@@ -7024,7 +7406,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office"
   ],
@@ -7096,7 +7478,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco HQ",
    "Seattle Office",
@@ -7210,7 +7592,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office",
    "Seattle Office",
@@ -7286,7 +7668,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office",
    "Seattle Office",
@@ -7324,7 +7706,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office",
    "Seattle Office",
@@ -7362,7 +7744,7 @@
    "NEA",
    "Spark"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco HQ",
    "Seattle Office",
@@ -7394,7 +7776,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "low-code workflow building; later-stage",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "San Francisco, California"
@@ -7456,7 +7838,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "content-marketing practitioner background",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "San Francisco, California",
@@ -7520,7 +7902,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "B2B; LLM/NLP text work; later-stage",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "San Francisco, California"
@@ -7582,7 +7964,7 @@
   "first_seen": "2026-11-07T13:02:35+00:00",
   "gap": "NLP/LLM-heavy; B2B",
   "investors": [],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "San Francisco, California"
@@ -7647,7 +8029,7 @@
    "Greycroft",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York City"
@@ -7682,7 +8064,7 @@
    "AXA Venture Partners",
    "Bluestone Equity Partners"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "New York City"
@@ -7718,7 +8100,7 @@
    "Dragonfly",
    "Norwest"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "Remote"
@@ -7754,7 +8136,7 @@
    "Dragonfly",
    "Norwest"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY"
   ],
@@ -7789,7 +8171,7 @@
    "Dragonfly",
    "Norwest"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY"
   ],
@@ -7824,7 +8206,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)"
   ],
@@ -7859,7 +8241,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)"
   ],
@@ -7894,7 +8276,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)",
    "San Francisco, CA"
@@ -7930,7 +8312,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)",
    "San Francisco, CA"
@@ -7966,7 +8348,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)",
    "San Francisco, CA",
@@ -8003,7 +8385,7 @@
    "Founders Fund",
    "Thrive"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY (HQ)",
    "Remote (US)"
@@ -8025,6 +8407,41 @@
   "what": "AI-powered corporate cards and spend/finance operations platform",
   "workplace": "Hybrid"
  },
+ "Reflexivity|Machine Learning and AI Engineer - New York|https://reflexivity.firststage.co/jobs?gh_jid=5018731007": {
+  "already_in_pipeline": false,
+  "company": "Reflexivity",
+  "emailed": false,
+  "exclude_reason": "",
+  "excluded": false,
+  "first_seen": "2026-12-07T13:02:18+00:00",
+  "gap": "LLM/inference-heavy, Golang backend, investing domain",
+  "investors": [
+   "Greycroft",
+   "Interactive Brokers",
+   "General Catalyst"
+  ],
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
+  "locations": [
+   "New York",
+   "New York"
+  ],
+  "office": "In-office NYC",
+  "open": true,
+  "posted_at": "2026-01-08T15:11:46-05:00",
+  "raised": "$30M Series B (2024); total unverified",
+  "rating": "Good",
+  "reason": "His 4.5 years of end-to-end production ML at a scaling startup and daily Claude Code use match the must-haves. The work is LLM inference pipelines for investors.",
+  "salary": "$180K\u2013$300K",
+  "stage": "Series B",
+  "status": "",
+  "title": "Machine Learning and AI Engineer - New York",
+  "track": "ai",
+  "url": "https://reflexivity.firststage.co/jobs?gh_jid=5018731007",
+  "vc_rank": 0,
+  "verified": true,
+  "what": "AI investment research (formerly Toggle AI); Machine Learning and AI Engineer listing in New York",
+  "workplace": ""
+ },
  "Regal|AI Forward Deployed Engineer|https://jobs.lever.co/regal.ai/7bbea0f0-9f63-4cc8-8d02-8eeec018bbcd": {
   "already_in_pipeline": false,
   "company": "Regal",
@@ -8041,7 +8458,7 @@
    "Flex Capital",
    "Inspired Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York, New York"
@@ -8077,7 +8494,7 @@
    "ICONIQ",
    "First Round"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "San Francisco",
    "New York City"
@@ -8110,7 +8527,7 @@
   "investors": [
    "Archetype (unverified)"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Remote",
    "NY",
@@ -8252,7 +8669,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8322,7 +8739,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8392,7 +8809,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8462,7 +8879,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8532,7 +8949,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8602,7 +9019,7 @@
    "Khosla Ventures",
    "Tiger Global"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8671,7 +9088,7 @@
    "FirstMark",
    "ShawSpring"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY",
    "New York, NY"
@@ -8777,7 +9194,7 @@
    "True Ventures",
    "Upfront"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City"
   ],
@@ -8811,7 +9228,7 @@
    "Sequoia",
    "Mantis VC"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York"
   ],
@@ -8879,7 +9296,7 @@
    "Sequoia",
    "Mantis VC"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York"
   ],
@@ -8947,7 +9364,7 @@
    "TCV",
    "Wellington Management"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "United States"
@@ -9019,7 +9436,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
    "San Francisco"
@@ -9055,7 +9472,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
    "New York City",
@@ -9130,7 +9547,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
    "New York City",
@@ -9167,7 +9584,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
    "New York City",
@@ -9204,7 +9621,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
    "New York City",
@@ -9279,7 +9696,7 @@
    "Lightspeed",
    "Prosperity7"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
    "New York City",
@@ -9317,7 +9734,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hub - New York",
@@ -9354,7 +9771,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - San Francisco, CA",
    "Hybrid - Seattle, WA",
@@ -9431,7 +9848,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hub - Miami",
@@ -9469,7 +9886,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hybrid - Seattle, WA",
@@ -9507,7 +9924,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - Miami",
    "Hub - San Francisco",
@@ -9545,7 +9962,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hybrid - San Francisco, CA",
@@ -9583,7 +10000,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - New York, NY"
   ],
@@ -9693,7 +10110,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hub - New York",
@@ -9730,7 +10147,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - San Francisco, CA",
    "Hybrid - Seattle, WA",
@@ -9767,7 +10184,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - New York",
    "Hub - San Francisco"
@@ -9803,7 +10220,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - San Francisco, CA",
    "Hybrid - New York, NY",
@@ -9841,7 +10258,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "California - Remote",
    "Hub - San Francisco",
@@ -9880,7 +10297,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "California - Remote",
    "Hub - San Francisco",
@@ -9919,7 +10336,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - New York",
    "Hub - San Francisco",
@@ -9956,7 +10373,7 @@
    "Accel",
    "Capital One Ventures"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hub - San Francisco",
    "Hub - New York",
@@ -10028,7 +10445,7 @@
    "NEA",
    "Matrix"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -10063,7 +10480,7 @@
    "NEA",
    "Matrix"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "NYC"
   ],
@@ -10096,7 +10513,7 @@
    "Hustle Fund",
    "Weekend Fund"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -10129,7 +10546,7 @@
    "Hustle Fund",
    "Weekend Fund"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -10163,7 +10580,7 @@
    "General Catalyst",
    "Primary"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY"
   ],
@@ -10231,7 +10648,7 @@
    "General Catalyst",
    "Primary"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY"
   ],
@@ -10333,7 +10750,7 @@
    "General Catalyst",
    "Primary"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City, NY"
   ],
@@ -10367,7 +10784,7 @@
    "Primary Venture Partners",
    "Lerer Hippeau"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York"
   ],
@@ -10402,7 +10819,7 @@
    "a16z",
    "Foundation Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office"
   ],
@@ -10437,7 +10854,7 @@
    "a16z",
    "Foundation Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office"
   ],
@@ -10472,7 +10889,7 @@
    "a16z",
    "Foundation Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City Office"
   ],
@@ -10542,7 +10959,7 @@
    "Scale Venture Partners",
    "Meritech"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York Office"
   ],
@@ -10577,7 +10994,7 @@
    "Scale Venture Partners",
    "Meritech"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York Office"
   ],
@@ -10612,7 +11029,7 @@
    "Scale Venture Partners",
    "Meritech"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York Office"
   ],
@@ -10647,7 +11064,7 @@
    "Scale Venture Partners",
    "Meritech"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York Office"
   ],
@@ -10718,7 +11135,7 @@
    "FPV Ventures",
    "Redesign Health"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "New York City"
@@ -10755,7 +11172,7 @@
    "FPV Ventures",
    "Redesign Health"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York City",
    "New York City"
@@ -10790,7 +11207,7 @@
    "Kleiner Perkins",
    "NFDG"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -10824,7 +11241,7 @@
    "Kleiner Perkins",
    "NFDG"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York"
   ],
@@ -10858,7 +11275,7 @@
    "a16z",
    "Ribbit Capital"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York",
    "San Francisco"
@@ -10929,7 +11346,7 @@
    "CRV",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - San Francisco, New York City, Austin",
    "AMER"
@@ -10965,7 +11382,7 @@
    "CRV",
    "GV"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "Hybrid - San Francisco, New York City",
    "Office - New York City",
@@ -11002,7 +11419,7 @@
    "Lightspeed",
    "Morgan Stanley"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
    "Austin",
@@ -11040,7 +11457,7 @@
    "83North",
    "Pitango"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York City"
@@ -11075,7 +11492,7 @@
    "83North",
    "Pitango"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, New York",
    "New York City"
@@ -11214,7 +11631,7 @@
    "Baillie Gifford",
    "Atomico"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY; Silicon Valley, CA; USA Remote",
    "New York"
@@ -11249,7 +11666,7 @@
    "Baillie Gifford",
    "Atomico"
   ],
-  "last_seen_open": "2026-12-06T14:20:54+00:00",
+  "last_seen_open": "2026-12-07T13:02:18+00:00",
   "locations": [
    "New York, NY; USA Remote",
    "New York"

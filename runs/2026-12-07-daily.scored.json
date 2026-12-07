@@ -1,0 +1,515 @@
+[
+ {
+  "id": "3aa746beb1",
+  "key": "Kaizen Labs|Senior Deployment Strategist, Cleared (TS/SCI)|https://jobs.ashbyhq.com/kaizenlabs/218a20e2-b5ee-4cbb-b7ed-7c1a0afc5a86",
+  "track": "ai",
+  "company": "Kaizen Labs",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "~$35M total ($21M Series A)",
+   "investors": [
+    "NEA",
+    "Andreessen Horowitz",
+    "Accel",
+    "776"
+   ],
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Senior Deployment Strategist, Cleared (TS/SCI)",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/218a20e2-b5ee-4cbb-b7ed-7c1a0afc5a86",
+  "locations": [
+   "Washington, D.C.",
+   "New York, NY"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-09-16T14:53:25.808000+00:00",
+  "salary": "$170K - $220K",
+  "department": "Customer Operations",
+  "degree_mention": false,
+  "description": "Government technology has failed citizens, veterans, public servants, and service members for decades.\n\n\n\nKaizen powers America’s application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presidential library. The marketplace DoW uses to procure counter-drone systems to protect lives and critical infrastructure. The system a Veteran uses to access benefits. We build systems of record, of national consequence. Our AI-native modules and harness allow us to do so in weeks, not years.\n\n\n\nThis year, our revenue has grown 35x. Next year, our software will serve over 100 million Americans across dozens of federal agencies.\n\n\n\nFounded in 2022 and based in New York City and DC, Kaizen has raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital.\n\n\n\n\nCLEARANCE AND ELIGIBILITY\n\nThis role requires an active Top Secret or TS/SCI clearance. United States citizenship is required, because it is a condition of eligibility for the clearance the role depends on.\n\n\n\n\nLOCATION\n\nThis is a hybrid role based out of our New York or DC. Candidates must reside or be able to commute to New York City or DC to work out of our office at least four times a week (Monday - Thursday).\n\n\n\n\nTHE ROLE\n\nYou'll own the full implementation journey for Kaizen's federal customers: scoping the rollout, configuring the platform, training agency staff, and staying in the room until the deployment is actually adopted, not just launched. You'll work inside classified and accredited environments where every integration decision has to account for what data can move where, and you'll partner closely with the engineering team to make sure what gets shipped actually fits how the agency operates.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own end-to-end federal implementations: discovery, scoping, configuration, data migration, integrations, training, go-live, and post-launch support.\n\n - Lead onboarding for agency stakeholders and career staff, translating what they actually need into a rollout plan that survives contact with a live agency.\n\n - Work inside classification and data-handling constraints as a design input, not an obstacle, coordinating closely with engineering on what can be built and how.\n\n - Translate patterns from the field back to Product and Engineering: edge cases, workflow gaps, and the things agencies never put in the RFP but need on day one.\n\n - Act as the connective tissue between customer-facing implementation and the engineers building against Foundry, AIP, and Maven Smart System, so what ships matches what was promised.\n\n - Build the playbooks, templates, and internal documentation that make the next federal deployment faster than this one.\n\n - Guide public sector partners through the actual change management of replacing a legacy system, not just the technical cutover.\n\n\n\n\nWHAT YOU'LL BRING\n\n - 5+ years in SaaS implementation, onboarding, solutions engineering, or a product-adjacent delivery role (Implementation Consultant, Solutions Architect, Technical Program Manager), with a track record of owning multi-stakeholder rollouts.\n\n - Technical fluency: comfortable working with APIs, data models, and system configurations, and able to hold your own in a conversation with engineers about integration tradeoffs.\n\n - Experience translating customer requirements into implementation plans and technical workflows, not just a status tracker.\n\n - Comfort operating inside classi",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "3aa746beb1",
+   "rating": "Stretch",
+   "reason": "The role owns federal deployments, which fits his stakeholder-facing pipeline work, but it is mostly SaaS implementation and change management and needs 5+ years of delivery experience.",
+   "gap": "requires active TS/SCI clearance; implementation-consulting background",
+   "office": "Hybrid, 4 days/wk (Mon–Thu) in NYC or DC office",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York"
+  }
+ },
+ {
+  "id": "6ae17c529e",
+  "key": "Kaizen Labs|Deployment Strategist (Cleared)|https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb",
+  "track": "ai",
+  "company": "Kaizen Labs",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "~$35M total ($21M Series A)",
+   "investors": [
+    "NEA",
+    "Andreessen Horowitz",
+    "Accel",
+    "776"
+   ],
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Deployment Strategist (Cleared)",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb",
+  "locations": [
+   "New York, NY",
+   "Washington, D.C."
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-10-02T19:20:45.727000+00:00",
+  "salary": "$140K - $180K",
+  "department": "Customer Operations",
+  "degree_mention": false,
+  "description": "Government technology has failed citizens, veterans, public servants, and service members for decades.\n\n\n\nKaizen powers America’s application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presidential library. The marketplace DoW uses to procure counter-drone systems to protect lives and critical infrastructure. The system a Veteran uses to access benefits. We build systems of record, of national consequence. Our AI-native modules and harness allow us to do so in weeks, not years.\n\n\n\nThis year, our revenue has grown 35x. Next year, our software will serve over 100 million Americans across dozens of federal agencies.\n\n\n\nFounded in 2022 and based in New York City and DC, Kaizen has raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital.\n\n\nLOCATION\n\nThis is a hybrid role based out of our New York or DC. Candidates must reside in New York or DC and be able to commute to work out of our office at least four times a week (Monday - Thursday).\n\n\n\n\nCLEARANCE AND ELIGIBILITY\n\nThis role requires an active Top Secret or TS/SCI clearance. United States citizenship is required, because it is a condition of eligibility for the clearance the role depends on.\n\n\n\n\nTHE ROLE\n\nYou'll own the full implementation journey for Kaizen's federal customers: scoping the rollout, configuring the platform, training agency staff, and staying in the room until the deployment is actually adopted, not just launched. You'll work inside classified and accredited environments where every integration decision has to account for what data can move where, and you'll partner closely with the engineering team to make sure what gets shipped actually fits how the agency operates.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own end-to-end federal implementations: discovery, scoping, configuration, data migration, integrations, training, go-live, and post-launch support.\n\n - Lead onboarding for agency stakeholders and career staff, translating what they actually need into a rollout plan that survives contact with a live agency.\n\n - Work inside classification and data-handling constraints as a design input, not an obstacle, coordinating closely with engineering on what can be built and how.\n\n - Translate patterns from the field back to Product and Engineering: edge cases, workflow gaps, and the things agencies never put in the RFP but need on day one.\n\n - Act as the connective tissue between customer-facing implementation and the engineers building, so what ships matches what was promised.\n\n - Build the playbooks, templates, and internal documentation that make the next federal deployment faster than this one.\n\n - Guide public sector partners through the actual change management of replacing a legacy system, not just the technical cutover.\n\n\n\n\nWHAT YOU'LL BRING\n\n - 3+ years in SaaS implementation, onboarding, solutions engineering, or a product-adjacent delivery role (Implementation Consultant, Solutions Architect, Technical Program Manager), with a track record of owning multi-stakeholder rollouts.\n\n - Technical fluency: comfortable working with APIs, data models, and system configurations, and able to hold your own in a conversation with engineers about integration tradeoffs.\n\n - Experience translating customer requirements into implementation plans and technical workflows, not just a status tracker.\n\n - Comfort operating inside classified or otherwise accredited environments, or a cle",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "6ae17c529e",
+   "rating": "Stretch",
+   "reason": "He has data-migration, pipeline and cross-functional delivery experience, but the job is federal SaaS rollout and training, not applied ML or data problem-solving.",
+   "gap": "requires active TS/SCI clearance; implementation-consulting background",
+   "office": "Hybrid, 4 days/wk (Mon–Thu) in NYC or DC office",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York"
+  }
+ },
+ {
+  "id": "0b1a6d4692",
+  "key": "Kaizen Labs|AI/ML Engineer|https://jobs.ashbyhq.com/kaizenlabs/9d7babf0-5bf7-4629-9d0c-f2095d4bf749",
+  "track": "ds",
+  "company": "Kaizen Labs",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "~$35M total ($21M Series A)",
+   "investors": [
+    "NEA",
+    "Andreessen Horowitz",
+    "Accel",
+    "776"
+   ],
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "AI/ML Engineer",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/9d7babf0-5bf7-4629-9d0c-f2095d4bf749",
+  "locations": [
+   "New York, NY"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-11-12T20:20:51.712000+00:00",
+  "salary": "$240K - $280K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "Government technology has failed citizens, veterans, public servants, and service members for decades.\n\n\n\nKaizen powers America’s application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presidential library. The marketplace DoW uses to procure counter-drone systems to protect lives and critical infrastructure. The system a Veteran uses to access benefits. We build systems of record, of national consequence. Our AI-native modules and harness allow us to do so in weeks, not years.\n\n\n\nThis year, our revenue has grown 35x. Next year, our software will serve over 100 million Americans across dozens of federal agencies.\n\n\n\nFounded in 2022 and based in New York City and DC, Kaizen has raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital.\n\nLocation\n\nNew York, NY (Hybrid). In office Monday to Thursday. Candidates must live in or be able to commute to New York City.\n\n \n\nThe Role\n\nMost companies building with AI connect someone else's models to their software. Kaizen's AI-native platform turns requirements into working applications, and today much of that intelligence comes from general-purpose models that carry capabilities we don't need, lack knowledge we do, and leave us and our customers paying frontier-model token costs for intelligence we don't control. This role changes that. You'll fine-tune, adapt and distill open-weight models into specialized intelligence Kaizen owns, and prove where it beats the general-purpose alternative. The goal isn't the biggest model or the most papers: it's public-sector software that works better, costs less to run, and is harder to replicate.\n\n \n\nWhat You'll Do\n\n - Fine-tune, adapt and distill open-weight models for requirements interpretation, code generation, repository understanding, structured output and software validation.\n\n - Own the experiment loop: curate datasets, build training pipelines, and test architectures and techniques until a promising idea becomes a working model.\n\n - Build evaluations on real software engineering tasks that set baselines, expose failure modes, and separate real gains from benchmark noise.\n\n - Work with platform engineers to find where current models fall short, then build the capabilities that close those gaps and ship them into production.\n\n - Experiment with supervised fine-tuning, synthetic data, preference optimization and reinforcement learning to improve model behavior on specialized tasks.\n\n - Deliver applications built around each customer's needs without frontier-model token spend, so public budgets go to residents, not inference.\n\n - Lay the groundwork (datasets, evals, research practices) for Kaizen to eventually train its own models from scratch.\n\n \n\nWhat You'll Bring\n\n - Hands-on experience training, fine-tuning or adapting language models. You've worked with model weights, not just model APIs or prompts.\n\n - Strong software engineering fundamentals. You build reliable training pipelines, debug complex systems, and write code other engineers build on.\n\n - Strong Python and PyTorch, with a working understanding of transformer architectures, tokenization and language model training.\n\n - Something you've built that shows real model engineering ability: a fine-tuned model, an original training approach, or a meaningful open-source ML contribution. Industry, research or independent work all count; demonstrated ability matters more than years or",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "0b1a6d4692",
+   "rating": "Stretch",
+   "reason": "His production ML pipeline experience is relevant, but the core job is fine-tuning and distilling open-weight LLMs in PyTorch, which he has not done.",
+   "gap": "LLM fine-tuning/model-weights heavy",
+   "office": "Hybrid, Mon–Thu in NYC office",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI-native software replacing legacy systems for US federal agencies"
+  }
+ },
+ {
+  "id": "fc62f3d3a0",
+  "key": "Reflexivity|Machine Learning and AI Engineer - New York|https://reflexivity.firststage.co/jobs?gh_jid=5018731007",
+  "track": "ai",
+  "company": "Reflexivity",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$30M Series B (2024); total unverified",
+   "investors": [
+    "Greycroft",
+    "Interactive Brokers",
+    "General Catalyst"
+   ],
+   "what": "AI investment research (formerly Toggle AI); Machine Learning and AI Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Machine Learning and AI Engineer - New York",
+  "url": "https://reflexivity.firststage.co/jobs?gh_jid=5018731007",
+  "locations": [
+   "New York",
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-01-08T15:11:46-05:00",
+  "salary": "$180K–$300K",
+  "department": "Machine Learning & AI",
+  "degree_mention": false,
+  "description": "You have built real AI systems that ship, break, and get fixed under pressure. You care less about model demos and more about decisions that move capital. You want your work used daily by professional investors, not buried in notebooks. You are comfortable owning hard problems end to end.\n The Role, In Plain English\n You will build and evolve the AI systems that power Reflexivity’s investment insights. This role exists because off-the-shelf models and generic pipelines are not enough. You will work at the intersection of reasoning engines, proprietary data, and real market impact. Your work directly affects how investors understand earnings, risk, and market catalysts.\n What You’ll Be Responsible For\n Design, fine-tune, and deploy ML and LLM-driven systems used in production by professional investors\n Build and maintain inference pipelines that are fast, observable, and reliable\n Integrate OpenAI, Gemini, and Anthropic models into reasoning and knowledge systems\n Work closely with backend engineers to productionize models in Golang-based services\n Improve signal quality, not just model accuracy\n Review code and designs with a bias toward long-term maintainability\n What “Good” Looks Like in This Role\n After 3 months: You understand the product, data flows, and investor use cases deeply. You ship meaningful improvements.\n After 6 months: You own major parts of the AI stack. Your work improves insight quality and latency measurably.\n After 12 months: You are a technical reference point for AI decisions. You raise the bar for how AI is built at Reflexivity.\n Who You Are (Must-Haves)\n 5 plus years building ML or applied AI systems in production\n Startup experience working on a core product, not a side project\n Strong Python skills and experience integrating with backend systems\n Hands-on experience with AI-assisted coding tools like Cursor or Claude Code\n Fintech experience or strong personal investment background\n Comfortable owning outcomes, not just tasks\n Nice-to-Haves (Not Deal Breakers)\n Experience with LLM reasoning systems or knowledge graphs\n Exposure to Golang-based ML integrations\n Prior experience supporting investor-facing products\n How We Work\n In-office team with high trust and high ownership\n Direct communication, minimal process, strong opinions backed by data\n Engineers are expected to think about product impact, not just code\n We move fast when it matters and slow down when correctness matters more\n Why This Role Is Worth Your Time\n Direct influence on how professional investors make decisions\n Hard problems at the edge of AI, data, and finance\n Real ownership and technical autonomy\n Senior peers who care about quality and outcomes\n Compensation &amp; Practicalities\n Base salary: $180,000 to $300,000 depending on experience\n Equity included\n In-office role based in New York\n No agency candidates\n Salary Range\n $180,000 &mdash; $300,000 USD",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "fc62f3d3a0",
+   "rating": "Good",
+   "reason": "His 4.5 years of end-to-end production ML at a scaling startup and daily Claude Code use match the must-haves. The work is LLM inference pipelines for investors.",
+   "gap": "LLM/inference-heavy, Golang backend, investing domain",
+   "office": "In-office NYC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI investment research (formerly Toggle AI); Machine Learning and AI Engineer listing in New York"
+  }
+ },
+ {
+  "id": "9a0b0e0b15",
+  "key": "Bedrock Robotics|Machine Learning Engineer: Evaluation|https://jobs.ashbyhq.com/bedrock-robotics/5c2c834d-61f1-4ec9-812b-8665a9f5024d",
+  "track": "ds",
+  "company": "Bedrock Robotics",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$350M+ total ($270M Series B)",
+   "investors": [
+    "CapitalG",
+    "Valor Atreides AI Fund"
+   ],
+   "what": "Autonomous construction equipment; several Data Scientist listings",
+   "verified": true,
+   "hq": "San Francisco, CA (data scientist roles listed in New York)"
+  },
+  "vc_rank": 1,
+  "title": "Machine Learning Engineer: Evaluation",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/5c2c834d-61f1-4ec9-812b-8665a9f5024d",
+  "locations": [
+   "San Francisco, CA",
+   "New York, NY"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-01-31T03:47:45.924000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\nMachine Learning Engineer:  Evaluation \n\nBedrock is bringing autonomy to the construction industry! We’re a group of veterans from the autonomous vehicle industry who are passionate about bringing the benefits of automation to areas in the construction industry currently underserved by the market.\n\nWe’re looking for a highly motivated engineer with experience evaluating complex ML systems deployed in the real world. Your Mission: Translate the infinite nuance of the built world into actionable, AI-native evaluations that accelerate Bedrock Operator adoption. \n\nThe ideal candidate has hands-on experience in building evaluation systems and designing and executing statistical tests to gauge performance deltas between system iterations. More importantly, you’ve iterated on complex ML systems run in production environments, and you understand the complexities that come with it.\n\n\n\n\nWHAT YOU’LL DO:\n\n\n\n\nDESIGN AND MAINTAIN EVAL SYSTEMS:\n\n - Build pipelines for measuring system performance – across open loop and closed loop simulation, hardware in the loop systems, and field data from Bedrock Operator equipped machinery. Excite other teams to gain insights earlier in the development cycle through streamlined workflows.\n\n\nDEVELOP METRICS:\n\n - Connect product goals and system behavior - by bridging real-world specification to measurable indicators from logged data. Empower confident decision making from parameter tuning to program planning by slicing through the noise and delivering objective insights.\n\n\nCLASSIFY DATA SOURCES FOR TRAINING AND TESTING:\n\n - Implement infrastructure and classifiers - to self-annotate data and allow creation of datasets for a variety of training and evaluation use cases. Leverage models to source rich annotations for massive datasets to accelerate model iteration.\n\n\nPREDICT SYSTEM PERFORMANCE:\n\n - Model metrics and interpret results - from various sources ranging from raw sensor data to key leading indicators. Determine whether new construction sites pose hidden challenges and drive business decisions about deployment readiness.\n\n\n\n\nWHAT WE’RE LOOKING FOR:\n\n - Engineers who are currently Senior or Staff level with 5+ years of professional software engineerin",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "9a0b0e0b15",
+   "rating": "Stretch",
+   "reason": "He designs statistical tests between system versions, but this role evaluates autonomy systems for robotics and requires a 5+ year senior SWE track record.",
+   "gap": "robotics/AV eval; 5+ yrs SWE required",
+   "office": "Hybrid NYC or SF (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Autonomous construction equipment; several Data Scientist listings"
+  }
+ },
+ {
+  "id": "9343a71422",
+  "key": "Bedrock Robotics|Data Scientist, Simulation|https://jobs.ashbyhq.com/bedrock-robotics/17436796-0449-4dc2-81da-1e25e83fcb3f",
+  "track": "ds",
+  "company": "Bedrock Robotics",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$350M+ total ($270M Series B)",
+   "investors": [
+    "CapitalG",
+    "Valor Atreides AI Fund"
+   ],
+   "what": "Autonomous construction equipment; several Data Scientist listings",
+   "verified": true,
+   "hq": "San Francisco, CA (data scientist roles listed in New York)"
+  },
+  "vc_rank": 1,
+  "title": "Data Scientist, Simulation",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/17436796-0449-4dc2-81da-1e25e83fcb3f",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-11-25T19:45:45.797000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": true,
+  "description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\n\n\nABOUT THE ROLE\n\nBedrock Robotics is hiring a Data Scientist to lead the work on Simulation: measuring how realistic our simulator is, and when its results can be trusted. In this role, you will operate as a senior technical individual contributor, partnering closely with simulation, autonomy, machine learning, and evaluation teams to compare simulated runs with real-world data generated by autonomous construction machines and their operators.\n\n\n\nYou will own the statistical methods behind simulation-based testing (realism metrics, calibration against field data, and the design of simulation experiments) while helping establish foundational practices for how data science is applied at Bedrock. This role is ideal for a senior-to-staff-level data scientist with a strong statistics foundation and experience with simulation or physical systems, who enjoys working close to the engineers building the simulator.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own data science for simulation, focusing on the gaps between simulation and the field that most affect release decisions\n\n - Analyze field logs and simulated runs side by side to find where simulated machine, soil, and truck behavior departs from reality\n\n - Define and track realism metrics that compare distributions of simulated and real behavior (cycle times, bucket fill, arm trajectories, soil response, truck interactions) across simulator versions\n\n - Design simulation experiments (number of runs, scenario mix, variance reduction, sequential tests) so comparisons between software versions are powered and unbiased\n\n - Collaborate closely with simulation and data engineering teams to extract scenarios from field logs and keep simulated and real data comparable\n\n - Communicate findings clearly to technical and non-technical stakeholders, influencing roadmap and design decisions\n\n - Contribute to the foundation of data science practices at Bedrock, helping shape how future work and teams scale\n\n - Validate simulation as a predictor: measure how well simulation results predict field outcomes of software releases, and set when a simulation result is strong enough to act on\n\n - Calibrate simulator parameters (for example terrain material properties) agai",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "9343a71422",
+   "rating": "Good",
+   "reason": "His experiment design, variance reduction and causal-inference skills carry over to powering simulator comparisons, though calibrating against physical systems is a new domain.",
+   "gap": "physical-systems/simulation domain; degree mentioned",
+   "office": "Hybrid NYC or SF (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Autonomous construction equipment; several Data Scientist listings"
+  }
+ },
+ {
+  "id": "b41a886243",
+  "key": "Bedrock Robotics|Data Scientist, Safety|https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a",
+  "track": "ds",
+  "company": "Bedrock Robotics",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$350M+ total ($270M Series B)",
+   "investors": [
+    "CapitalG",
+    "Valor Atreides AI Fund"
+   ],
+   "what": "Autonomous construction equipment; several Data Scientist listings",
+   "verified": true,
+   "hq": "San Francisco, CA (data scientist roles listed in New York)"
+  },
+  "vc_rank": 1,
+  "title": "Data Scientist, Safety",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-02T13:35:42.290000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": true,
+  "description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\n\n\nABOUT THE ROLE\n\nBedrock Robotics is hiring a Data Scientist to lead the work on Safety: estimating the risk of our autonomous machines on real job sites, and deciding with data when a release, a site, or a new operating condition is safe enough. In this role, you will operate as a senior technical individual contributor, partnering closely with safety, autonomy, perception, and evaluation teams to measure risk from real-world data generated by autonomous construction machines and their operators.\n\n\n\nYou will own the statistical methods behind our safety case (exposure and event-rate estimation, risk models built from rare events and near-misses, and release qualification tests) while helping establish foundational practices for how data science is applied at Bedrock. This role is ideal for a senior-to-staff-level data scientist with experience in safety-critical systems who can make sound decisions from small numbers of events.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own data science for safety, focusing on the risks that most affect releases, new sites, and new operating conditions\n\n - Analyze machine telemetry, perception outputs, and site data to find and characterize safety events, near-misses, and their precursors\n\n - Define and track safety metrics: exposure (e.g., people and vehicles near the machine), event and near-miss rates, and perception recall on safety-critical objects, with uncertainty\n\n - Design and evaluate the statistical tests that qualify software releases and new sites for autonomy, in partnership with engineering and safety teams\n\n - Collaborate closely with ML platform and data engineering teams to ensure data is accessible, reliable, and fit for analysis\n\n - Communicate findings clearly to technical and non-technical stakeholders, influencing roadmap and design decisions\n\n - Contribute to the foundation of data science practices at Bedrock, helping shape how future work and teams scale\n\n - Build risk models that combine exposure, detection performance, and severity into estimates of incident rates, and keep them current as the fleet grows\n\n - Estimate rare-event rates from few or no observed events, using near-miss and surrogate measures, simulation, and replay of lo",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "b41a886243",
+   "rating": "Stretch",
+   "reason": "His statistical depth and survival-style rate modeling help, but the role wants prior safety-critical systems experience and rare-event risk estimation for autonomy.",
+   "gap": "safety-critical/AV domain; degree mentioned",
+   "office": "Hybrid NYC or SF (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Autonomous construction equipment; several Data Scientist listings"
+  }
+ },
+ {
+  "id": "210a2c8481",
+  "key": "Bedrock Robotics|Data Scientist, Data Understanding|https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b",
+  "track": "ds",
+  "company": "Bedrock Robotics",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$350M+ total ($270M Series B)",
+   "investors": [
+    "CapitalG",
+    "Valor Atreides AI Fund"
+   ],
+   "what": "Autonomous construction equipment; several Data Scientist listings",
+   "verified": true,
+   "hq": "San Francisco, CA (data scientist roles listed in New York)"
+  },
+  "vc_rank": 1,
+  "title": "Data Scientist, Data Understanding",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-01T22:00:16.857000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": true,
+  "description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\n\n\nABOUT THE ROLE\n\nBedrock Robotics is hiring a Data Scientist to lead the work on Data Understanding: how we collect, select, label, and measure the data our machine learning models are trained and evaluated on. In this role, you will operate as a senior technical individual contributor, partnering closely with machine learning engineers, evaluation, and annotation operations teams to turn thousands of hours of logs from autonomous construction machines and their operators into well-sampled, well-labeled datasets.\n\n\n\nYou will own the methods behind our labeling and golden-set programs (sampling design, label quality measurement, and the mix of human, model, and LLM/VLM review). You will prototype ML models to test new ideas and build initial sets. You will explore the resulting data to help shape what Bedrock should do next from a collection, modelling or autonomy POV.\n\n\n\nThis role is ideal for a senior-to-staff-level data scientist who has worked on similar work flows for autonomous vehicles, or video models in a different industry.\n\n\n\n\nWHAT YOU'LL DO\n\n - Measure and improve the quality of data collection across the fleet: completeness, sensor and log health, and coverage of the conditions our models need\n\n - Design sampling strategies (stratified, importance, active learning) that select data for labeling, training, and evaluation with known statistical properties\n\n - Build and maintain golden sets for key models and metrics, with documented selection, versioning, and coverage\n\n - Design labeling workflows that combine human annotators, ML models, and LLM/VLM reviewers; calibrate rubrics, evaluate annotation vendors, and measure when automated review can replace human review\n\n - Define and track dataset quality metrics: label accuracy against golden sets, inter-annotator agreement, coverage of key slices, and diversity\n\n - Build quick ML models (classifiers, embedding-based retrieval) to pre-label data and find coverage gaps, label errors, and rare events worth labeling\n\n - Use fleet data proactively to show what is happening across machines and sites, and recommend where autonomy and data collection should go next\n\n - Collaborate closely with ML platform and data engineerin",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "210a2c8481",
+   "rating": "Stretch",
+   "reason": "His sampling and metric skills apply, but the work is labeling and golden-set design for AV or video model data, with LLM/VLM review he has not done.",
+   "gap": "AV/video-data labeling domain",
+   "office": "Hybrid NYC or SF (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Autonomous construction equipment; several Data Scientist listings"
+  }
+ },
+ {
+  "id": "19ab1f6a3a",
+  "key": "Bedrock Robotics|Data Scientist, Bedrock Intelligence|https://jobs.ashbyhq.com/bedrock-robotics/1b0a1c72-4f0e-4912-a295-a4076511e81e",
+  "track": "ds",
+  "company": "Bedrock Robotics",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$350M+ total ($270M Series B)",
+   "investors": [
+    "CapitalG",
+    "Valor Atreides AI Fund"
+   ],
+   "what": "Autonomous construction equipment; several Data Scientist listings",
+   "verified": true,
+   "hq": "San Francisco, CA (data scientist roles listed in New York)"
+  },
+  "vc_rank": 1,
+  "title": "Data Scientist, Bedrock Intelligence",
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/1b0a1c72-4f0e-4912-a295-a4076511e81e",
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-11-25T19:43:01.414000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\n\n\nABOUT THE ROLE\n\nBedrock Robotics is hiring a Data Scientist to lead the work on Bedrock Intelligence, the product that turns data from construction machines into productivity metrics for our customers and our own teams. In this role, you will operate as a senior technical individual contributor, partnering closely with product, machine learning, backend, and customer-facing teams to extract insights from complex, real-world data generated by autonomous construction machines and their operators.\n\n\n\nYou will work across the full data science lifecycle (problem framing, analysis, measurement, and communication) while helping establish foundational practices for how data science is applied at Bedrock. This role is ideal for a senior-to-staff-level data scientist who enjoys operating in ambiguous problem spaces, working close to production systems and customers, and delivering insights that directly influence product and business decisions.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own and execute data science work for Bedrock Intelligence, focusing on the highest-impact analytical problems for customers and internal teams\n\n - Analyze machine telemetry, operational data, and user workflows to surface insights that improve job-site productivity, machine utilization, and safety\n\n - Define and track the productivity metrics we report to customers (loads, cycle times, truck waits, utilization, fuel), and validate their accuracy against ground truth\n\n - Collaborate closely with ML platform and data engineering teams to ensure data is accessible, reliable, and fit for analysis\n\n - Communicate findings clearly to technical and non-technical stakeholders, influencing roadmap and design decisions\n\n - Contribute to the foundation of data science practices at Bedrock, helping shape how future work and teams scale\n\n - Build models when needed to forecast productivity, site throughput, or customer return on investment\n\n - Work with customers and commercial teams to turn their questions into analyses, recurring reports, and product features\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nRequired\n\n - Experience defining metrics for a data product or customer-facing reporting, and explaining numbers to non-technical audiences\n\n - 5+",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "19ab1f6a3a",
+   "rating": "Good",
+   "reason": "A foundational, ambiguous DS role that defines customer-facing metrics and forecasts throughput and ROI, a close match to his metric-definition and forecasting work at PrizePicks.",
+   "gap": "B2B/telemetry domain; asks 5+ yrs",
+   "office": "Hybrid NYC or SF (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Autonomous construction equipment; several Data Scientist listings"
+  }
+ },
+ {
+  "id": "edb94d9bbf",
+  "key": "David AI|Deployment Strategist|https://jobs.ashbyhq.com/david-ai/411e7a65-238a-4756-b427-a79d2e8f27b7",
+  "track": "ai",
+  "company": "David AI",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$50M Series B (2025); total unverified",
+   "investors": [
+    "Meritech",
+    "NVIDIA",
+    "First Round Capital"
+   ],
+   "what": "Audio data research lab for AI models; Research Scientist listing",
+   "verified": true,
+   "hq": "San Francisco, CA (job listing cites a New York City team)"
+  },
+  "vc_rank": 0,
+  "title": "Deployment Strategist",
+  "url": "https://jobs.ashbyhq.com/david-ai/411e7a65-238a-4756-b427-a79d2e8f27b7",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2026-10-20T19:44:03.585000+00:00",
+  "salary": "$160K - $240K",
+  "department": "GTM",
+  "degree_mention": false,
+  "description": "ABOUT DAVID AI\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n\n\n\nABOUT OUR FORWARD DEPLOYED TEAM\n\nOur Forward Deployed team works side-by-side with customers on their most critical initiatives, turning complexity into clarity and strategy into action. Embedded deeply within customer organizations and connected tightly to product, research, and engineering, we ensure that every engagement creates meaningful impact for customers and accelerates the evolution of David AI.\n\n\n\n\nABOUT THIS ROLE\n\nDavid AI is hiring a Deployment Strategist to serve as a trusted partner to customers on their most critical audio AI initiatives, shaping strategy and guiding them on their approach to audio training. You’ll work closely with senior stakeholders to uncover opportunities, define priorities, and design solutions that enable David AI to deliver consistently high-quality outcomes to our customers.\n\n\n\n\nIN THIS ROLE, YOU WILL\n\n - Lead our customer journeys end-to-end, from ideation to launch.\n\n - Build and foster strong customer connections and consultative relationships across multiple business units and levels within customer organizations.\n\n - Translate customer objectives and collaborate with our research and engineering teams to build actionable strategies that guide long-term success.\n\n - Uncover new opportunities within accounts by identifying where David AI’s data and research insights can add value.\n\n - Develop and execute strategic account plans that build stakeholder alignment, guide customers through their decision and review process, and advance opportunities with mutual close plans.\n   \n   \n\n\nYOUR BACKGROUND LOOKS LIKE\n\n - 4 to 10+ years of relevant experience (e.g., deployment strategy, consulting, product or program management, founder, etc.), ideally at a fast-growing startup or technology company.\n\n - Familiarity with the AI training lifecycle and have strong technical intuition for what makes high-quality training data for advanced AI systems.\n\n - Skill in designing and executing building strategies to effectively capture, grow, and retain revenue.\n\n - Demonstrated excellence in verbal and written communication.\n\n - Proven project management expertise with high attention to detail and exceptional organizational ability.\n\n - Deep experience building and managing cooperative relationships across technical teams and senior executives.\n\n - Success thriving in dynamic, undefined situations, contributing to both the design and execution of solutions.\n   \n   \n\n\nBONUS POINTS IF YOU HAVE\n\n - A proven track record in B2B client-facing roles, including opportunity generation and closing complex solutions to technical customers.\n\n - Education or professional experience with CS, Engineering, Data Science, Statistics, or other STEM fields.\n\n - Proficiency in SQL, Python, or other data science-related programming languages.\n\n\n\n\nBENEFITS\n\n - Unlimited PTO.\n\n - Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n - FSA & HSA access.\n\n - 401k access.\n\n - Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n - Unlimited compan",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "edb94d9bbf",
+   "rating": "Stretch",
+   "reason": "His stakeholder partnering and SQL/Python skills are only bonus points. The core job is consultative account strategy and revenue growth with AI-lab customers.",
+   "gap": "account-management/sales-heavy, AI training-data domain",
+   "office": "On-site SF or NYC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Audio data research lab for AI models; Research Scientist listing"
+  }
+ },
+ {
+  "id": "3643599462",
+  "key": "David AI|Data Scientist|https://jobs.ashbyhq.com/david-ai/cb13e6d8-541a-407f-954f-ec59085ab127",
+  "track": "ds",
+  "company": "David AI",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$50M Series B (2025); total unverified",
+   "investors": [
+    "Meritech",
+    "NVIDIA",
+    "First Round Capital"
+   ],
+   "what": "Audio data research lab for AI models; Research Scientist listing",
+   "verified": true,
+   "hq": "San Francisco, CA (job listing cites a New York City team)"
+  },
+  "vc_rank": 0,
+  "title": "Data Scientist",
+  "url": "https://jobs.ashbyhq.com/david-ai/cb13e6d8-541a-407f-954f-ec59085ab127",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2026-11-03T22:54:08.186000+00:00",
+  "salary": "$155K - $220K",
+  "department": "Operations",
+  "degree_mention": false,
+  "description": "ABOUT DAVID AI\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n\n\n\nABOUT OUR DATA SCIENCE TEAM\n\nOur Data Science team turns the activity across our business into the insights, metrics, and data foundations that guide how we grow. We move fast, own our work end-to-end, and partner closely with product, engineering, research, operations, and go-to-market to make sure the company is working on the right problems, measuring what matters, and drawing data backed conclusions.\n\n\n\n\n\nABOUT THIS ROLE\n\nAs a Data Scientist at David AI, you'll turn our data into decisions. You'll help figure out what we should be building, measure whether it's working, and lay the foundation for how the company defines, stores, and trusts its data.\n\n\n\n\n\nIN THIS ROLE, YOU WILL\n\n - Work cross-functionally to identify the highest-leverage business problems and drive them to resolution.\n\n - Form and advocate your own point of view on what you and the broader team should prioritize, using data to shape the roadmap.\n\n - Define core metrics that measure the health of our business, products, and operations, and own the data dictionary that keeps them consistent across the company.\n\n - Own A/B experimentation end-to-end, from hypothesis and test design to analysis and ship decision.\n\n - Design and build reliable ETL pipelines and data models that make our data trustworthy, well-documented, and easy to use.\n\n - Work across the full range of data science, including experimentation, deep-dive analysis, forecasting, dashboards, and modeling.\n\n\n\n\nYOUR BACKGROUND LOOKS LIKE\n\n - 3+ years of experience working on a cross-functional team as a product Data Scientist.\n\n - Experience turning ambiguous problems into clear recommendations.\n\n - Experience working in a fast paced environment where you owned your work end-to-end.\n\n - Proficiency with AI coding tools and agentic workflows, grounded in the SQL and Python skills needed to validate their output.\n\n\n\n\nBONUS POINTS IF YOU HAVE\n\n - Hands-on experience building and maintaining ETL pipelines and data models (e.g., dbt, Airflow, Dagster).\n\n - Experience defining company-wide metrics, building a data dictionary, or setting up analytics governance.\n\n - Experience with audio data, data research companies, or LALM evaluations.\n\n\n\n\nBENEFITS\n\n - Unlimited PTO.\n\n - Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n - FSA & HSA access.\n\n - 401k access.\n\n - Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n - Unlimited company-sponsored Barry's classes.\n   \n   \n\n\nVISAS\n\nWe sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "3643599462",
+   "rating": "Strong",
+   "reason": "An early, ~70-person team where he would own A/B experimentation end to end, define company metrics, forecast and build dbt pipelines, all of which match his PrizePicks foundational DS work.",
+   "gap": "B2B AI-data business, not consumer",
+   "office": "On-site NYC or SF",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Audio data research lab for AI models; Research Scientist listing"
+  }
+ },
+ {
+  "id": "31abb2514e",
+  "key": "David AI|Forward Deployed Engineer, Evals|https://jobs.ashbyhq.com/david-ai/57b91ae0-0fd8-42f2-b91f-5224ef3f177c",
+  "track": "ai",
+  "company": "David AI",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$50M Series B (2025); total unverified",
+   "investors": [
+    "Meritech",
+    "NVIDIA",
+    "First Round Capital"
+   ],
+   "what": "Audio data research lab for AI models; Research Scientist listing",
+   "verified": true,
+   "hq": "San Francisco, CA (job listing cites a New York City team)"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Engineer, Evals",
+  "url": "https://jobs.ashbyhq.com/david-ai/57b91ae0-0fd8-42f2-b91f-5224ef3f177c",
+  "locations": [
+   "San Francisco",
+   "New York City"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2026-11-24T18:58:01.418000+00:00",
+  "salary": "$165K - $225K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "ABOUT DAVID AI\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n\n\n\nABOUT THIS ROLE\n\nWe're building David AI's first Forward Deployed Evals team. Voice models can only improve on what someone can measure, and most of what matters in voice has never been measured well. This team finds those gaps with our customers and builds the evals to close them.\n\nAs a Forward Deployed Engineer, Evals, you'll be the primary partner to a set of customers' research teams. In a typical week, you might spot a regression in the latest model checkpoint and design a targeted eval for it, build it end-to-end, calibrate findings against human ratings, and follow through to ensure the model improves.\n\nThis is a builder role that is intentionally cross-functional, requiring you to be capable across GTM, Ops, Product, Research, and Engineering to deliver on outcomes.\n\n\n\n\nIN THIS ROLE, YOU WILL\n\n - Be the evaluation partner to research teams at the world's leading AI labs: learn what they're trying to fix in their voice models, and find what they haven't thought to measure yet.\n\n - Dig into human and automated eval results, pin down exactly where and why a model fails, and decide which failures deserve a dedicated eval.\n\n - Go from idea to working eval in days, independently building whatever the problem calls for: human data pipelines, detectors trained on human labels, or synthetic test harnesses.\n\n - Make every number defensible: an eval you ship should track what people actually hear, and it should hold up when a senior researcher pushes on it.\n\n - Tell research leads what to focus on in their next checkpoint and why, with the data to back it up.\n\n - Productize what works, or turn it into a playbook the team can repeat.\n\n - Shape how forward deployed evals work at David AI as one of the first people on the team.\n\n\n\n\nYOUR BACKGROUND LOOKS LIKE\n\n - 2-7+ years of experience as a technical builder across engineering, product, operations, and research (we're hiring at multiple levels); this might have been as a forward deployed engineer, applied data scientist, ML engineer, product manager, management consultant, or something else entirely.\n\n - You're exceptional at building with AI agents, and you've personally built at least one ambitious thing you can walk us through in detail.\n\n - You move fast. You solve problems in days that might take someone else a month, and you own ambiguous, high-stakes work end to end.\n\n - Strong, demonstrated analytical chops: experiment design, statistics, and knowing whether a metric actually captures what you care about.\n\n - Strong customer presence: you have the credibility and clear communication to earn the trust of technical customers and senior stakeholders.\n\n - Excited to work in person in San Francisco or New York.\n\n\n\n\nBONUS POINTS IF YOU HAVE\n\n - Been a founder, or founding engineer/PM/etc. at a startup.\n\n - Experience with speech, audio, or voice models.\n\n - Built or published a benchmark you can share with us.\n\n - Experience working with human raters, annotation, or data-labeling workflows.\n\n - Worked at an AI data or evals company.\n\n\n\n\nBENEFITS\n\n - Unl",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "31abb2514e",
+   "rating": "Strong",
+   "reason": "The role explicitly welcomes applied data scientists and centers on experiment design, statistics, metric validity and building with AI agents, which match his A/B-testing and causal-inference record. It is an early-team role.",
+   "gap": "voice/audio model evals domain",
+   "office": "In-person SF or NYC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Audio data research lab for AI models; Research Scientist listing"
+  }
+ }
+]
