@@ -3485,3 +3485,18 @@
   verified: true
   source: discover 2026-12-07
   nyc_office: true
+
+# ── auto-discovered 2026-12-08 ──
+- name: CB Insights
+  ats: greenhouse
+  slug: cbinsights
+  stage: unverified
+  raised: unverified
+  investors:
+  - unverified
+  hq: New York, NY (unverified)
+  what: Market intelligence platform on private companies; a senior data scientist
+    posting appeared in search, but its location and current status are unconfirmed
+  verified: false
+  source: discover 2026-12-08
+  nyc_office: true

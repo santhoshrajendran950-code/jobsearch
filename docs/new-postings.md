@@ -4,6 +4,14 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Tue Dec 8, 2026 — 3 new roles (0 strong · 1 good · 2 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Staff Data Scientist, New Verticals](https://job-boards.greenhouse.io/flex/jobs/4758346005) | Flex<br><sub>Flexible rent-payment fintech</sub> | unverified<br><sub>funding unverified</sub> |  | Dec 7 |  | He would build the data foundation and pricing experiments for a new consumer fintech vertical, like his foundational dbt/BigQuery and experimentation work at PrizePicks. **Gap:** analytics/dbt-heavy, light ML; credit domain |
+| 2 | Stretch | [Applied ML Engineer, Knowledge Graph - New York](https://reflexivity.firststage.co/jobs?gh_jid=5315164007) | Reflexivity<br><sub>AI investment research (formerly Toggle AI); Machine Learning and AI Engineer listing in New York</sub> | Series B, $30M Series B (2024); total unverified<br><sub>Greycroft, Interactive Brokers, General Catalyst</sub> | New York preferred, remote possible (US Eastern hours) | Dec 7 | $182K–$232K | His Python, production ML ownership and statistical rigor help, but the job is LLM knowledge-graph extraction and evaluation, not tabular consumer modeling. **Gap:** LLM-heavy, finance/filings domain |
+| 3 | Stretch | [Machine Learning Scientist](https://job-boards.greenhouse.io/layerhealth/jobs/5498361008) | Layer Health<br><sub>LLM-based medical chart review for clinical teams. Posts ML engineer roles in Boston and NYC.</sub> | Series A, $21M Series A (Mar 2025); an unconfirmed second extension of about $8.5M is reported<br><sub>Define Ventures, Flare Capital Partners, GV, MultiCare Capital Partners, General Catalyst, Inception Health</sub> | In-office, Boston or NYC (days not stated) | Dec 7 | $180K–$250K | Early-stage, end-to-end applied ML matches his production ownership, but the core is LLM/NLP over clinical records with PyTorch/HuggingFace, outside his tabular experience. **Gap:** LLM/NLP-heavy, healthcare domain |
+
 ## Fri Dec 4, 2026 — 1 new role (0 strong · 0 good · 1 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |

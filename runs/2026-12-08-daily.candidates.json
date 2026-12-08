@@ -1,0 +1,128 @@
+[
+ {
+  "id": "1a995d04db",
+  "key": "Coral AI|Forward Deployed Engineer|https://jobs.ashbyhq.com/coralai/4fe1074a-4315-49d7-abe7-227a4cc887dd",
+  "track": "ai",
+  "company": "Coral AI",
+  "company_meta": {
+   "stage": "Seed or Series A (sources disagree)",
+   "raised": "$12.5M round (April 2026)",
+   "investors": [
+    "Lightspeed",
+    "Z47"
+   ],
+   "what": "AI agents for specialty healthcare admin work; ML Engineer (New York) listing",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/coralai/4fe1074a-4315-49d7-abe7-227a4cc887dd",
+  "locations": [
+   "New York City"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2026-12-07T23:12:48.387000+00:00",
+  "salary": "$150K - $220K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "ABOUT CORAL\n\nOur mission is to give every minute back to care. We automate the operational and administrative work that gets patients from a doctor's order to the care they need, across every part of healthcare.\n\nWe're at eight figures in revenue, growing 12x annualized. We process more than 2 million patients a month at 99.6% accuracy for some of the largest providers in the country. Our engineers have published research cited by OpenAI, and our board and investors include leaders from OpenAI, Bain, Lightspeed and Zapier.\n\nProviders have spent years stacking point tools, one for each step, and still rely on people to stitch them together. Coral runs the entire process instead, so there's nothing left to stitch.\n\nOur work has real human impact: patients get to care days sooner, and the teams behind them can say yes to more patients without adding to the pile.\n\n\nTHE ROLE\n\nYou'll take what we sell and make it real inside a customer's operation. Every provider runs on a different mix of EHRs, billing systems, payer portals and fax lines, and your job is to connect Coral to all of it and get them live, fast and without surprises.\n\nThis is an engineering role that sits with the customer. You'll own deployments end to end, from the solution design blueprint to go-live and the first weeks in production, and you'll be the person the customer's ops and IT teams trust when something breaks. What you learn in the field goes straight back into the product. You report to our CTO and work hand in hand with solution design, product engineering and our customer success team.\n\n\nRESPONSIBILITIES\n\n - Own technical delivery for customer deployments, from requirements to go-live\n\n - Build and run integrations with EHRs, billing systems, payer portals and document pipelines\n\n - Configure Coral's workflows to each customer's rules, payers and exceptions\n\n - Diagnose and fix production issues quickly, on-site or remote\n\n - Turn repeat deployment work into tooling, templates and scripts so the next rollout is faster\n\n - Bring customer feedback to product and engineering, and write down what you learn\n\n\nQUALIFICATIONS\n\n - 2-5 years of software engineering, ideally in a customer-facing, implementation or forward-deployed role\n\n - Strong in Python, Go or Java; comfortable with APIs, SQL and cloud infrastructure\n\n - You can sit with a customer's ops lead in the morning and debug an integration in the afternoon\n\n - Clear communicator with both technical and non-technical people\n\n - High ownership and comfort with ambiguity\n\n - Healthcare data (HL7, FHIR, X12), EHR integrations or OCR/LLM experience is a plus\n\n\nWHY CORAL?\n\n - Own a real piece of the plan: every seat carries part of our 2027 number\n\n - Win with winners: a small team from top companies who hate losing\n\n - Grow fast: the people who build it now will lead it\n\n - Be rewarded: competitive salary and meaningful equity\n\n\nBENEFITS\n\n - Daily lunch and dinner stipend\n\n - Medical, dental and vision\n\n - Wellhub membership\n\n - Team offsites, dinners and holiday parties\n\n - 401(k)\n\n\nWORKING ARRANGEMENT\n\n - Location: NYC office, 5 days a week\n\n - Travel: On-site at customers for kickoffs and go-lives\n\n - On-call: Shared rotation for the deployments you own\n\n - Pay: $150K - 220K base plus equity\n\n - Reports to: CTO\n\n - Hiring: Recruiter screen → hiring manager → technical interview → deployment case (scope and debug a real-style customer rollout) → founder conversation → references. We move fast and keep you updated ",
+  "already_in_pipeline": false
+ },
+ {
+  "id": "3611ea18ce",
+  "key": "Reflexivity|Applied ML Engineer, Knowledge Graph - New York|https://reflexivity.firststage.co/jobs?gh_jid=5315164007",
+  "track": "ds",
+  "company": "Reflexivity",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$30M Series B (2024); total unverified",
+   "investors": [
+    "Greycroft",
+    "Interactive Brokers",
+    "General Catalyst"
+   ],
+   "what": "AI investment research (formerly Toggle AI); Machine Learning and AI Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Applied ML Engineer, Knowledge Graph - New York",
+  "url": "https://reflexivity.firststage.co/jobs?gh_jid=5315164007",
+  "locations": [
+   "New York",
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-07T15:59:31-05:00",
+  "salary": "$182K–$232K",
+  "department": "Machine Learning & AI",
+  "degree_mention": true,
+  "description": "Applied ML Engineer, Knowledge Graph — New York\n Reflexivity builds AI-powered tools for professional investors. We’re looking for exceptional AI builders with scientific curiosity and the engineering skills to ship reliable systems at scale.\n The role\n Join the Knowledge Graph squad to improve source-grounded graph generation: extracting companies, products, themes and relationships from filings and earnings calls, and owning the evaluation loop that proves each change makes the graph better.\n What you will do\n Build and deploy AI workflows with reliable grounding and failure handling.\n Own evaluation sets and regression checks for hallucinations, wrong connections, omissions and financial-context errors such as fiscal vs calendar periods, and improve generation from reviewed errors and user feedback.\n Compare models and methods on quality, latency and cost.\n Scale generation and data pipelines with the KG Go backend engineers.\n Test new AI advances and turn useful results into product improvements.\n What you bring\n Evidence of shipped ML or LLM systems and clear personal ownership.\n Strong Python, testing, debugging and production engineering skills.\n Hands-on experience with LLMs, agentic workflows and reproducible evaluation.\n Experience building AI or data-intensive systems at scale.\n Sound experimental and statistical reasoning.\n Passion for AI, demonstrated through substantive experiments, research or shipped work.\n Effective use of AI development tools and the judgment to validate their output.\n Experience we would especially value\n Theoretical depth in mathematics, physics, statistics or a related field, through study or equivalent experience. A PhD is not required.\n Managed AI platforms such as GCP/Gemini, retrieval, knowledge graphs or Go integration.\n Finance experience, including reading company filings, or startup or founder experience that brings an understanding of the business and end-to-end product delivery.\n What success looks like\n After 3 months: \n You understand the product and ship a measurable AI improvement.\n After 6 months: \n You own a production workflow and improve quality, latency or cost.\n After 12 months: \n You shape AI decisions and raise the team’s engineering and evaluation standards.\n How we work\n Own outcomes from experimentation through production.\n Use AI extensively, with accountability for the output.\n Direct communication, clear feedback and minimal process.\n Think about product impact as well as model performance.\n Why this role is worth your time\n Build AI products used by professional investors.\n Real technical ownership and autonomy.\n Hard problems at the edge of AI, data and scale.\n Experienced colleagues and equity in the company you help build.\n Compensation &amp; Practicalities\n Base salary (New York): $182,000 to $232,000 depending on experience\n Equity included\n Two openings: London (office attendance mandatory), or New York preferred with remote possible (US Eastern working hours required)\n No agency candidates\n Salary Range\n $182,000 &mdash; $232,000 USD",
+  "already_in_pipeline": false
+ },
+ {
+  "id": "420180f127",
+  "key": "Layer Health|Machine Learning Scientist|https://job-boards.greenhouse.io/layerhealth/jobs/5498361008",
+  "track": "ds",
+  "company": "Layer Health",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "$21M Series A (Mar 2025); an unconfirmed second extension of about $8.5M is reported",
+   "investors": [
+    "Define Ventures",
+    "Flare Capital Partners",
+    "GV",
+    "MultiCare Capital Partners",
+    "General Catalyst",
+    "Inception Health"
+   ],
+   "what": "LLM-based medical chart review for clinical teams. Posts ML engineer roles in Boston and NYC.",
+   "verified": true,
+   "hq": "Boston, MA (also an NYC office)"
+  },
+  "vc_rank": 0,
+  "title": "Machine Learning Scientist",
+  "url": "https://job-boards.greenhouse.io/layerhealth/jobs/5498361008",
+  "locations": [
+   "Boston or NYC",
+   "Boston",
+   "New York City"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-07T10:09:36-05:00",
+  "salary": "$180K–$250K",
+  "department": "Data Science ",
+  "degree_mention": false,
+  "description": "Layer Health was founded in 2023 by leading machine learning researchers from MIT and Harvard Medical School. We are building an AI layer that can accurately and scalably synthesize information from medical records, with the mission to reduce friction everywhere in healthcare. Our LLM-powered platform is solving chart review once and for all, across use cases. For health systems, our first product dramatically accelerates clinical registry abstraction in areas ranging from surgery and cardiology, to oncology. Our long term vision is for our AI layer to safely transform patient care and minimize unnecessary heartbreak. Layer Health’s diverse founding team brings expertise across machine learning, UI/UX, large language models, and medicine.\n Here’s a collection of articles about our product, mission, recent funding round, etc. \n Job Description \n We’re hiring an exceptional ML Scientist to join our team (Boston or NYC office). In this role, you will be responsible for advancing our applied ML and data science capabilities for healthcare.&nbsp;\n Key responsibilities: \n Own end-to-end development of ML/LLM systems for clinical data (from problem framing → modeling → evaluation → deployment)\n Develop, validate, and measure impact of LLM-based and traditional ML approaches for chart abstraction across structured + unstructured data\n Design rigorous evaluation frameworks (offline + production) to assess model performance, clinical utility, and business impact\n Lead error analysis and iterate on models to improve performance on real-world clinical edge cases\n Drive best practices in data science and ML (experimentation, reproducibility, evaluation standards, data handling)\n Partner closely with product, engineering, and forward-deployed teams to translate customer problems into scalable ML solutions\n Contribute to longer-term ML strategy (e.g., use of LLMs, agentic workflows, multimodal approaches)\n Stay current with applied NLP / generative AI advances and introduce high-leverage techniques into production\n &nbsp;\n Candidate Requirements &amp; Level: \n Nice to have (not required): Strong healthcare / clinical experience (3–4+ years preferred)\n Need to have: Strong Python expertise, experience with modern ML/NLP stacks (e.g., PyTorch, TensorFlow, HuggingFace)\n Fluency with LLMs (prompting frameworks/techniques, fine-tuning, evaluation, structured outputs, etc.\n Experience working with large, messy, real-world datasets\n Experience developing and evaluating models in production environments\n Track record of balancing speed + rigor in a fast-paced environment\n Strong “applied scientist” mindset (not purely research, not purely analytics)\n Product-oriented thinking: understands how models translate to user value\n Comfortable operating with ambiguity and shaping problems, not just solving them\n &nbsp;\n Expected compensation range for this role is $180,000 - 250,000. Compensation is dependent on experience, overall fit to our role, and candidate location. Expected compensation ranges for this role may change over time. If your compensation requirement is greater than our posted salary ranges, please still consider applying to our role. We will make a determination as to whether an exception can be made.&nbsp; \n If you are excited about this role, we encourage you to apply even if you don't feel that you meet every single requirement. We're eager to meet people that believe in our mission and can contribute to our team in a variety of ways. We welcome",
+  "already_in_pipeline": false
+ },
+ {
+  "id": "e38a67afc8",
+  "key": "Flex|Staff Data Scientist, New Verticals|https://job-boards.greenhouse.io/flex/jobs/4758346005",
+  "track": "ds",
+  "company": "Flex",
+  "company_meta": {
+   "stage": "unverified",
+   "raised": "unverified",
+   "investors": [],
+   "what": "Flexible rent-payment fintech",
+   "verified": false,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 4,
+  "title": "Staff Data Scientist, New Verticals",
+  "url": "https://job-boards.greenhouse.io/flex/jobs/4758346005",
+  "locations": [
+   "New York, NY; San Francisco, CA",
+   "New York, NY"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-07T15:19:54-05:00",
+  "salary": null,
+  "department": "Data",
+  "degree_mention": false,
+  "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow.\n That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve.\n Flex is expanding to offer a consumer bill management platform: a hub where users manage both recurring and one-off bills, align payments with their cash flow, and build credit along the way. As we move from a pilot to broader GTM, we're looking for someone who can operate as both the builder of our data foundation and the analyst who turns that data into decisions.\n This role will work closely with both business leadership and the core data team to focus on modeling data, digging into consumer behavior, pricing and credit dynamics, and setting the standards the rest of the team builds on.\n What you'll do \n Build and maintain the core data models (dbt/Snowflake) that power reporting, experimentation, and ML/credit risk use cases\n Analyze consumer bill payment behavior timing, splitting, delinquency, credit-building outcomes to identify what's working in the pilot and what needs to change\n Partner closely with Product and Engineering to instrument new features (e.g. bill splitting, smart scheduling, credit-building) so we can measure adoption and impact from day one\n Design and analyze experiments that test pricing, credit terms, and product flows, establishing causal links between changes and outcomes\n Create dashboards and self-serve tools that let Product, Risk, and GTM teams track Control Center's pilot-to-scale metrics without needing to come back to Analytics for every question\n Champion data quality, consistent terminology, and documentation as data footprint grows from pilot to full launch\n Set technical direction for how Control Center's data models and pipelines scale as new billers, partners, and product surfaces come online; mentor other analysts/engineers and raise the technical bar across the team\n &nbsp;\n What you’ll bring \n 5+ years of experience in data science or quantitative analytics, with a track record of independently owning projects from question to decision.\n Strong SQL plus hands-on experience with a modern data stack (dbt, Snowflake, or equivalents).\n Demonstrated experience designing and analyzing experiments, and applied statistical or machine learning work that influenced real product or business outcomes.\n Experience with BI tools (Sigma, Tableau, Mode, Looker, etc.) and building dashboards that non-technical stakeholders actually use.\n Confidence partnering with both technical and non-technical stakeholders, and the communication skills to make complex results legible and actionable.\n A strong ownership mindset, high standards for data quality and documentation, and a habit of using AI tools thoughtfully to move faster without sacrificing rigor.\n Comfort with fintech, credit, payments, or risk data — and genuine curiosity about how consumers manage their finances — is a plus.\n ",
+  "already_in_pipeline": false
+ }
+]

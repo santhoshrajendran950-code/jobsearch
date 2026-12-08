@@ -4,6 +4,12 @@ Every morning `jobsearch.py --daily` adds a section here with the forward-deploy
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Tue Dec 8, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Forward Deployed Engineer](https://jobs.ashbyhq.com/coralai/4fe1074a-4315-49d7-abe7-227a4cc887dd) | Coral AI<br><sub>AI agents for specialty healthcare admin work</sub> | Seed or Series A (sources disagree), $12.5M round (April 2026)<br><sub>Lightspeed, Z47</sub> | In-person NYC, 5 days/wk; travel to customer sites | Dec 7 | $150K - $220K | Customer-facing deployment role at an early-stage NYC startup using Python, SQL and pipelines, matching his production-pipeline and stakeholder work, though it centers on integrations, not ML. **Gap:** SWE background expected; EHR/HL7/FHIR integrations; healthcare B2B; on-call |
+
 ## Fri Dec 4, 2026 — no new roles
 
 ## Tue Dec 1, 2026 — no new roles
