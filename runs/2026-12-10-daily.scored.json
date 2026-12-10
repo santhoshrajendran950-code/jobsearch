@@ -1,0 +1,44 @@
+[
+ {
+  "id": "0666bbdb8c",
+  "key": "Traversal|Applied AI Engineer|https://jobs.ashbyhq.com/traversal/bbeab2c4-3510-47c4-b992-260b853d9bdd",
+  "track": "ai",
+  "company": "Traversal",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "$48M",
+   "investors": [
+    "Sequoia",
+    "Kleiner Perkins",
+    "NFDG"
+   ],
+   "what": "AI SRE agent that finds root causes of production incidents",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/traversal/bbeab2c4-3510-47c4-b992-260b853d9bdd",
+  "locations": [
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-11-03T18:27:05.839000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "ABOUT TRAVERSAL\n\nTraversal https://www.traversal.com/?utm_source=chatgpt.com is the AI Site Reliability Engineer (AI SRE) for the enterprise.\n\nProduction complexity was already outpacing what engineering teams could manage manually, and AI-generated code is accelerating that gap. Traversal is built for that challenge, autonomously understanding and reasoning across even the largest, most complex production environments to diagnose, fix, and prevent incidents. Our mission is to free engineers from endless firefighting and give them more time to focus on creative, high-impact work.\n\nToday, Traversal operates in mission-critical environments at some of the world’s largest enterprises, including PepsiCo, Nubank, Harvey, and DigitalOcean. Our roots remain deeply embedded in AI research, and we’ve brought together researchers from institutions including MIT, Harvard, Berkeley, Columbia, and Cornell with world-class technical staff and operators from companies like Google, Meta, Datadog, ServiceNow, and Citadel Securities to take on one of the hardest problems for AI to solve. Traversal is backed by Sequoia Capital, Kleiner Perkins, Redpoint Ventures, Khosla Ventures, and Battery Ventures.\n\n\nTHE ROLE\n\nAs an Applied AI Engineer at Traversal, you will own the last-mile delivery of the Traversal platform and product for our most strategic customers to upgrade and tune the performance of our core AI agent directly in their environments. You will need to iterate and prototype rapidly based on customer feedback, understand the nuances of production software systems across industries and scale, and build cutting edge AI systems that operate performantly across petabytes of data.\n\nOur Applied AI Engineers’ primary objective is to own large-scale strategic projects to meaningfully upgrade the core Traversal platform, product, and AI, based on their learnings from deploying Traversal and delivering value to our customers on the field. In doing so, they help drive our engineering roadmap, orchestrate cross-team initiatives, and explore entirely new opportunities for the business as a whole.\n\n\nRESPONSIBILITIES\n\n - Lead the design and implementation of scalable, robust backend systems to support AI agents and observability tools.\n\n - Prototype and evaluate prompting strategies, reasoning workflows, and tool-use policies for agents operating on large-scale observability data and complex troubleshooting workflows.\n\n - Collaborate with AI researchers, product engineers, and infrastructure teams to drive cross-cutting upgrades to our core platform and product offerings.\n\n - Provide white glove deployment support for the Traversal platform and products in enterprise environments.\n\n - Build long term relationships with customers and proactively identify new opportunities for AI deployment throughout the lifecycle of an engagement.\n\n - Be a champion for Traversal’s mission in the field.\n\n\nREQUIREMENTS\n\n - 3+ years of software engineering experience, with a strong focus on backend, data, and/or cloud infrastructure systems.\n\n - Experience with LLM-based applications and/or multi-agent systems, with judgment in model evaluation and experimental iteration to improve product accuracy and behavior.\n\n - Proven ability to lead in fast-paced startup environments, with minimal structure, shifting priorities, and limited resources.\n\n - Collaborative, impact-driven mindset and ability to work across research and engineering teams.\n\n - Experience deploying and maintaining ap",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "0666bbdb8c",
+   "rating": "Stretch",
+   "reason": "Customer-facing agent tuning and eval iteration fit his production-ML and experimentation experience, but the role leads backend systems for an AI SRE product on observability data.",
+   "gap": "requires 3+ yrs SWE; backend/infra-heavy",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI SRE agent that finds root causes of production incidents"
+  }
+ }
+]
