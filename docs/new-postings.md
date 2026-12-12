@@ -4,6 +4,13 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Sat Dec 12, 2026 — 2 new roles (1 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Strong** | [Staff Data Scientist](https://jobs.ashbyhq.com/imprint/b67efdd8-e229-4721-993e-24860f556848) | Imprint<br><sub>Co-branded credit card and loyalty platform for consumer brands</sub> | Series D, $445M<br><sub>Khosla Ventures, Thrive Capital, Ribbit Capital, Kleiner Perkins</sub> | Hybrid NYC/SF (days not stated) | Dec 11 | $200K - $250K | Staff IC role centered on customer LTV, experimentation design and production predictive modeling for a consumer fintech product, which closely matches his PrizePicks LTV and experimentation work. **Gap:** later-stage (Series D); credit-card domain; degree requirement unclear |
+| 2 | Good | [Revenue Data Scientist](https://job-boards.greenhouse.io/gusto/jobs/8039553) | Gusto<br><sub>Payroll, benefits and HR platform for SMBs; large NYC office</sub> | Series E, ~$746M<br><sub>Generation Investment Management, T. Rowe Price, General Catalyst</sub> | Hybrid NYC (days not stated) | Dec 11 | $180K–$220K | Strong overlap on incrementality, quasi-experimental methods and forecasting, but the measurement is for B2B sales and revenue go-to-market rather than consumer growth. **Gap:** B2B sales/revenue domain; later-stage; semantic-layer metrics work |
+
 ## Tue Dec 8, 2026 — 3 new roles (0 strong · 1 good · 2 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |

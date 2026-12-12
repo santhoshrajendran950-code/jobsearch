@@ -4,6 +4,12 @@ Every morning `jobsearch.py --daily` adds a section here with the forward-deploy
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Sat Dec 12, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Associate Forward Deployed Engineer](https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62) | Tennr<br><sub>AI automation of healthcare referral/fax workflows</sub> | Series C, $160M+<br><sub>IVP, Lightspeed, a16z, Foundation Capital · funding unverified</sub> | In-person NYC office | Dec 11 | $100K - $120K | Customer-facing FDE work scoping workflows and building automations matches his stakeholder-partnering and data-pipeline experience. It explicitly accepts people without a CS degree who have a technical track record. **Gap:** junior/associate level; B2B healthcare ops |
+
 ## Tue Dec 8, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
