@@ -1,0 +1,88 @@
+[
+ {
+  "id": "fba6f4f564",
+  "key": "CookUnity|Senior Machine Learning Scientist, Retention & Product|https://careers.cookunity.com/open-roles?gh_jid=7780185003",
+  "track": "ds",
+  "company": "CookUnity",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "~$125M equity",
+   "investors": [
+    "Insight Partners",
+    "General Catalyst",
+    "Fuel Venture Capital"
+   ],
+   "what": "Chef-prepared meal subscription marketplace delivering nationwide",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Senior Machine Learning Scientist, Retention & Product",
+  "url": "https://careers.cookunity.com/open-roles?gh_jid=7780185003",
+  "locations": [
+   "United States (Remote)",
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-06-22T12:51:19-04:00",
+  "salary": null,
+  "department": "Data",
+  "degree_mention": true,
+  "description": "About CookUnity:\n Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 million meals a year from the industry’s best chefs to homes all over the country. Fresh. Ready-to-eat. And crafted with the passion that nourishes body and soul. \n Unwilling to stop there, CookUnity is expanding beyond delivery to become an ever-innovating marketplace focused on our singular mission: empower Chefs to nourish the world. \n If that mission has you hungry in more ways than one, you’ve found the right job posting. \n The role:\n We're hiring a Machine Learning Scientist to own retention and churn for CookUnity. In a weekly subscription business, retention is the engine of growth — the gap between a healthy customer and a churned one is often just a few weeks of activity. Your job is to predict who's at risk, understand why they leave, and power the interventions that keep customers ordering and win back the ones who go. This is a hands-on role embedded with Product, CRM, Marketing, and Engineering.\n Responsibilities: \n Churn &amp; retention modeling: Build churn/survival models and lifecycle-state models that flag at-risk customers early and anticipate where each customer is heading.\n Intervention &amp; reason understanding: Power the retention interventions that act on that risk — save flows, skip/pause deflection, lifecycle messaging — and classify why customers churn so the response fits the reason rather than being generic.\n Resurrection &amp; win-back: Develop propensity models and personalized experiences that bring churned customers back.\n Personalization &amp; Next-Best-Action: Decide the right action, offer, and message per customer across product surfaces, with an uplift layer measuring incremental impact.\n Offer &amp; promo optimization: Determine who gets an incentive, when, and at what value — maximizing retained revenue without over-discounting.\n Production &amp; MLOps: Own the full model lifecycle and ship models into the systems where they act; handle monitoring, retraining, and drift.\n Experimentation &amp; incrementality: Design experiments and uplift measurement so we intervene on movable customers and not on those who'd retain anyway.\n Qualifications: \n 5-8+ years in applied ML, or statistics, shipping production models.\n Retention/churn depth: churn prediction, survival / time-to-event modeling, and lifecycle-state models in a subscription or recurring-revenue context.\n Causal &amp; experimentation rigor: uplift/incrementality measurement and A/B testing, with the judgment to separate true impact from selection effects.\n End-to-end ML &amp; MLOps: building, validating, and deploying models in production (CI/CD, registries, containerization, orchestration, monitoring).\n Engineering &amp; tooling: strong Python (pandas, scikit-learn, gradient boosting; deep learning a plus), SQL, code hygiene and reproducibility.\n Collaboration: excellent communication; able to embed with Product/CRM/Marketing and turn models into decisions.\n Education: BS in a quantitative field required; MS/PhD preferred.\n Ability to leverage generative AI to increase output quality and speed.\n Preferred requirements: \n Subscription marketplaces, food-tech, or consumer marketplaces with a retention mandate.\n Lifecycle-state / Hidden Markov mod",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "fba6f4f564",
+   "rating": "Strong",
+   "reason": "Owns churn/survival modeling, uplift-driven promo targeting and retention experimentation for a consumer subscription marketplace, which closely matches his PrizePicks LTV/churn and promo-experiment work.",
+   "gap": "5-8+ yrs asked (has ~4.5); MS/PhD preferred",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Chef-prepared meal subscription marketplace delivering nationwide"
+  }
+ },
+ {
+  "id": "5c442588fd",
+  "key": "Notion|Data Scientist, Growth Marketing|https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4",
+  "track": "ds",
+  "company": "Notion",
+  "company_meta": {
+   "stage": "Series C",
+   "raised": "unverified (~$340M)",
+   "investors": [
+    "Index",
+    "Sequoia",
+    "Coatue"
+   ],
+   "what": "Collaborative AI workspace",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 0,
+  "title": "Data Scientist, Growth Marketing",
+  "url": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4",
+  "locations": [
+   "San Francisco, California",
+   "New York, New York"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-09T16:53:24.008000+00:00",
+  "salary": null,
+  "department": "Data Science ",
+  "degree_mention": false,
+  "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT US:\n\nWe're on a mission to make it possible for every person, team, and company to be able to tailor their software to solve any problem and take on any challenge. Computers may be our most powerful tools, but most of us can't build or modify the software we use on them every day. At Notion, we want to change this with focus, design, and craft.\n\nWe've been working on this together since 2016, and have customers like Pixar, Mitsubishi, Figma, Plaid, Match Group, and thousands more on this journey with us. Today, we're growing fast and excited for new teammates to join us who are the best at what they do. We're passionate about building a company as diverse and creative as the millions of people Notion reaches worldwide.\n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. \n\n\n\n\nABOUT THE ROLE:\n\nYou will be a key business partner to our Growth Marketing team. Your work will be instrumental in setting what our data strategy looks like as we design and implement a best-in-class Go-to-Market motion. There will be significant variation from one day to the next, but whether you’re identifying opportunities to optimize performance across our growth and marketing funnels or architecting marketing measurement frameworks, you'll absolutely be having impact on the direction of the business.\n\n\n\n\nWHAT YOU'LL ACHIEVE:\n\n - You will partner with Marketing and Growth leads, driving forward data science and analytics work in their functional areas\n\n - You will transform complex data into compelling insights, synthesizing them into crisp narratives for senior leadership that drive measurable business change and impact on roadmaps (Insights are useful. Impact is even better!)\n\n - You will build trusted, reusable datasets, dashboards, and AI agents that teams rely on to monitor marketing and growth metrics, assess funnel health, track campaign performance, and investigate anomalies and trends.\n\n - You will model and analyze the end-to-end user lifecycle to identify where users experience value, where they drop off, and which behaviors best predict long-term engagement, expansion, and monetization. You will help resolve friction points and guide users throughout the lifecycle, from first impression to sales-assisted customer.\n\n - You will own and refine how Growth Marketing measures the return on its programs, including marketing incr",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "5c442588fd",
+   "rating": "Good",
+   "reason": "Marketing incrementality measurement, lifecycle and funnel modeling, and growth analytics overlap with his LTV:CAC, ROAS and experimentation work, though the role leans analytics-heavy.",
+   "gap": "B2B/PLG SaaS; later-stage; analytics-leaning",
+   "office": "Hybrid, 3 days/wk (Mon/Tue/Thu) in SF or NYC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Collaborative AI workspace"
+  }
+ }
+]
