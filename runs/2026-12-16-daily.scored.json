@@ -1,0 +1,44 @@
+[
+ {
+  "id": "7ce694cf34",
+  "key": "Sixfold AI|Forward Deployed Engineer|https://job-boards.greenhouse.io/sixfold/jobs/5234031008",
+  "track": "ai",
+  "company": "Sixfold AI",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "~$20M (unverified)",
+   "investors": [
+    "Bessemer",
+    "Salesforce Ventures"
+   ],
+   "what": "AI agents for insurance underwriting",
+   "verified": false,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Engineer",
+  "url": "https://job-boards.greenhouse.io/sixfold/jobs/5234031008",
+  "locations": [
+   "Remote",
+   "NY Office"
+  ],
+  "workplace": "",
+  "posted_at": "2026-05-28T10:54:07-04:00",
+  "salary": "$175K–$225K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "Forward Deployed Engineer \n Remote&nbsp; ·&nbsp; Full Time&nbsp; ·&nbsp; Travel Required \n Insurance underwriting runs on human judgment, manual workflows, and knowledge locked in someone's head. It breaks when that person leaves and doesn't scale when the book doubles.\n Sixfold is building AI agents that understand risk the way a 20-year veteran underwriter does. We build systems that make real decisions on billions in premium for some of the world's largest carriers. AI is the product and the workflow.\n The Forward Deployed Engineer sits at the edge of what we've built and what our customers need, making AI agents deliver in production. You'll be the senior technical partner on the ground with customers running joint architecture sessions, shipping integrations into their tech stack, and turning recurring patterns into platform capabilities.\n This is a senior role for someone who lives and breathes AI tools. If your default workflow is Claude Code or Codex, you orchestrate parallel agents to ship feature work, enjoy spec driven development, and understand evals, tool use, and context engineering, then this role was created for you.\n Who We Are\n 🏔 Product: Sixfold is the AI brain for underwriting. Our platform handles submissions at scale, assessing risk against appetite, surfacing cited insights, and deploying AI agents to handle research, referrals, and triage so underwriters can focus on building profitable portfolios.\n 💪 Team: A focused team of insurance operators, AI researchers, and engineers who love hard problems. We're pushing the boundaries of AI adoption across every function, from how we build, to how we sell and to how we support customers. We ship fast and stay close.\n 📈 Traction: Processing billions in premium for some of the world's largest carriers. We know AI. We know underwriting. We're building what comes next.\n About the Role\n You'll join Sixfold's Forward Deployed Engineer team, anchored to our newest product line and its customers. You’ll work with our Sales, Customer Success, and Product teams to land deals, onboard customers, and assist our customers in getting the most out of integrating with our products and services.\n In this role, you will:\n Own the technical relationship &nbsp;with a portfolio of customers: joint architecture sessions, integration design, production debugging, and more.\n Plug our product into each customer's ecosystem : third-party data integrations, product customizations, and the deep integration work that embeds Sixfold in their underwriting stack.\n Ship the work yourself , leveraging agentic engineering best practices.\n Surface trends and patterns &nbsp;from customer work and partner with product engineering to land them in the roadmap.\n Translate fluently between audiences : from \"what does this mean for our renewal\" with a Customer Success Manager, to \"what's the right primitive here\" with a product engineer, in the same afternoon.\n Travel to customer sites &nbsp;when the work calls for it.\n What Success Looks Like\n Within 30 days: &nbsp;You’re familiar with the domain of an underwriter. You understand where their bottlenecks are, the pain points they feel day-to-day, and how Sixfold fits into their workflow. You’re comfortable in the codebase of our products and have shipped code to production.\n Within 60 days: &nbsp;You're DRI on a customer engagement, working with checkpoints rather than oversight. You're shipping integration and customization work and running joint sessions with ",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "7ce694cf34",
+   "rating": "Good",
+   "reason": "Series A applied-AI FDE fits his daily Claude Code/Codex work, production pipelines and stakeholder partnering, but the role centers on integrating into customer tech stacks.",
+   "gap": "B2B insurance domain; integration-heavy SWE",
+   "office": "Remote or NY office; customer travel required",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "AI agents for insurance underwriting"
+  }
+ }
+]
