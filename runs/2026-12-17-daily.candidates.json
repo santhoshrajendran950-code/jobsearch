@@ -1,0 +1,69 @@
+[
+ {
+  "id": "549ec2c3c8",
+  "key": "Notion|Applied AI Architect, Enterprise|https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+  "track": "ai",
+  "company": "Notion",
+  "company_meta": {
+   "stage": "Series C",
+   "raised": "unverified (~$340M)",
+   "investors": [
+    "Index",
+    "Sequoia",
+    "Coatue"
+   ],
+   "what": "Collaborative AI workspace",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 0,
+  "title": "Applied AI Architect, Enterprise",
+  "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+  "locations": [
+   "San Francisco, California",
+   "New York, New York"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-17T21:41:08.363000+00:00",
+  "salary": null,
+  "department": "Sales",
+  "degree_mention": false,
+  "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT THE ROLE:\n\nWe're looking for a hands-on Applied AI Architect to help Notion win our largest, most complex enterprise opportunities by designing, building, and proving solutions for real customer workflows.\n\n\n\nEnterprise buyers need more than a product demo. They need to see how Notion solves meaningful business problems, connects to their existing systems, and works within their security and governance requirements.\n\n\n\nYou'll partner with Solutions Consultants (SCs), Services, Product, Engineering, and Security to understand customers' technical environments and build compelling, technically credible solutions using Notion, AI agents, APIs, and integrations. You'll also turn successful customer-specific builds into reusable demo environments and playbooks that scale across the Enterprise team.\n\n\n\nThis is a customer-facing, pre-sales technical and value advisory role and a shared, non-billable resource for select high-value, technically complex Enterprise AMER opportunities. You'll own technical solution design, hands-on building, and technical validation, and partner with SCs to shape the business outcomes and value case the solution is intended to deliver. SCs retain ownership of account strategy, customer relationships, core demos, commercial execution, and overall pilot success; the Architect brings technical and value expertise into discovery and assessment. You'll partner with Services on production implementation and bring in specialized experts when needed.\n\n\n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. \n\n\n\n\nWHAT YOU'LL ACHIEVE:\n\n - Build solutions for strategic deals. Partner with SCs to understand customer workflows and technical environments, design integrations and architectures, and build working prototypes that demonstrate value and feasibility.\n\n - Co-Build a Business Value Assessment (BVA). Partner with the SC and customer to establish a baseline, target business metrics, assumptions, costs, and a credible value hypothesis. Quantify potential impact where evidence supports it, make assumptions explicit, and validate the assessment with the customer and decision-makers as the opportunity progresses.\n\n - Help prove customer use cases. Support proofs of concept and paid pilots by translating the value hypothesis into agreed success criteria and an evaluation plan alongside technical scope an",
+  "already_in_pipeline": false
+ },
+ {
+  "id": "c385e2e797",
+  "key": "Plaid|Senior Data Scientist - ML Forecasting|https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+  "track": "ds",
+  "company": "Plaid",
+  "company_meta": {
+   "stage": "Series D+",
+   "raised": "unverified (~$1.3B)",
+   "investors": [
+    "a16z",
+    "Index",
+    "Kleiner Perkins",
+    "NEA",
+    "Spark"
+   ],
+   "what": "Financial-data connectivity / fintech infrastructure; large NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior Data Scientist - ML Forecasting",
+  "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+  "locations": [
+   "New York City Office",
+   "Seattle Office",
+   "San Francisco HQ"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-17T20:41:20.653000+00:00",
+  "salary": "$190.8K - $262.8K",
+  "department": "All Departments",
+  "degree_mention": false,
+  "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortune 500, and many of the largest banks to make it easy for people to connect their financial accounts to the apps and services they want to use. Plaid’s network covers 12,000 financial institutions across the US, Canada, UK and Europe. Founded in 2013, the company is headquartered in San Francisco with offices in New York, Seattle, Washington D.C., Raleigh, London, and Amsterdam.\n\n\nABOUT THE TEAM\n\nWe’re part of Plaid’s Analytics Engineering team, building the data models, metrics, and forecasts the company runs on. Within the team, we build the machine learning revenue forecast that Plaid’s leadership and Strategic Finance team use to plan the business.\n\nWe’re scaling the forecasting program by automating the forecast lifecycle, building the tools around it, and expanding into scenario and long-range planning. We partner with teams across the company to make our forecasts reliable, useful, and actionable.\n\n\n\nABOUT THE ROLE\n\nAs a Senior Data Scientist on the ML Forecasting team, you’ll be the second person on the forecasting workstream, partnering with a teammate who owns modeling direction. You’ll own the production side of a forecast the company plans revenue against—making it automated, reliable, and queryable.\n\nYour day-to-day responsibilities may include:\n\n - Running and automating model refreshes across 20+ product-specific models.\n\n - Building drift analysis and monthly variance retrospective workflows.\n\n - Creating pipelines to move overrides and expected customer-level changes between Strategic Finance and the ML models.\n\n - Building tools to capture forward-looking inputs from business and product owners across the company.\n\n - Making forecast data and overrides available in Databricks, and building dashboards for forecasting and variance analysis.\n\n - Investigating model over- and under-performance and implementing corrective actions and guardrails to reduce forecast variance.\n\nIn this role, you will:\n\n - Own and automate the model refresh, reporting, and variance-retrospective cycle end to end.\n\n - Build the input and override pipelines connecting Strategic Finance and Account Managers to the models.\n\n - Make the forecast self-serve by making data and overrides queryable in Databricks and creating dashboards for forecast and variance analysis.\n\n - Improve forecast accuracy through drift analysis and deep dives that inform baseline model changes.\n\n - Grow into new model development and scenario and long-range planning as the program matures.\n\n\n\nWHAT EXCITES YOU\n\n - Owning the production systems behind a revenue forecast used by Plaid’s leadership and Strategic Finance team.\n\n - Turning a complex forecasting process into an automated, reliable, and self-serve capability.\n\n - Working closely with business partners to bring customer-level changes and forward-looking inputs into the forecast.\n\n - Improving forecast accuracy through thoughtful analysis, clear guardrails, and continuous iteration.\n\n - Helping scale a growing program into new model development, scenario planning, and long-range planning.\n\n\n\nWHAT EXCITES US\n",
+  "already_in_pipeline": false
+ }
+]

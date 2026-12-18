@@ -1,0 +1,426 @@
+[
+ {
+  "id": "549ec2c3c8",
+  "key": "Notion|Applied AI Architect, Enterprise|https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+  "track": "ai",
+  "company": "Notion",
+  "company_meta": {
+   "stage": "Series C",
+   "raised": "unverified (~$340M)",
+   "investors": [
+    "Index",
+    "Sequoia",
+    "Coatue"
+   ],
+   "what": "Collaborative AI workspace",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 0,
+  "title": "Applied AI Architect, Enterprise",
+  "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+  "locations": [
+   "San Francisco, California",
+   "New York, New York"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-17T21:41:08.363000+00:00",
+  "salary": null,
+  "department": "Sales",
+  "degree_mention": false,
+  "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT THE ROLE:\n\nWe're looking for a hands-on Applied AI Architect to help Notion win our largest, most complex enterprise opportunities by designing, building, and proving solutions for real customer workflows.\n\n\n\nEnterprise buyers need more than a product demo. They need to see how Notion solves meaningful business problems, connects to their existing systems, and works within their security and governance requirements.\n\n\n\nYou'll partner with Solutions Consultants (SCs), Services, Product, Engineering, and Security to understand customers' technical environments and build compelling, technically credible solutions using Notion, AI agents, APIs, and integrations. You'll also turn successful customer-specific builds into reusable demo environments and playbooks that scale across the Enterprise team.\n\n\n\nThis is a customer-facing, pre-sales technical and value advisory role and a shared, non-billable resource for select high-value, technically complex Enterprise AMER opportunities. You'll own technical solution design, hands-on building, and technical validation, and partner with SCs to shape the business outcomes and value case the solution is intended to deliver. SCs retain ownership of account strategy, customer relationships, core demos, commercial execution, and overall pilot success; the Architect brings technical and value expertise into discovery and assessment. You'll partner with Services on production implementation and bring in specialized experts when needed.\n\n\n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. \n\n\n\n\nWHAT YOU'LL ACHIEVE:\n\n - Build solutions for strategic deals. Partner with SCs to understand customer workflows and technical environments, design integrations and architectures, and build working prototypes that demonstrate value and feasibility.\n\n - Co-Build a Business Value Assessment (BVA). Partner with the SC and customer to establish a baseline, target business metrics, assumptions, costs, and a credible value hypothesis. Quantify potential impact where evidence supports it, make assumptions explicit, and validate the assessment with the customer and decision-makers as the opportunity progresses.\n\n - Help prove customer use cases. Support proofs of concept and paid pilots by translating the value hypothesis into agreed success criteria and an evaluation plan alongside technical scope an",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "Collaborative AI workspace"
+  }
+ },
+ {
+  "id": "c385e2e797",
+  "key": "Plaid|Senior Data Scientist - ML Forecasting|https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+  "track": "ds",
+  "company": "Plaid",
+  "company_meta": {
+   "stage": "Series D+",
+   "raised": "unverified (~$1.3B)",
+   "investors": [
+    "a16z",
+    "Index",
+    "Kleiner Perkins",
+    "NEA",
+    "Spark"
+   ],
+   "what": "Financial-data connectivity / fintech infrastructure; large NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior Data Scientist - ML Forecasting",
+  "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+  "locations": [
+   "New York City Office",
+   "Seattle Office",
+   "San Francisco HQ"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-17T20:41:20.653000+00:00",
+  "salary": "$190.8K - $262.8K",
+  "department": "All Departments",
+  "degree_mention": false,
+  "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortune 500, and many of the largest banks to make it easy for people to connect their financial accounts to the apps and services they want to use. Plaid’s network covers 12,000 financial institutions across the US, Canada, UK and Europe. Founded in 2013, the company is headquartered in San Francisco with offices in New York, Seattle, Washington D.C., Raleigh, London, and Amsterdam.\n\n\nABOUT THE TEAM\n\nWe’re part of Plaid’s Analytics Engineering team, building the data models, metrics, and forecasts the company runs on. Within the team, we build the machine learning revenue forecast that Plaid’s leadership and Strategic Finance team use to plan the business.\n\nWe’re scaling the forecasting program by automating the forecast lifecycle, building the tools around it, and expanding into scenario and long-range planning. We partner with teams across the company to make our forecasts reliable, useful, and actionable.\n\n\n\nABOUT THE ROLE\n\nAs a Senior Data Scientist on the ML Forecasting team, you’ll be the second person on the forecasting workstream, partnering with a teammate who owns modeling direction. You’ll own the production side of a forecast the company plans revenue against—making it automated, reliable, and queryable.\n\nYour day-to-day responsibilities may include:\n\n - Running and automating model refreshes across 20+ product-specific models.\n\n - Building drift analysis and monthly variance retrospective workflows.\n\n - Creating pipelines to move overrides and expected customer-level changes between Strategic Finance and the ML models.\n\n - Building tools to capture forward-looking inputs from business and product owners across the company.\n\n - Making forecast data and overrides available in Databricks, and building dashboards for forecasting and variance analysis.\n\n - Investigating model over- and under-performance and implementing corrective actions and guardrails to reduce forecast variance.\n\nIn this role, you will:\n\n - Own and automate the model refresh, reporting, and variance-retrospective cycle end to end.\n\n - Build the input and override pipelines connecting Strategic Finance and Account Managers to the models.\n\n - Make the forecast self-serve by making data and overrides queryable in Databricks and creating dashboards for forecast and variance analysis.\n\n - Improve forecast accuracy through drift analysis and deep dives that inform baseline model changes.\n\n - Grow into new model development and scenario and long-range planning as the program matures.\n\n\n\nWHAT EXCITES YOU\n\n - Owning the production systems behind a revenue forecast used by Plaid’s leadership and Strategic Finance team.\n\n - Turning a complex forecasting process into an automated, reliable, and self-serve capability.\n\n - Working closely with business partners to bring customer-level changes and forward-looking inputs into the forecast.\n\n - Improving forecast accuracy through thoughtful analysis, clear guardrails, and continuous iteration.\n\n - Helping scale a growing program into new model development, scenario planning, and long-range planning.\n\n\n\nWHAT EXCITES US\n",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "Financial-data connectivity / fintech infrastructure; large NYC office"
+  }
+ },
+ {
+  "id": "039f2957e2",
+  "key": "Attentive|Lead Finance AI Engineer|https://job-boards.greenhouse.io/attentive/jobs/4556622009",
+  "track": "ai",
+  "company": "Attentive",
+  "company_meta": {
+   "stage": "Series E",
+   "raised": "~$863M",
+   "investors": [
+    "Coatue",
+    "Bain Capital Ventures",
+    "Sequoia",
+    "IVP"
+   ],
+   "what": "AI-powered SMS and email marketing platform",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 3,
+  "title": "Lead Finance AI Engineer",
+  "url": "https://job-boards.greenhouse.io/attentive/jobs/4556622009",
+  "locations": [
+   "New York, NY (Hybrid)",
+   "New York, NY (Hybrid)"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-16T18:37:24-05:00",
+  "salary": "$148K–$222K",
+  "department": "Finance",
+  "degree_mention": false,
+  "description": "Attentive® is the AI marketing platform for 1:1 personalization redefining the way brands and people connect. We’re the only marketing platform that combines powerful technology with human expertise to build authentic customer relationships. By unifying SMS, RCS, email, and push notifications, our AI-powered personalization engine delivers bespoke experiences that drive performance, revenue, and loyalty through real-time behavioral insights.\n &nbsp;\n Recognized as the&nbsp;#1&nbsp;provider in SMS Marketing by G2, Attentive partners with more than 8,000 customers across 70+ industries. Leading global brands like Crate and Barrel, Urban Outfitters, and Carter’s work with us to enable billions of interactions that power tens of billions in revenue for our customers.\n &nbsp;\n With a distributed global workforce and employee hubs in New York City, San Francisco, London, and Sydney, Attentive’s team has been consistently recognized for its performance and culture. We’re proud to be included in&nbsp; Deloitte’s Fast 500 &nbsp;(four years running!),&nbsp; LinkedIn’s Top Startups ,&nbsp; Forbes’ Cloud 100 (five years running!),&nbsp; Inc.’s Best Workplaces , and the&nbsp; Human Rights Campaign Foundation's Corporate Equality Index !\n About the Role \n As Lead Finance AI Engineer at Attentive, you will be a senior individual contributor working directly with the CFO to modernize Finance operations. You will lead the identification, design, and deployment of AI solutions, automations, and internal tools across Billing, Collections, Accounting, and Financial Planning &amp; Analysis.\n You will serve as a strategic thought partner to the CFO, translating Finance priorities and operational challenges into a practical modernization roadmap. You will personally build solutions that reduce manual work, improve accuracy, accelerate financial processes, and enable better decisions.\n A central part of your role will be connecting our financial systems and customer data. You will build workflows across our product platform, Salesforce, NetSuite, Expensify, our billing platforms, and other business systems, helping information move reliably from customer contracts and transactions through invoicing, cash collection, accounting, and financial reporting.\n You will partner closely with Finance leadership, Business Systems, IT, Security, Data, and Revenue Operations to deliver practical solutions that fit our broader technology architecture. You will exercise judgment about when to use AI, when conventional automation is more effective, and when an underlying process needs to change.\n This is a senior individual contributor role combining strategic influence with hands-on engineering. You will lead through technical expertise, sound judgment, and cross-functional collaboration, personally owning solutions from problem definition through deployment, adoption, and ongoing improvement.\n As Lead Finance AI Engineer at Attentive, you will be a senior individual contributor working directly with the CFO to modernize Finance operations. You will lead the identification, design, and deployment of AI solutions, automations, and internal tools across Billing, Collections, Accounting, and Financial Planning &amp; Analysis.\n You will serve as a strategic thought partner to the CFO, translating Finance priorities and operational challenges into a practical modernization roadmap. You will personally build solutions that reduce manual work, improve accuracy, accelerate financial",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI-powered SMS and email marketing platform"
+  }
+ },
+ {
+  "id": "df960acada",
+  "key": "Snorkel AI|Senior/Staff Applied AI Engineer - Enterprise AI Solutions|https://job-boards.greenhouse.io/snorkelai/jobs/6204368004?gh_jid=6204368004",
+  "track": "ai",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior/Staff Applied AI Engineer - Enterprise AI Solutions",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6204368004?gh_jid=6204368004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+   "New York City",
+   "Remote",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-10-05T23:25:50-04:00",
+  "salary": "$200K–$360K",
+  "department": "220 - Solutions PS",
+  "degree_mention": false,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n The Role\n As an Applied AI Engineer, you’ll research and utilize state-of-the-art Gen AI and machine learning (ML) techniques to successfully deliver solutions to our customers. You will work directly with our customers to understand their business and technical needs and design and deliver AI solutions to solve them. You will also help define Snorkel’s Applied AI tooling by translating repeatable real-world challenges into reusable solution recipes, workflows, best practices, and platform-level capabilities that become part of Snorkel’s next generation of AI tooling. We move fast and are constantly prototyping and innovating new ways to deliver value to our customers. This position is ideal for someone who enjoys solving complex problems, bridging the gap between AI technology and business value, working directly with customers, keeping up-to date with AI research, and standardizing bespoke solutions into internal recipes and staying naturally curious about the infrastructure that underpin the Applied AI stack end-to-end.\n Main Responsibilities\n Partner with customers to build and deploy impactful Gen AI and machine learning solutions, from use case scoping and data exploration to model development and deployment. This will involve designing custom approaches using state-of-the-art tools, with the goal of delivering real business value and informing the evolution of Snorkel’s tooling.\n Develop and implement state of the art AI systems such as retrieval-augmented generation (RAG), fine-tuning pipelines, prompt engineering recipes and agentic workflows.\n Create augmented real-world datasets and comprehensive evaluation workflows to ensure model reliability, transparency, and stakeholder trust. A data- and evaluation-first mindset is essential for success in this role.\n Forge and manage relationships with our customers’ leadership and stakeholders to ensure successful development and deployment of AI projects.\n Collaborate closely with pre-sales Solutions and Product teams to map customer needs to existing capabilities, prioritize roadmap gaps, and guide successful project setup.\n Work with other Applied AI Engineers to standardize solutions and contribute to internal tooling and best practices.\n Lead stakeholder education on quantitative capabilities, helping them to understand the strengths and weaknesses of different approaches and what problems are best-suited for Snorkel AI.\n Serve as the voice of our customers for new AI paradigms, data science workflows, and share customer feedback to product teams.\n Conduct one-to-few and one-to-many enablement workshops to transfer knowledge to customers considering or already using Snorkel AI.\n Annual travel up to 25%.\n Preferred Qualifications\n B.S. degree in a quantitative field such as Computer Science, Engineering, Mathematics, Statistics, or comparable degree/experience.\n 8+ years of customer-facing experience in the design and implementation of AI/ML solutions.\n Proficiency",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "c57db60583",
+  "key": "Snorkel AI|Senior/Staff FDE - Synthetic Data Generation|https://job-boards.greenhouse.io/snorkelai/jobs/6167063004?gh_jid=6167063004",
+  "track": "ai",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior/Staff FDE - Synthetic Data Generation",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6167063004?gh_jid=6167063004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+   "New York City",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-08-27T12:56:44-04:00",
+  "salary": "$180K–$320K",
+  "department": "310 - DaaS FDE",
+  "degree_mention": false,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n About the Role\n Snorkel AI is hiring a Forward Deployed Engineer focused on Synthetic Data Generation to partner with leading AI labs and enterprises on their most critical AI initiatives.\n In this role, you will lead the technical execution of complex customer engagements where synthetic data is used to improve model training, evaluation, and performance. You will translate ambiguous model and data challenges into effective data strategies, build scalable generation and evaluation pipelines, and use experimentation to continuously improve data quality and downstream model outcomes.\n You will work across the full delivery lifecycle—from technical discovery and solution design through implementation, evaluation, and production delivery. You will also identify patterns across engagements and turn successful approaches into reusable capabilities, technical standards, and product improvements.\n Main Responsibilities\n Synthetic Data Generation &amp; Evaluation\n Design and build scalable synthetic data generation, transformation, filtering, and evaluation pipelines for complex AI use cases\n Translate model objectives, failure modes, and data gaps into synthetic data strategies, experiments, and technical specifications\n Develop LLM- and ML-assisted workflows to generate high-quality training and evaluation datasets across targeted behaviors, domains, and edge cases\n Build automated evaluators, quality checks, and measurement frameworks to assess correctness, relevance, diversity, coverage, and adherence to customer requirements\n Design and run experiments to measure the impact of synthetic data on downstream model performance and iteratively improve generation approaches\n Package and deliver production-grade datasets with standardized formats, quality assurance, and clear documentation\n Forward Deployed Engineering &amp; Customer Partnership\n Lead technical workstreams from initial solution design through production delivery, navigating ambiguity and making sound technical decisions\n Build, refine, and iterate on solutions that address customer needs, incorporating feedback to ensure the delivered work provides tangible value\n Rapidly prototype and productionize solutions across models, data pipelines, APIs, and custom applications\n Communicate technical tradeoffs, experimental results, and recommendations clearly to technical and cross-functional stakeholders\n Serve as a trusted technical partner to customers and internal delivery teams, resolving complex blockers and driving alignment\n Technical Leadership &amp; Scale\n Identify recurring patterns across customer engagements and turn successful solutions into reusable pipelines, evaluators, tooling, and best practices\n Define and improve technical standards for synthetic data generation, experimentation, evaluation, and delivery\n Partner with DaaS Engineering and Product teams to influence platform and product capabilities based on real-world customer needs\n Lead technical de",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "6b5f7f0e88",
+  "key": "Snorkel AI|Senior/Staff Forward Deployed Engineer - Computer Use Agents|https://job-boards.greenhouse.io/snorkelai/jobs/6167049004?gh_jid=6167049004",
+  "track": "ai",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior/Staff Forward Deployed Engineer - Computer Use Agents",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6167049004?gh_jid=6167049004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+   "New York City",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-08-27T12:38:34-04:00",
+  "salary": "$180K–$320K",
+  "department": "310 - DaaS FDE",
+  "degree_mention": false,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n About the Role\n Snorkel AI is hiring a Forward Deployed Engineer focused on Computer Use Agents to partner with leading AI labs and enterprises on their most critical agentic-AI initiatives.\n In this role, you will lead the technical execution of complex customer engagements involving agents that operate computers, browsers, and software environments to complete realistic, multi-step tasks. You will translate ambiguous product and model challenges into robust task environments, datasets, evaluators, and delivery plans that improve agent reliability and downstream performance.\n You will work across the full delivery lifecycle—from technical discovery and solution design through implementation, evaluation, and production delivery. You will also identify patterns across engagements and turn successful approaches into reusable capabilities, technical standards, and product improvements.\n Main Responsibilities\n Computer Use Agents, Data, and Evaluation\n Design and build task environments, datasets, and evaluation workflows for computer-using agents operating across browsers, desktop applications, terminals, and other software interfaces\n Translate customer goals, agent failure modes, and real-world workflows into representative, multi-step tasks with clear success criteria\n Develop data-generation, validation, and quality-assurance pipelines for multimodal and agentic training and evaluation data\n Build automated evaluators, checks, and measurement frameworks to assess task completion, correctness, robustness, efficiency, and adherence to requirements\n Diagnose agent failures across planning, tool use, perception, state management, and interaction with user interfaces; turn findings into improved tasks, data, and evaluations\n Design and run experiments to measure how data, task design, and evaluation changes affect downstream agent performance\n Deliver reusable, production-grade task suites, datasets, and evaluation assets that help customers train, benchmark, and improve computer-use agents\n Forward Deployed Engineering &amp; Customer Partnership\n Lead technical workstreams from initial solution design through production delivery, navigating ambiguity and making sound technical decisions\n Build, refine, and iterate on solutions that address customer needs, incorporating feedback to ensure the delivered work provides tangible value\n Rapidly prototype and productionize solutions across models, agent frameworks, APIs, browser or desktop environments, and custom applications\n Communicate technical tradeoffs, experimental results, and recommendations clearly to technical and cross-functional stakeholders\n Serve as a trusted technical partner to customers and internal delivery teams, resolving complex blockers and driving alignment\n Technical Leadership &amp; Scale\n Identify recurring patterns across customer engagements and turn successful solutions into reusable task frameworks, evaluators, tooling, and best practices\n Define an",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "5e8f689e3f",
+  "key": "Snorkel AI|Senior/Staff Forward Deployed Engineer - Data as a Service|https://job-boards.greenhouse.io/snorkelai/jobs/5689470004?gh_jid=5689470004",
+  "track": "ai",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior/Staff Forward Deployed Engineer - Data as a Service",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/5689470004?gh_jid=5689470004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+   "New York City",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2025-10-24T19:51:46-04:00",
+  "salary": "$180K–$320K",
+  "department": "310 - DaaS FDE",
+  "degree_mention": false,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n About the Role - Multiple Levels \n This is an engineering delivery role where you’ll translate ambiguous customer needs into production-grade data, evaluation, and ML-assisted workflows. This is a high-impact role focused on end-to-end ownership of the AI data pipeline lifecycle, including developing and deploying ML-based workflows and building the technical foundations that make our human-in-the-loop (HITL) data generation and review faster, more reliable, and more effective.\n You’ll work at the critical intersection of data science, data engineering, AI engineering and operations, partnering closely with our DaaS Delivery Operations team and cross-functional stakeholders. You’ll develop technical specifications, design evaluation workflows, implement quality standards, measurement frameworks, and ML-assisted applications which improve our data pipelines and unblock projects through technical innovation.\n This role is ideal for someone who is comfortable working throughout the delivery lifecycle, rolling up their sleeves to solve complex multi-faceted problems, thrives as a technical communicator and works well as a key member of a team.\n Main Responsibilities \n Project Execution &amp; Delivery \n Build and deploy evaluators, design and implement quality measurement systems to validate project outputs and ensure deliverables meet client expectations\n Generate synthetic datasets by developing or adapting existing pipelines to accelerate client engagements and augment training data\n Package and deliver production-grade datasets with standardized formatting, comprehensive documentation, and quality assurance\n Configure and build custom applications and off-platform solutions for non-standard or specialized client requirements\n Production &amp; Technical Partnership \n Define production specifications and workflows, securing technical alignment with client teams to enable seamless go-live transitions\n Provide ongoing technical support to Delivery Managers, addressing complex questions, resolving technical blockers, and supporting customer rebuttals\n Maintain specification consistency and alignment across customer and internal teams throughout the engagement lifecycle\n Identify and document workflow best practices and automation opportunities, collaborating with DaaS Engineering to continuously improve delivery capabilities\n Technical Leadership &amp; Innovation \n Maintain solution leaderboards and execute custom model benchmarking on existing datasets to demonstrate technical capabilities\n Drive continuous improvement of technical assets, evaluation frameworks, and delivery processes to enhance speed, quality, and scalability\n What We’re Looking For \n 5+ years of experience in data science, data engineering, ML engineering, solutions engineering, forward-deployed engineering, or other technical solution development roles.\n Strong practical experience with Python and SQL data tooling required.\n Familiarity with ML and LLM-bas",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "aa040c3ad9",
+  "key": "Snorkel AI|Senior / Staff Software Engineer — AI / ML|https://job-boards.greenhouse.io/snorkelai/jobs/6208931004?gh_jid=6208931004",
+  "track": "ds",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Senior / Staff Software Engineer — AI / ML",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6208931004?gh_jid=6208931004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-09-25T19:25:35-04:00",
+  "salary": null,
+  "department": "312 - Engineering",
+  "degree_mention": true,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n In September 2026 we raised a $350 million Series E at a $3.5 billion valuation , and we are scaling our engineering and research teams to meet demand.\n The role\n Frontier AI data is expensive to make and hard to measure. Every task we deliver is tested against the strongest models, often through many long-running agent rollouts. Your job is to make that process faster, cheaper, and more rigorous with ML and AI\n You will be one of the early members of ML &amp; Research Engineering at Snorkel. You will study how frontier-grade data is generated and evaluated, form hypotheses, validate them against real production data, and ship the winners at scale. You will shape the discipline's direction, its standards, and the team that grows around it.\n What you'll work on\n Efficient agentic evals. Cut the cost of long-horizon agent evaluation with adaptive sampling, statistically grounded early stopping, model cascades, caching, and cheap-first gating.\n AI model routing. Route every eval and judge call to the cheapest model that clears the quality bar, with fallback, monitoring, and cost attribution.\n Fine-tuned small models. Fine-tune and serve open-weight models (LoRA and other parameter-efficient methods) where they match frontier quality, and know when they don't.\n Predictive difficulty. Build models that estimate how hard a task is for frontier systems before running a single rollout.\n Measurement for AI data. Build golden datasets, quantify the accuracy and calibration of LLM-as-judge systems, and make quality reproducible across projects.\n Research to production. Turn research prototypes into reusable, configurable components that forward deployed engineers and researchers use on every project.\n What you'll bring\n 5+ years building production ML or software systems, with end-to-end ownership from prototype to production\n Hands-on experience running LLM or ML workloads in production, and comfort reasoning about non-deterministic systems\n Deep grounding in statistics and experimentation: experiment design, hypothesis testing, sampling, and confidence intervals\n Strong Python and software engineering fundamentals, including testing, code review, and system design\n Experience designing evaluations and interpreting results rigorously\n A habit of finding high-impact problems before they are assigned, and clear communication with researchers, engineers, and business partners\n Nice to have\n Fine-tuning and serving open-weight models, and judging when a smaller model meets the quality bar\n Building LLM evaluation or experimentation platforms, model gateways, or routing systems\n Experience with agentic workloads, benchmarks, or RL environments\n A record of taking research into production: publications, open-source work, or shipped research-driven features\n MS or PhD in Computer Science, Machine Learning, Statistics, or a related field\n Why join now\n Frontier problems. Measure and shape the tasks designed to challenge the strongest mode",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "e1c914aded",
+  "key": "Snorkel AI|Staff Applied AI Engineer - Pre-Sales|https://job-boards.greenhouse.io/snorkelai/jobs/6255083004?gh_jid=6255083004",
+  "track": "ai",
+  "company": "Snorkel AI",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "$237M",
+   "investors": [
+    "Addition",
+    "Greylock",
+    "Lightspeed",
+    "Prosperity7"
+   ],
+   "what": "AI data development / evaluation platform; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 3,
+  "title": "Staff Applied AI Engineer - Pre-Sales",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6255083004?gh_jid=6255083004",
+  "locations": [
+   "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+   "New York City",
+   "Remote",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-11-11T00:32:01-05:00",
+  "salary": "$190K–$350K",
+  "department": "420 - Solutions Sales",
+  "degree_mention": false,
+  "description": "About Snorkel \n Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.&nbsp; Excited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n As an Applied AI Engineer (Pre-Sales) , you will partner closely with Sales and our AI Solution Practice Leaders during pre-sales engagements. You will lead technical discovery and solution scoping to identify high-value use cases, and develop tailored demos and pilots that demonstrate how modern GenAI and machine learning techniques can drive measurable business outcomes. You will also translate proposed solutions into clearly scoped, technically sound proposals and Statement of Works (SOWs) that set realistic expectations and position engagements for success, while collaborating with delivery teams during initial implementation.\n This role sits at the intersection of deep technical problem-solving and customer partnership. You will help customers unpack complex business challenges, quickly prototype solutions, and clearly communicate technical approaches to both engineering teams and senior business stakeholders. From early architecture discussions to demo development, you will play a key role in helping organizations adopt AI effectively while surfacing field insights that inform our product and research roadmap.\n Main Responsibilities\n Partner closely with Sales and our AI Solution Practice Leaders to shape technical strategy across active prospects, win technical evaluations, and ensure a seamless transition to post-sales delivery through structured handoff documentation and clear expectation alignment.\n Lead structured technical discovery engagements with prospects to understand business objectives, success criteria, data landscape, architectural constraints, security considerations, and organizational readiness.\n Translate discovery findings into well-defined GenAI solution architectures that demonstrate technical feasibility and business impact using internal frameworks, and complementary third-party technologies.\n Design, build and deliver bespoke demos, including evaluation pipelines, dataset strategy, retrieval-augmented generation systems, fine-tuning workflows, prompt engineering strategies, and agentic architectures tailored to specific customer use cases and senior business stakeholders.\n Author and contribute to custom proposals, including Statements of Work and RFP/RFI responses, ensuring scope clarity, architectural soundness, realistic effort estimates, and alignment with delivery capabilities.\n Systematically capture reusable patterns from bespoke demos and evolve them into reference architectures, demo assets, benchmarks, and internal solution playbooks.\n Annual travel up to 25%.\n Preferred Qualifications\n B.S. in Computer Science, Engineering, Math/Statistics, or equivalent experience.\n 8+ years in customer-facing technical roles (pre-sales, solutions engineering, or applied AI), including discovery, scoping, demos, proof-of-value engagements, and RFP responses.\n Hands-on Python experience and familiarity with the modern Gen AI stack -&nbsp; LLM ecosystems, RAG, vector databases, data processing, sy",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI data development / evaluation platform; NYC office"
+  }
+ },
+ {
+  "id": "61e8332ac5",
+  "key": "Basis|Founding Solutions Architect - AI Accounting|https://jobs.ashbyhq.com/basis-ai/e83af19e-a5a3-4894-b9dc-2ae87c016c2e",
+  "track": "ai",
+  "company": "Basis",
+  "company_meta": {
+   "stage": "Series B (unverified)",
+   "raised": "unverified (one source says $100M Series B, Feb 2026; another says $34M)",
+   "investors": [
+    "Accel (unverified)"
+   ],
+   "what": "AI-powered accounting platform for accounting firms, with applied ML and data roles open in NYC",
+   "verified": false,
+   "hq": "New York, NY (Flatiron)"
+  },
+  "vc_rank": 0,
+  "title": "Founding Solutions Architect - AI Accounting",
+  "url": "https://jobs.ashbyhq.com/basis-ai/e83af19e-a5a3-4894-b9dc-2ae87c016c2e",
+  "locations": [
+   "New York Office"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-09T23:09:41.110000+00:00",
+  "salary": "$120K - $220K",
+  "department": "GTM",
+  "degree_mention": false,
+  "description": "[https://app.ashbyhq.com/api/images/user-content/a3ff9955-736e-4a64-a923-c3c42b253641/17b03131-be3b-4bb8-9ad9-dbafd99fd465/image.png]\n\n\n\n\nABOUT BASIS \n\nBasis builds real agents that do real work in the real economy. Our agents operate for hours at a time, performing end-to-end work for some of the largest accounting firms in the world. \n\nWe recently raised $100M at >$1B valuation and are racing to deploy the most advanced applied ML at production scale.\n\nOur investors include: Khosla Ventures (Keith Rabois & Vinod Khosla), Accel (Miles Clements), Google Ventures, Nat Friedman & Daniel Gross, Adam D'Angelo, Jeff Dean, Jack Altman, Noam Brown, Kyle Vogt, Amjad Masad, Clem Delangue and many other operators/technical leaders.\n\n\"Basis is on the frontier of building production-grade, long-horizon agents. They've pushed the limits of what we thought our models could do on real-world, economically valuable, complex accounting tasks. They've been a great collaborator in helping us shape what the future of agents looks like.\" — Prashant Mital, Applied AI Lead, OpenAI\n\n\nABOUT THE ROLE\n\nBasis builds AI agents that do accounting work. We’re hiring a Solutions Architect to help accounting firms and in-house finance teams understand how Basis will work in their environment.\n\n\n\nYou’ll lead technical discovery and shape the solution strategy before the sale. Working across Sales, Accounting Solutions Consulting, Product, Engineering, and Deployed Intelligence, you’ll map prospects’ systems, identify gaps, and guide deal teams on the best path forward. You’ll own technical scoping and feasibility; Engineering and Deployed Intelligence own building and implementation.\n\n\n\n📍 NYC, Flatiron office. In-person team.\n\n\n\n\nWHAT YOU’LL BE DOING\n\n - Map the systems, data flows, dependencies, and integration points across accounting firms and in-house finance teams. Develop clear solution maps showing how Basis fits into their current and planned environment.\n\n - Proactively guide Account Executives on technical deal strategy: where Basis fits, how to position its capabilities, which gaps matter, and what needs to be validated to move an opportunity forward.\n\n - Lead technical presentations and architecture discussions with customer IT, security, and business leaders. Partner with Accounting Solutions Consultants, who lead accounting workflow and value-based demos.\n\n - Bring Product, Engineering, Deployed Intelligence, and Security together to assess gaps, agree a feasible approach, and resolve technical diligence questions before commitments are made.\n\n - Define evaluation scope and success criteria with Sales and delivery teams. Document the proposed solution, assumptions, customer responsibilities, and dependencies, and lead technical responses to questionnaires and RFPs.\n\n - Work with Deployed Intelligence and Customer Success to carry agreed scopes and open items into deployment. Share recurring gaps with Product and turn useful technical guidance into materials the sales team can reuse.\n\n\n\n\nWHAT YOU’LL BRING\n\n - 4+ years in solutions architecture, sales engineering, technical consulting, or a similar customer-facing technical role.\n\n - Experience guiding complex B2B software deals, shaping solution strategy, and aligning sales, product, and delivery teams around a clear approach.\n\n - A strong understanding of enterprise SaaS architecture, APIs, integrations, data flows, authentication, and security requirements.\n\n - The ability to map an unfamiliar systems land",
+  "already_in_pipeline": false,
+  "score": {
+   "rating": "Good",
+   "reason": "(not scored — scorer failed; review manually)",
+   "gap": "",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "what": "AI-powered accounting platform for accounting firms, with applied ML and data roles open in NYC"
+  }
+ }
+]
