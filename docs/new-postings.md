@@ -4,6 +4,12 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Fri Dec 18, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Senior Data Scientist - ML Forecasting](https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b) | Plaid<br><sub>Financial-data connectivity / fintech infrastructure; large NYC office</sub> | Series D+, unverified (~$1.3B)<br><sub>a16z, Index, Kleiner Perkins, NEA, Spark · funding unverified</sub> | Hybrid NYC (days not stated) | Dec 17 | $190.8K - $262.8K | Owning automated refreshes, drift monitoring and variance analysis for 20+ revenue forecast models matches the candidate's production LTV pipelines, retraining, drift monitoring and finance-facing forecasting work. **Gap:** B2B revenue forecasting, late-stage company |
+
 ## Sat Dec 12, 2026 — 2 new roles (1 strong · 1 good · 0 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
