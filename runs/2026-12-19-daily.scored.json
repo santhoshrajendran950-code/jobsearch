@@ -1,0 +1,135 @@
+[
+ {
+  "id": "dc20ff8d48",
+  "key": "Kaizen Labs|Deployment Strategist|https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb",
+  "track": "ai",
+  "company": "Kaizen Labs",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "~$35M total ($21M Series A)",
+   "investors": [
+    "NEA",
+    "Andreessen Horowitz",
+    "Accel",
+    "776"
+   ],
+   "what": "Software for public services; hybrid AI/ML Engineer listing in New York",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Deployment Strategist",
+  "url": "https://jobs.ashbyhq.com/kaizenlabs/89c9bbf8-6480-4346-bc45-d65db42348eb",
+  "locations": [
+   "New York, NY",
+   "Washington, D.C."
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-10-02T19:20:45.727000+00:00",
+  "salary": "$120K - $170K",
+  "department": "Customer Operations",
+  "degree_mention": false,
+  "description": "Government technology has failed citizens, veterans, public servants, and service members for decades.\n\n\n\nKaizen powers America’s application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presidential library. The marketplace DoW uses to procure counter-drone systems to protect lives and critical infrastructure. The system a Veteran uses to access benefits. We build systems of record, of national consequence. Our AI-native modules and harness allow us to do so in weeks, not years.\n\n\n\nThis year, our revenue has grown 35x. Next year, our software will serve over 100 million Americans across dozens of federal agencies.\n\n\n\nFounded in 2022 and based in New York City and DC, Kaizen has raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital.\n\n\n\nLocation\n\nThis is a hybrid role based out of our New York or DC. Candidates must reside in New York or DC and be able to commute to work out of our office at least four times a week (Monday - Thursday).\n\n\n\nClearance and Eligibility\n\nThis role requires an active Top Secret or TS/SCI clearance. United States citizenship is required, because it is a condition of eligibility for the clearance the role depends on.\n\n\n\nThe Role\n\nYou'll own the full implementation journey for Kaizen's federal customers: scoping the rollout, configuring the platform, training agency staff, and staying in the room until the deployment is actually adopted, not just launched. You'll work inside classified and accredited environments where every integration decision has to account for what data can move where, and you'll partner closely with the engineering team to make sure what gets shipped actually fits how the agency operates.\n\n\n\nWhat You'll Do\n\n - Own end-to-end federal implementations: discovery, scoping, configuration, data migration, integrations, training, go-live, and post-launch support.\n\n - Lead onboarding for agency stakeholders and career staff, translating what they actually need into a rollout plan that survives contact with a live agency.\n\n - Work inside classification and data-handling constraints as a design input, not an obstacle, coordinating closely with engineering on what can be built and how.\n\n - Translate patterns from the field back to Product and Engineering: edge cases, workflow gaps, and the things agencies never put in the RFP but need on day one.\n\n - Act as the connective tissue between customer-facing implementation and the engineers building, so what ships matches what was promised.\n\n - Build the playbooks, templates, and internal documentation that make the next federal deployment faster than this one.\n\n - Guide public sector partners through the actual change management of replacing a legacy system, not just the technical cutover.\n\n\n\nWhat You'll Bring\n\n - 3+ years in SaaS implementation, onboarding, solutions engineering, or a product-adjacent delivery role (Implementation Consultant, Solutions Architect, Technical Program Manager), with a track record of owning multi-stakeholder rollouts.\n\n - Technical fluency: comfortable working with APIs, data models, and system configurations, and able to hold your own in a conversation with engineers about integration tradeoffs.\n\n - Experience translating customer requirements into implementation plans and technical workflows, not just a status tracker.\n\n - Comfort operating inside classified or otherwise accredited environments, or a clear ",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "dc20ff8d48",
+   "rating": "Stretch",
+   "reason": "Customer-facing rollout and data migration touch his pipeline and stakeholder experience, but the job is federal SaaS implementation with little ML, Python or LLM building.",
+   "gap": "requires active Top Secret or TS/SCI clearance",
+   "office": "Hybrid, 4 days/wk (Mon-Thu) in NYC or DC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Software for public services"
+  }
+ },
+ {
+  "id": "6f858311f3",
+  "key": "Runlayer|Forward Deployed Engineer|https://jobs.ashbyhq.com/runlayer/17c5964a-c58a-44b7-ae0c-e6f96cae7ffd",
+  "track": "ai",
+  "company": "Runlayer",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$132M total ($90M Series B, Dec 2026)",
+   "investors": [
+    "ICONIQ (lead)",
+    "Headline",
+    "Khosla Ventures",
+    "Felicis"
+   ],
+   "what": "Security and governance platform for enterprise AI agents; NYC office and live board confirmed, but no data science or ML role seen (board only partly read)",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/runlayer/17c5964a-c58a-44b7-ae0c-e6f96cae7ffd",
+  "locations": [
+   "Remote (US Timezones)",
+   "NYC",
+   "SF"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-03-10T04:36:39.328000+00:00",
+  "salary": null,
+  "department": "GTM",
+  "degree_mention": false,
+  "description": "ABOUT RUNLAYER \n\nRunlayer is the control layer for enterprise AI. Companies are putting AI to work, but it’s hard to know what their agents can access or what they’ve done. Runlayer gives each agent its own identity, checks its actions against company rules, scans for threats and keeps a record.\n\nWe’ve raised a $90 million Series B led by ICONIQ, with Headline, Khosla Ventures and Felicis, our third round in 12 months, bringing our total funding to $132 million.\n\nOur team has built AI Actions for OpenAI, shipped Zapier Agents to millions of users and launched the first remote MCP server with Anthropic. Used by Gusto, Lemonade, Hertz, dbt Labs and AppLovin.\n\n\n\n\nABOUT THE ROLE\n\nAs our Forward-Deployed Engineer, you'll own the technical side of customer GTM at Runlayer. You'll run POCs, troubleshoot integrations, and work closely with enterprise customers to get them live.\n\n\n\n\nWHY YOU'LL THRIVE HERE\n\n - Impact: if a POC ships, you made it happen. You're directly responsible for turning prospects into customers.\n\n - Excellence: work alongside experienced engineers at the intersection of enterprise sales and deep technical work.\n\n - Ownership: own customer outcomes end-to-end, from first technical deep dive through full deployment.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own POC outcomes for enterprise customers.\n\n - Run pre-sales technical deep dives, demos, and architecture discussions.\n\n - Troubleshoot integrations across customer environments (identity, security, networking).\n\n - Build custom configurations and one-off solutions when the standard path doesn't fit.\n\n - Run technical onboarding sessions and adoption workshops.\n\n - Be the technical expert in the room during sales cycles, handling stump questions from senior engineers.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - 5+ years of FDE / SA / SE experience with a CS background\n\n - Background in solutions engineering, pre-sales, or consulting with real technical depth. You can write and debug production code independently, not just run demos.\n\n - Hands-on experience building AI agents. You can talk through architecture, memory, and tool design.\n\n - Depth in at least one area relevant to our space: identity and auth, MCP, agent frameworks, security, deployment, networking, observability, etc\n\n - AI-native workflow. You use AI to build, not just to prompt.\n\n - Executive presence. You can walk into a room of senior technical executives and hold the conversation.\n\n - High agency. You solve problems with high ownership and the drive to make sure a solution is delivered.\n\n\n\n\nBONUS QUALIFICATIONS \n\n - Prior solutions, pre-sales, or forward-deployed role at a high-growth B2B startup.\n\n - Open-source contributions or content in agent, identity, or policy spaces\n\n\n\n\nWHAT WE OFFER\n\nWe offer salary and equity, paid vacation, sick and parental leave, health, dental and vision coverage, a budget for conferences and courses, and your choice of laptop. You’ll meet customers early and see how they use the product.",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "6f858311f3",
+   "rating": "Stretch",
+   "reason": "Enterprise POC and integration work centers on pre-sales, identity, security and networking, with little overlap with his production ML, experimentation and data pipeline experience.",
+   "gap": "requires 5+ yrs FDE/SA/SE and CS background",
+   "office": "Hybrid NYC (days not stated)",
+   "nyc_ok": true,
+   "exclude": true,
+   "exclude_reason": "sales engineering / pre-sales role",
+   "what": "Security and governance platform for enterprise AI agents"
+  }
+ },
+ {
+  "id": "317a9b7fcd",
+  "key": "Runlayer|Deployment Strategist|https://jobs.ashbyhq.com/runlayer/53cb00c4-9ff5-44fa-9631-154988894834",
+  "track": "ai",
+  "company": "Runlayer",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$132M total ($90M Series B, Dec 2026)",
+   "investors": [
+    "ICONIQ (lead)",
+    "Headline",
+    "Khosla Ventures",
+    "Felicis"
+   ],
+   "what": "Security and governance platform for enterprise AI agents; NYC office and live board confirmed, but no data science or ML role seen (board only partly read)",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Deployment Strategist",
+  "url": "https://jobs.ashbyhq.com/runlayer/53cb00c4-9ff5-44fa-9631-154988894834",
+  "locations": [
+   "NYC",
+   "SF"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-10-16T16:21:14.939000+00:00",
+  "salary": null,
+  "department": "GTM",
+  "degree_mention": false,
+  "description": "ABOUT RUNLAYER \n\nRunlayer is the control layer for enterprise AI. Companies are putting AI to work, but it’s hard to know what their agents can access or what they’ve done. Runlayer gives each agent its own identity, checks its actions against company rules, scans for threats and keeps a record.\n\nWe’ve raised a $90 million Series B led by ICONIQ, with Headline, Khosla Ventures and Felicis, our third round in 12 months, bringing our total funding to $132 million.\n\nOur team has built AI Actions for OpenAI, shipped Zapier Agents to millions of users and launched the first remote MCP server with Anthropic. Used by Gusto, Lemonade, Hertz, dbt Labs and AppLovin.\n\n\n\n\nABOUT THE ROLE\n\nAs a Deployment Strategist, you’ll own customer adoption and growth through the deployment and successful release of AI infrastructure. Customers come to Runlayer with a proof of value that works; your job is to take them from that first production use case to an enterprise-wide deployment.\n\nYou'll own a book of enterprise accounts and be measured on net dollar retention: driving the satisfaction, adoption, and outcomes that let customers realize their AI goals. You'll be the person their security, IT, and AI teams work with every week, uniting business leaders and technical stakeholders behind one plan and getting Runlayer deployed widely enough to matter. You'll partner closely with Account Executives on growth and renewals and with Forward Deployed Engineers who run the technical rollout.\n\n\n\n\nWHY YOU'LL THRIVE HERE\n\n - Impact: As one of Runlayer's founding Deployment Strategists, you'll define how Runlayer scales customers from proof of value into production and take the first accounts through renewal\n\n - Excellence: Learn from the engineers who helped define how AI connects to the world through MCP, and from the Forward Deployed Engineers who turn that technology into production-grade AI for customers.\n\n - Ownership: Own a book of enterprise accounts end-to-end, from POC through enterprise-wide deployment and renewal\n\n\n\n\nWHAT YOU'LL DO\n\n - Scale proof of value into production: Pick up each account with the success criteria, rollout plan, and open issues in hand, then own the path from initial deployment to widespread, enterprise-wide adoption while the FDE runs the technical rollout\n\n - Unite the stakeholders: Run a working cadence with the customer's security, IT, infrastructure, and AI teams, connect business leaders with technical owners, and keep adoption moving towards their AI goals\n\n - Lead at the executive level: Plan and run QBRs, readouts, and enablement sessions with the AE, from the working teams up to the CISOs, CTOs, and leaders of AI Transformation, translating deployment progress into the business narrative\n\n - Know the product deeply: Answer how-to questions, walk customers through new features, and turn their AI goals into a concrete plan across MCPs, skills, and agents\n\n - Own account health: Review every account consistently and act on risk before the customer raises it. Triage technical issues, hand them to support with the context needed to resolve them, and keep the customer informed\n\n - Drive retention and expansion: Share responsibility for renewals and upsell with AEs - own renewal readiness, write the renewal plan 90 days out, spot expansion opportunities as they surface mid-engagement, and bring in the AE and FDE to pursue them\n\n - Make the playbook better: Relay what you learn in the field back to Product and Sales, and fix friction",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "317a9b7fcd",
+   "rating": "Stretch",
+   "reason": "Owning enterprise accounts, renewals and QBRs draws on his stakeholder partnering and retention knowledge, but involves no hands-on data, Python or ML building.",
+   "gap": "account management / renewals, not building",
+   "office": "Hybrid NYC (days not stated)",
+   "nyc_ok": true,
+   "exclude": true,
+   "exclude_reason": "customer success / account management role, not DS/ML or applied AI",
+   "what": "Security and governance platform for enterprise AI agents"
+  }
+ }
+]

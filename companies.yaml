@@ -3500,3 +3500,21 @@
   verified: false
   source: discover 2026-12-08
   nyc_office: true
+
+# ── auto-discovered 2026-12-19 ──
+- name: Runlayer
+  ats: ashby
+  slug: runlayer
+  stage: Series B
+  raised: $132M total ($90M Series B, Dec 2026)
+  investors:
+  - ICONIQ (lead)
+  - Headline
+  - Khosla Ventures
+  - Felicis
+  hq: New York, NY
+  what: Security and governance platform for enterprise AI agents; NYC office and
+    live board confirmed, but no data science or ML role seen (board only partly read)
+  verified: true
+  source: discover 2026-12-19
+  nyc_office: true
