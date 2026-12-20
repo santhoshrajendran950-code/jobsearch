@@ -3518,3 +3518,22 @@
   verified: true
   source: discover 2026-12-19
   nyc_office: true
+
+# ── auto-discovered 2026-12-20 ──
+- name: Chalk
+  ats: ashby
+  slug: chalk
+  stage: Series A
+  raised: $50M Series A (May 2025, $500M valuation)
+  investors:
+  - Felicis (lead)
+  - Triatomic Capital
+  - General Catalyst
+  - Unusual Ventures
+  - Xfund
+  hq: San Francisco (NYC office)
+  what: Real-time data platform for AI inference and ML; an NYC ML Engineer posting
+    appeared on its Greenhouse board (slug chalkinc), current status unconfirmed
+  verified: true
+  source: discover 2026-12-20
+  nyc_office: true

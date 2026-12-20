@@ -1,0 +1,91 @@
+[
+ {
+  "id": "7e9115e242",
+  "key": "Chalk|Forward Deployed Engineer|https://jobs.ashbyhq.com/chalk/4daa8b14-53ac-47a0-86d8-eaedc81bafac",
+  "track": "ai",
+  "company": "Chalk",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "$50M Series A (May 2025, $500M valuation)",
+   "investors": [
+    "Felicis (lead)",
+    "Triatomic Capital",
+    "General Catalyst",
+    "Unusual Ventures",
+    "Xfund"
+   ],
+   "what": "Real-time data platform for AI inference and ML; an NYC ML Engineer posting appeared on its Greenhouse board (slug chalkinc), current status unconfirmed",
+   "verified": true,
+   "hq": "San Francisco (NYC office)"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/chalk/4daa8b14-53ac-47a0-86d8-eaedc81bafac",
+  "locations": [
+   "NY",
+   "SF"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2022-10-17T20:52:50.354000+00:00",
+  "salary": "$170K - $280K",
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "About Chalk:\n\nChalk https://chalk.ai is the platform for production AI. Trusted by enterprises including Whatnot, Grindr, Mission Lane, Turo, and Apartment List, Chalk brings together context, runtime, and learning for agents and models. Chalk’s Context Engine delivers live context by querying data across warehouses, databases, streams, and APIs, straight from the source. Chalk’s runtime powers agents and models with infrastructure and governed access to LLMs and tools. Together, these capabilities help teams build AI that understands their business, continuously improves, and runs reliably in production. We've raised a $50 million Series A, led by Felicis. Learn more at chalk.ai https://chalk.ai.\n\n \n\nAbout the role:\n\nYou are an exceptional Software Engineer who wants to work directly alongside the people using what you build. As a Forward Deployed Engineer reporting directly to the Engineering team, you will be embedded with our customers' data engineering, data science, and machine learning teams and write code that connects Chalk to their unique infrastructure and use cases. As the subject matter expert in the room, you will work with these data teams to build efficient ML and AI systems. When a customer needs something that Chalk doesn't do yet, you will prove out that new capability and personally build the first version into our platform, where it becomes available to every customer.\n\nYour work will power use cases like cancer detection, fraud prevention, and product recommendation. This is your opportunity to join us in-person as an early employee and make a significant impact at a high growth start-up.\n\n \n\nWe're in the SF or NY office 5 days a week. When unavoidable conflicts come up, we’re flexible. This is not a hybrid role. Traveling to customer sites is rare since you support teams from multiple customers while working in our office.\n\n \n\nWhat you will do:\n\n - Write code across the entire code base to implement Chalk technology for Chalk customers and prospects. You will become familiar with Chalk infrastructure and find the best way to integrate and implement them in different environments\n\n - Discover customer's needs and then design, implement, and ship new features for customers\n\n - Work closely with our Engineering and Sales teams\n\n - Act as the primary technical point of contact pre-sales and post-sales (when we are onboarding a new customer or supporting an existing one)\n\n - Recommend new products to customers as their business evolves\n\n - Help interview and grow the Engineering team\n   \n\n \n\nWhat we're looking for:\n\n - Technical background including experience writing software or building ML models\n\n - 2+ years experience of professional backend software engineering experience\n\n - Proficient in Python, SQL\n\n - Ability to collaborate effectively in teams of technical and non-technical individuals\n\n - Excellent written and verbal communication, problem-solving, storytelling, and analytical skills\n\n - Experience working closely with sales teams and customers is a plus.\n\n - Bachelor's degree in Computer Science or equivalent\n   \n\n \n\nBonus points:\n\n - Previous experience working with ML/data products or services\n\n - Understanding of Machine Learning Ops/Infrastructure\n\n - Previous experience as a forward-deployed engineer in a high-growth startup focusing on Machine Learning \n   \n\n \n\nBenefits:\n\n⚕️Comprehensive medical, dental, and vision insurance\n\n🏦 Flexible Spending Account (FSA), Health Savings Account (HSA)\n\n🦮 Expert He",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "7e9115e242",
+   "rating": "Good",
+   "reason": "Embeds with customers' data science and ML teams in Python/SQL on recommendation and fraud use cases, matching his production ML pipeline experience, though it expects real backend engineering.",
+   "gap": "requires 2+ yrs backend SWE, CS degree or equivalent",
+   "office": "In-person, 5 days/wk in NYC or SF",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Real-time data platform for AI inference and ML"
+  }
+ },
+ {
+  "id": "1584c5823f",
+  "key": "Chalk|Forward Deployed Strategist|https://jobs.ashbyhq.com/chalk/5496d29b-0c85-4ee2-b1cc-c3b8a58e8d04",
+  "track": "ai",
+  "company": "Chalk",
+  "company_meta": {
+   "stage": "Series A",
+   "raised": "$50M Series A (May 2025, $500M valuation)",
+   "investors": [
+    "Felicis (lead)",
+    "Triatomic Capital",
+    "General Catalyst",
+    "Unusual Ventures",
+    "Xfund"
+   ],
+   "what": "Real-time data platform for AI inference and ML; an NYC ML Engineer posting appeared on its Greenhouse board (slug chalkinc), current status unconfirmed",
+   "verified": true,
+   "hq": "San Francisco (NYC office)"
+  },
+  "vc_rank": 0,
+  "title": "Forward Deployed Strategist",
+  "url": "https://jobs.ashbyhq.com/chalk/5496d29b-0c85-4ee2-b1cc-c3b8a58e8d04",
+  "locations": [
+   "NY"
+  ],
+  "workplace": "OnSite",
+  "posted_at": "2026-09-09T20:34:27.919000+00:00",
+  "salary": "$180K - $250K",
+  "department": "Sales",
+  "degree_mention": false,
+  "description": "About Chalk:\n\nChalk https://chalk.ai is the platform for production AI. Trusted by enterprises including Whatnot, Grindr, Mission Lane, Turo, and Apartment List, Chalk brings together context, runtime, and learning for agents and models. Chalk’s Context Engine delivers live context by querying data across warehouses, databases, streams, and APIs, straight from the source. Chalk’s runtime powers agents and models with infrastructure and governed access to LLMs and tools. Together, these capabilities help teams build AI that understands their business, continuously improves, and runs reliably in production. We've raised a $50 million Series A, led by Felicis. Learn more at chalk.ai https://chalk.ai.\n\n \n\nAbout the role:\n\nChalk is the AI data platform built for inference. Customers come to us for two halves of the same problem: the context their models and agents run on, and the runtime they run in. Both sit inside the customer's own cloud.\n\nForward Deployed Strategists own the technical direction of Chalk’s integrations: what gets built, in what order, and whether it holds up. You sit alongside sales, delivery, account management, and support on your accounts, and you’re the technical judge across all of it.\n\nYou’ll work closely with FDEs, who build directly with customer engineering teams. Some of that work is model-driven: fraud, payments, underwriting, recommendations, pricing. Increasingly it is agentic. Investigation agents that sit alongside data scientists, workflow automation, trust and safety, customer support, all of it running against real production context inside the customer's own environment.\n\nMost problems start with the customer's architecture rather than ours. You will be asked to weigh in on systems Chalk does not touch. The bar for this role is architectural depth and judgment.\n\n \n\nWe're in the NY office 5 days a week. When unavoidable conflicts come up, we’re flexible. This is not a hybrid role.\n\n \n\nWhat you will do:\n\n - Run technical discovery: get inside how a customer's systems work, what is breaking, and what they are trying to ship\n\n - Advise on their architecture and their plans, including the migration path off whatever they run today. Tell them plainly what will break, what to sequence first, and what is not worth doing\n\n - Design what they build on Chalk, and set the bar it has to clear on correctness, latency, and cost\n\n - Design agentic solutions on Chalk: what an agent is allowed to reach, how it gets evaluated against real production context before it ships, and how it runs safely inside the customer's own cloud\n\n - Design, scope, and execute tight POCs. Pick the one thing worth proving, define what a clean result looks like before anyone starts, and keep the scope from drifting\n\n - Answer the questions a customer's principal engineers ask in week three. Partner with sales on the accounts where the decision is being made\n\n - Find the work worth doing next, and judge honestly whether it is a fit\n\n - Break work into projects with clear owners and dates, and hand the deep build work to the delivery engineers who will do it\n\n - Work with account management and support to keep the technical direction of an account coherent once it is live\n\n - Take what you learn in the field back to product and engineering, and argue for the changes that matter\n\n \n\nWhat we're looking for:\n\n - Real depth in production infrastructure, and a feel for how systems carrying live traffic actually fail\n\n - You have advised engineering ",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "1584c5823f",
+   "rating": "Stretch",
+   "reason": "His production ML and stakeholder experience helps with discovery and POC scoping, but the role centers on advising principal engineers on live-traffic infrastructure architecture he hasn't owned.",
+   "gap": "deep production infrastructure/architecture expertise",
+   "office": "In-person, 5 days/wk in NYC",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Real-time data platform for AI inference and ML"
+  }
+ }
+]
