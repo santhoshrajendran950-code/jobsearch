@@ -1,0 +1,47 @@
+[
+ {
+  "id": "8ab6b4d596",
+  "key": "Runlayer|Applied AI Engineer|https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c",
+  "track": "ai",
+  "company": "Runlayer",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$132M total ($90M Series B, Dec 2026)",
+   "investors": [
+    "ICONIQ (lead)",
+    "Headline",
+    "Khosla Ventures",
+    "Felicis"
+   ],
+   "what": "Security and governance platform for enterprise AI agents; NYC office and live board confirmed, but no data science or ML role seen (board only partly read)",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 0,
+  "title": "Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c",
+  "locations": [
+   "Remote (US Timezones)",
+   "NYC",
+   "SF"
+  ],
+  "workplace": "Hybrid",
+  "posted_at": "2026-12-21T19:54:48.375000+00:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "ABOUT RUNLAYER \n\nRunlayer is the control layer for enterprise AI. Companies are putting AI to work, but it’s hard to know what their agents can access or what they’ve done. Runlayer gives each agent its own identity, checks its actions against company rules, scans for threats and keeps a record.\n\nWe’ve raised a $90 million Series B led by ICONIQ, with Headline, Khosla Ventures and Felicis, our third round in 12 months, bringing our total funding to $132 million.\n\nOur team has built AI Actions for OpenAI, shipped Zapier Agents to millions of users and launched the first remote MCP server with Anthropic. Used by Gusto, Lemonade, Hertz, dbt Labs and AppLovin.\n\n\n\n\nABOUT THE ROLE\n\nWe’re hiring an Applied AI Engineer to build the systems and agents that run Runlayer’s own go-to-market. Your mission: make our Sales and Marketing teams run on AI, the way we help our customers run theirs. You’ll sit in Engineering and work day to day with our Sales and Marketing leaders, turning their workflows into software.\n\n\n\n\nWHY YOU’LL THRIVE HERE\n\n - Impact: The systems you build will set how fast Runlayer grows. Every rep and marketer will use them every day.\n\n - Excellence: Work shoulder-to-shoulder with our founders and engineers who have built AI products used by millions. You’ll learn enterprise AI from the people who built it at scale.\n\n - Ownership: As our first Applied AI Engineer, you’ll own our internal AI stack end-to-end, from the first agent to the systems around it.\n\n\n\n\nWHAT YOU’LL DO\n\n - Build agents for Sales and Marketing: automate account research, lead enrichment and routing, outbound drafts, call prep and follow-up.\n\n - Own the GTM systems stack: run the CRM, enrichment and data tools, and the integrations between them, end-to-end.\n\n - Be Runlayer’s first customer: connect our agents to internal tools through Runlayer itself, and feed what you learn back to Product and Engineering.\n\n - Find the manual work: sit with reps and marketers, spot what slows them down, and ship fixes in days, not quarters.\n\n - Measure what works: track time saved, pipeline created and conversion, and retire what doesn’t pay off.\n\n - Keep it secure and reliable: build in monitoring, evals and the right permissions for systems that touch customer and revenue data.\n\n\n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong engineer: 5+ years shipping production systems in Python or TypeScript.\n\n - Hands-on with LLMs: you’ve built agents with tool use, designed prompts and evals, and know when not to use an LLM.\n\n - Systems thinker: comfortable with APIs, webhooks and data plumbing across SaaS tools like a CRM, marketing automation and enrichment providers.\n\n - Builder for business teams: you work easily with non-engineers, scope their problems yourself and ship without a detailed spec.\n\n - High ownership: you’d rather ship a working v1 this week than a perfect v3 next quarter.\n\n\n\n\nBONUS QUALIFICATIONS\n\n - Experience in GTM engineering, revenue operations or growth engineering.\n\n - Built with MCP or an agent framework.\n\n - Hands-on with tools like HubSpot, Salesforce, Clay or dbt.\n\n - Worked at a startup through a fast scale-up.\n\n\n\n\nWHAT WE OFFER\n\nWe offer salary and equity, paid vacation, sick and parental leave, health, dental and vision coverage, a budget for conferences and courses, and your choice of laptop. You’ll meet customers early and see how they use the product.",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "8ab6b4d596",
+   "rating": "Good",
+   "reason": "First applied-AI hire building LLM agents for Sales/Marketing teams and measuring conversion and pipeline impact; this matches his stakeholder-facing Python pipeline work and marketing-measurement experience.",
+   "gap": "5+ yrs production SWE; GTM/CRM systems ownership",
+   "office": "Hybrid NYC/SF or remote US (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Security and governance platform for enterprise AI agents; NYC office and live board confirmed, but no data science or ML role seen (board only partly read)"
+  }
+ }
+]

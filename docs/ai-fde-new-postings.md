@@ -4,6 +4,12 @@ Every morning `jobsearch.py --daily` adds a section here with the forward-deploy
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Mon Dec 21, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Applied AI Engineer](https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c) | Runlayer<br><sub>Security and governance platform for enterprise AI agents; NYC office and live board confirmed, but no data science or ML role seen (board only partly read)</sub> | Series B, $132M total ($90M Series B, Dec 2026)<br><sub>ICONIQ (lead), Headline, Khosla Ventures, Felicis</sub> | Hybrid NYC/SF or remote US (days not stated) | Dec 21 |  | First applied-AI hire building LLM agents for Sales/Marketing teams and measuring conversion and pipeline impact; this matches his stakeholder-facing Python pipeline work and marketing-measurement experience. **Gap:** 5+ yrs production SWE; GTM/CRM systems ownership |
+
 ## Fri Dec 18, 2026 — no new roles
 
 ## Sat Dec 12, 2026 — 1 new role (0 strong · 1 good · 0 stretch)

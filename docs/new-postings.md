@@ -4,6 +4,8 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Mon Dec 21, 2026 — no new roles
+
 ## Fri Dec 18, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
 
 | # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
