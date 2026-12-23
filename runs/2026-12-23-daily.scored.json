@@ -1,0 +1,92 @@
+[
+ {
+  "id": "3b7a86797c",
+  "key": "Moloco|Senior Activation Data Scientist|https://job-boards.greenhouse.io/moloco/jobs/8197217003",
+  "track": "ds",
+  "company": "Moloco",
+  "company_meta": {
+   "stage": "Series C",
+   "raised": "~$227M",
+   "investors": [
+    "Tiger Global",
+    "Fidelity",
+    "EDBI"
+   ],
+   "what": "Machine-learning ad platform / DSP; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 1,
+  "title": "Senior Activation Data Scientist",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8197217003",
+  "locations": [
+   "Menlo Park, California, United States; New York, New York, United States; San Francisco, California, United States; Seattle, Washington, United States",
+   "Menlo Park - Office",
+   "New York - Office",
+   "San Francisco - Office",
+   "Seattle - Office"
+  ],
+  "workplace": "",
+  "posted_at": "2026-11-06T12:44:32-05:00",
+  "salary": null,
+  "department": "Ads Product",
+  "degree_mention": false,
+  "description": "About Moloco: \n Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloco began from a shared mission: to build that same engine for the open internet.\n Today, Moloco is one company with two businesses, built on the same compound AI system. Moloco Ads is our AI-native performance advertising platform, helping mobile app marketers acquire, retain, and re-engage high-value users across the open internet. Moloco Commerce Media is our AI-native retail media platform, enabling retailers and marketplaces to turn their platforms into thriving ad businesses. Both are powered by CARA (Compound Ad Recommendation Architecture) , the AI system behind every Moloco product.\n At Moloco, we bring together those who've already solved hard problems and those with the drive to. Here, we work on some of the complex problems in AI advertising, at a scale and level of sophistication very few companies can offer. Come build what's next. \n The Impact You’ll Be Contributing to Moloco:&nbsp; \n As an Activation Data Scientist supporting Moloco Ads, you’ll help determine where our products can create the most value for advertisers and what it takes to realize that value at scale. You’ll combine rigorous analysis with a deep understanding of our products, customers, and markets to identify opportunities, evaluate new capabilities, and improve how customers adopt and use our products. Your work will inform which customer segments to prioritize, when to expand or adjust a product rollout, and where product changes could unlock better customer outcomes and durable revenue growth.\n The Opportunity:&nbsp; \n Own the analytical evidence and measurement approach for an assigned portfolio of advertising products and features, working closely with Product Managers and Product Activation Leads to shape product development and commercial adoption.\n Size growth opportunities and identify promising customer segments by evaluating advertiser needs, product fit, eligibility, adoption barriers, and potential commercial impact.\n Design evaluations to determine commercial success criteria across Alpha, Beta, and General Availability phases of the product launch cycle. Define success criteria, interpret results, make uncertainty explicit, and recommend when the evidence supports expanding, adjusting, or pausing adoption efforts.\n Analyze adoption, usage quality, product performance, and business outcomes to understand where customer value is being realized and where it is falling short. Distinguish barriers to adoption from ineffective implementation or limitations in the product itself.\n Test product recommendations and best practices to establish what works, for which customers, and under what conditions. Translate findings into guidance that can be applied across customers and markets.\n Combine quantitative analysis with feedback from advertisers and customer-facing teams to assess the prevalence, severity, and business impact of recurring issues and unmet needs. Provide evidence that helps product teams prioritize improvements.\n Use SQL, Python, and visualization tools to build reproducible analyses and repeatable measurement approaches. Communicate clear recommendations, assumptions, and trade-offs, and follow through to evaluate the outcomes of decisions your work informs.\n What You’ll ",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "3b7a86797c",
+   "rating": "Good",
+   "reason": "Product-adoption measurement, launch-phase evaluation design and segment sizing match his experimentation and growth-measurement work, though it serves B2B advertisers rather than consumers.",
+   "gap": "B2B ad-tech, analysis-leaning",
+   "office": "Office-based, NYC among listed offices (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Machine-learning ad platform / DSP; NYC office"
+  }
+ },
+ {
+  "id": "0b88d379eb",
+  "key": "Moloco|Senior Applied Scientist, Product|https://job-boards.greenhouse.io/moloco/jobs/8080231003",
+  "track": "ds",
+  "company": "Moloco",
+  "company_meta": {
+   "stage": "Series C",
+   "raised": "~$227M",
+   "investors": [
+    "Tiger Global",
+    "Fidelity",
+    "EDBI"
+   ],
+   "what": "Machine-learning ad platform / DSP; NYC office",
+   "verified": true,
+   "hq": "Redwood City, CA"
+  },
+  "vc_rank": 1,
+  "title": "Senior Applied Scientist, Product",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8080231003",
+  "locations": [
+   "Menlo Park, California, United States; Seattle, Washington, United States",
+   "Menlo Park - Office",
+   "New York - Office"
+  ],
+  "workplace": "",
+  "posted_at": "2026-10-30T13:47:33-04:00",
+  "salary": null,
+  "department": "Ads Data Science",
+  "degree_mention": false,
+  "description": "About Moloco: \n Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloco began from a shared mission: to build that same engine for the open internet.\n Today, Moloco is one company with two businesses, built on the same compound AI system. Moloco Ads is our AI-native performance advertising platform, helping mobile app marketers acquire, retain, and re-engage high-value users across the open internet. Moloco Commerce Media is our AI-native retail media platform, enabling retailers and marketplaces to turn their platforms into thriving ad businesses. Both are powered by CARA (Compound Ad Recommendation Architecture) , the AI system behind every Moloco product.\n At Moloco, we bring together those who've already solved hard problems and those with the drive to. Here, we work on some of the complex problems in AI advertising, at a scale and level of sophistication very few companies can offer. Come build what's next. \n The impact you'll be contributing to Moloco: Product Analytics Data Science (PDS) is the data science team that works closely with the R&amp;D team on our core Ads product. As a Senior Applied Scientist , you will drive performance improvement in our product through a deep understanding of the ads ecosystem (supply, demand, bidding, ML) and customer needs, and provide the data driven insight and scientific solutions.\n Here’s what you’ll be working on: \n Our team is responsible for:\n Conducting deep-dive analysis to influence R&amp;D decisions and strategies: analyzing large datasets with queries and scripts, extracting valuable signals out of noise, and producing actionable insights into how we could improve Moloco’s complex ML and bidding system to drive outcomes for customers.&nbsp;\n Building the right metrics to measure campaign health: improving campaign performance monitoring by establishing the right metric framework, and understanding cause-and-effect relationships across drivers\n Evaluating ads system health: understanding changes and drivers of our complex systems, and diagnosing issues through a set of input/output metrics of each component.\n Here’s what you’ll be working on:\n Work with other applied scientists on projects to evaluate the health of both internal and external components to make sure the Moloco system is running safely and efficiently.&nbsp;&nbsp;\n Learn from your senior peers how to identify new areas to improve our infrastructure and machine learning components by understanding internal system changes, external changes, and data changes, and identify and suggest interesting/useful next steps for your projects.\n Complete task as part of larger projects to complete deep unbiased analyses.&nbsp;&nbsp;\n Implement, and evaluate new algorithms and features in collaboration with senior Applied Scientists, Software Engineers and Machine Learning Engineers.\n Analyze massive, high-dimensional datasets from ad auctions and user interactions to uncover insights, define success metrics, and guide modeling and product decisions.\n Collaborate closely with product, engineering, and other scientists to iterate on experiments, define roadmaps, and translate business requirements into scientifically sound solutions.\n Improve the reliability, latency, and efficiency of online prediction and decision systems by applying rigoro",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "0b88d379eb",
+   "rating": "Good",
+   "reason": "Metric frameworks, cause-and-effect diagnosis and experiment iteration overlap his causal-inference and production-ML work, but the domain is ad auctions and bidding systems.",
+   "gap": "ad auction/bidding domain, B2B",
+   "office": "Office-based, NYC office listed (days not stated)",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Machine-learning ad platform / DSP; NYC office"
+  }
+ }
+]
