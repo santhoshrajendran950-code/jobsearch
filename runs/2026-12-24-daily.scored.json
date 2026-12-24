@@ -1,0 +1,45 @@
+[
+ {
+  "id": "8e397344fb",
+  "key": "Courier Health|Staff AI Engineer|https://job-boards.greenhouse.io/courierhealth/jobs/5335809007",
+  "track": "ai",
+  "company": "Courier Health",
+  "company_meta": {
+   "stage": "Series B",
+   "raised": "$50M Series B (April 2026); total unverified",
+   "investors": [
+    "Oak HC/FT (lead)",
+    "Norwest",
+    "Work-Bench"
+   ],
+   "what": "Patient CRM for biopharma; data engineering openings seen (some possibly stale), but no DS or ML role.",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 1,
+  "title": "Staff AI Engineer",
+  "url": "https://job-boards.greenhouse.io/courierhealth/jobs/5335809007",
+  "locations": [
+   "New York, New York, United States",
+   "New York"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-23T10:22:39-05:00",
+  "salary": "$200K–$230K",
+  "department": "Engineering",
+  "degree_mention": true,
+  "description": "Courier Health is on a mission to solve one of the biggest and most meaningful opportunities in healthcare: reinvent how people living with chronic and rare diseases are supported.\n We are building the future of patient engagement for life sciences companies. Our software is leveraged by biopharma companies to support patients in their complex journey from diagnosis to initiating and remaining on therapy to achieve optimal health outcomes.\n Courier Health is on a mission to solve one of the biggest and most meaningful opportunities in healthcare: reinvent how people living with chronic and rare diseases are supported.\n We are building the future of patient engagement for life sciences companies. Our software is leveraged by biopharma companies to support patients in their complex journey from diagnosis to initiating and remaining on therapy to achieve optimal health outcomes.\n We are looking for talented individuals who are motivated by the opportunity to have an outsized impact on not just their company, but the healthcare industry at large.\n What You’ll Do\n Lead the design and build of our agent harness, including the agent loop, tool interfaces, and state and context management\n Make agents durable through retries, timeouts and recovery, so one failed step doesn’t sink the whole task\n Build permissions, audit trails and human review into agents that handle patient data\n Create the evals and tracing that show whether a change helped, and set the bar it must clear to ship\n Own the harness in production, including on-call, and turn live failures into new evals\n Design for change, so adopting a new model is routine\n Work with Product, Design and Client Solutions to decide where agents help our users most\n Mentor engineers and set the patterns other teams use to build agents\n Qualifications\n Built an agent harness, runtime or orchestration layer that real users relied on, writing much of it yourself rather than only configuring a framework\n 10+ years of professional software engineering experience, mostly in backend or distributed systems including 2+ years building AI products in production\n BS or MS in computer science or a related field, or equivalent experience\n Hands-on experience with tool calling, context management and failure recovery in LLM systems\n Experience using evals to make decisions about agent quality\n Strong skills in a modern language such as TypeScript or Python, and experience running production systems on AWS\n Technical leadership: you have set direction on an ambiguous problem and brought other engineers with you\n Preference for simple approaches to complex problems\n Motivated by improving healthcare through technology\n Bonus Points\n Experience with Braintrust, or a similar platform for evals and tracing\n Experience with Amazon Bedrock AgentCore, or a similar platform for running agents in production\n Experience building software in a regulated environment, such as healthcare (HIPAA, SOC 2)\n Experience with Node.js, GraphQL, PostgreSQL or serverless AWS\n Experience with multi-agent systems or Model Context Protocol (MCP) servers\n Experience with event buses such as Amazon EventBridge\n Experience at early stage software companies\n Benefits\n 100% paid employee health options (medical, dental and vision)\n 401(k) with employer match\n Unlimited vacation\n Commuter benefits\n Paid parental leave\n Catered lunch on Fridays\n Wellness stipend\n The annual salary range for the target level for this role is &nbsp; $200,000-$230,0",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "8e397344fb",
+   "rating": "Stretch",
+   "reason": "He has built production ML pipelines and uses AI-assisted development daily, but this job owns agent-harness internals and requires 10+ years of backend SWE, which he lacks.",
+   "gap": "10+ yrs backend/distributed SWE, on-call",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": true,
+   "exclude_reason": "pure SWE / agent-platform engineering",
+   "what": "Patient CRM for biopharma; data engineering openings seen (some possibly stale), but no DS or ML role."
+  }
+ }
+]
