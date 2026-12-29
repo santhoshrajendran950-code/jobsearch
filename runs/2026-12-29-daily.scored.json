@@ -1,0 +1,266 @@
+[
+ {
+  "id": "78d5970dfb",
+  "key": "Tatari|Lead Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001214002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Lead Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001214002",
+  "locations": [
+   "San Francisco, California, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:33:59-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine, we’ve been named Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We’re looking for a Lead Data Scientist to lead our work in measurement and attribution. Measurement is at the heart of what Tatari offers: our clients rely on us to tell them, accurately and defensibly, what their linear and streaming TV advertising actually drove. You will be the team’s go-to expert on how our attribution and lift methodologies work, from how web and app events are linked to households to how TV and streaming impressions are attributed and baselined, and you will be trusted to evolve them. This role collaborates closely with our engineering, product, and client-facing teams to produce production-quality, scalable, automated solutions, with the ultimate goal of helping Tatari redefine marketing analytics for TV and streaming video media buying.\n Responsibilities \n Own the methodology behind Tatari’s linear TV and CTV measurement, including attribution, incrementality, baselining of web and app traffic, and setting the technical direction.\n Construct algorithms to accurately measure baseline traffic and campaign lift, and investigate new methodologies to improve them, including new identity signals (e.g., device graphs, household matching) that expand what we can measure.\n Partner with engineering on the design, validation, and monitoring of production measurement pipelines, including impact-testing methodology changes before they reach clients.\n Be the senior point of escalation for measurement questions from account, solutions, and client teams, and explaining methodology clearly to technical and non-technical audiences.\n Mentor other data scientists and build the team’s shared understanding of our measurement systems through documentation, reviews, and knowledge sharing.\n Qualifications \n Master’s or PhD in a technical field (e.g., Computer Science, Mathematics, Physics, Data Science, etc.)\n 7+ years experience as a Data Scientist in a technology environment, including significant experience in measurement, experimentation, or causal inference.\n Solid grounding in statistics, probability",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "78d5970dfb",
+   "rating": "Good",
+   "reason": "Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks.",
+   "gap": "requires MS/PhD; 7+ yrs; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ },
+ {
+  "id": "fb25ef8e5b",
+  "key": "Tatari|Lead Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001213002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Lead Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001213002",
+  "locations": [
+   "New York, New York, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:33:57-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine, we’ve been named Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We’re looking for a Lead Data Scientist to lead our work in measurement and attribution. Measurement is at the heart of what Tatari offers: our clients rely on us to tell them, accurately and defensibly, what their linear and streaming TV advertising actually drove. You will be the team’s go-to expert on how our attribution and lift methodologies work, from how web and app events are linked to households to how TV and streaming impressions are attributed and baselined, and you will be trusted to evolve them. This role collaborates closely with our engineering, product, and client-facing teams to produce production-quality, scalable, automated solutions, with the ultimate goal of helping Tatari redefine marketing analytics for TV and streaming video media buying.\n Responsibilities \n Own the methodology behind Tatari’s linear TV and CTV measurement, including attribution, incrementality, baselining of web and app traffic, and setting the technical direction.\n Construct algorithms to accurately measure baseline traffic and campaign lift, and investigate new methodologies to improve them, including new identity signals (e.g., device graphs, household matching) that expand what we can measure.\n Partner with engineering on the design, validation, and monitoring of production measurement pipelines, including impact-testing methodology changes before they reach clients.\n Be the senior point of escalation for measurement questions from account, solutions, and client teams, and explaining methodology clearly to technical and non-technical audiences.\n Mentor other data scientists and build the team’s shared understanding of our measurement systems through documentation, reviews, and knowledge sharing.\n Qualifications \n Master’s or PhD in a technical field (e.g., Computer Science, Mathematics, Physics, Data Science, etc.)\n 7+ years experience as a Data Scientist in a technology environment, including significant experience in measurement, experimentation, or causal inference.\n Solid grounding in statistics, probability",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "fb25ef8e5b",
+   "rating": "Good",
+   "reason": "Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks.",
+   "gap": "requires MS/PhD; 7+ yrs; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ },
+ {
+  "id": "c8a04a42ea",
+  "key": "Tatari|Lead Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001212002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Lead Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001212002",
+  "locations": [
+   "Los Angeles, California, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:33:55-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine, we’ve been named Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We’re looking for a Lead Data Scientist to lead our work in measurement and attribution. Measurement is at the heart of what Tatari offers: our clients rely on us to tell them, accurately and defensibly, what their linear and streaming TV advertising actually drove. You will be the team’s go-to expert on how our attribution and lift methodologies work, from how web and app events are linked to households to how TV and streaming impressions are attributed and baselined, and you will be trusted to evolve them. This role collaborates closely with our engineering, product, and client-facing teams to produce production-quality, scalable, automated solutions, with the ultimate goal of helping Tatari redefine marketing analytics for TV and streaming video media buying.\n Responsibilities \n Own the methodology behind Tatari’s linear TV and CTV measurement, including attribution, incrementality, baselining of web and app traffic, and setting the technical direction.\n Construct algorithms to accurately measure baseline traffic and campaign lift, and investigate new methodologies to improve them, including new identity signals (e.g., device graphs, household matching) that expand what we can measure.\n Partner with engineering on the design, validation, and monitoring of production measurement pipelines, including impact-testing methodology changes before they reach clients.\n Be the senior point of escalation for measurement questions from account, solutions, and client teams, and explaining methodology clearly to technical and non-technical audiences.\n Mentor other data scientists and build the team’s shared understanding of our measurement systems through documentation, reviews, and knowledge sharing.\n Qualifications \n Master’s or PhD in a technical field (e.g., Computer Science, Mathematics, Physics, Data Science, etc.)\n 7+ years experience as a Data Scientist in a technology environment, including significant experience in measurement, experimentation, or causal inference.\n Solid grounding in statistics, probability",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "c8a04a42ea",
+   "rating": "Good",
+   "reason": "Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks.",
+   "gap": "requires MS/PhD; 7+ yrs; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ },
+ {
+  "id": "8eab410808",
+  "key": "Tatari|Senior Research Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001173002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Senior Research Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001173002",
+  "locations": [
+   "San Francisco, California, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:25:03-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine has named us a Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We're looking for a Senior Research Data Scientist to join our Data Science team! In this role, you'll innovate and build the models and algorithms at the core of how Tatari plans, buys and measures linear and streaming TV advertising. You'll take ambiguous business problems, turn them into well-scoped plans, and drive them end to end, from first idea to production, in close partnership with engineering, product and business teams.\n Responsibilities \n Own data science projects end to end: frame the problem, weigh approaches and trade-offs, build and validate the solution, ship it with engineering, and monitor it in production.\n Design, build and improve the machine learning, statistical and optimization models that power our products and business decisions.\n Design and analyze experiments, define success metrics, and build ongoing model monitoring so we know our models keep working.\n Bring options with clear pros and cons to the table when decisions need to be made.\n Align stakeholders who have competing priorities on an approach, and drive it to a decision and to delivery.\n Communicate results and recommendations clearly, in writing and in person, to technical and non-technical audiences.\n Raise the team's technical bar: review others' work, mentor teammates, and contribute to shared libraries and standards.\n Qualifications \n A Master's degree in a technical field (e.g., Computer Science, Statistics, Mathematics, Physics, Operations Research).\n 5+ years building machine learning or statistical models in industry or research (graduate research counts).\n Advanced Python (pandas, scikit-learn or similar), SQL and Spark/PySpark. You write production-quality, tested code, speak engineers' language, and can review their code and designs critically.\n Deep theoretical and practical command of machine learning, statistics and probability. You can explain why a method works, when it breaks, and when a simpler approach is the better call.\n Hands-on experience with optimization problems, such as resource or budget alloca",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "8eab410808",
+   "rating": "Good",
+   "reason": "End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work.",
+   "gap": "requires MS; Spark; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ },
+ {
+  "id": "4c13ca6f96",
+  "key": "Tatari|Senior Research Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001172002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Senior Research Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001172002",
+  "locations": [
+   "New York, New York, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:25:01-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine has named us a Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We're looking for a Senior Research Data Scientist to join our Data Science team! In this role, you'll innovate and build the models and algorithms at the core of how Tatari plans, buys and measures linear and streaming TV advertising. You'll take ambiguous business problems, turn them into well-scoped plans, and drive them end to end, from first idea to production, in close partnership with engineering, product and business teams.\n Responsibilities \n Own data science projects end to end: frame the problem, weigh approaches and trade-offs, build and validate the solution, ship it with engineering, and monitor it in production.\n Design, build and improve the machine learning, statistical and optimization models that power our products and business decisions.\n Design and analyze experiments, define success metrics, and build ongoing model monitoring so we know our models keep working.\n Bring options with clear pros and cons to the table when decisions need to be made.\n Align stakeholders who have competing priorities on an approach, and drive it to a decision and to delivery.\n Communicate results and recommendations clearly, in writing and in person, to technical and non-technical audiences.\n Raise the team's technical bar: review others' work, mentor teammates, and contribute to shared libraries and standards.\n Qualifications \n A Master's degree in a technical field (e.g., Computer Science, Statistics, Mathematics, Physics, Operations Research).\n 5+ years building machine learning or statistical models in industry or research (graduate research counts).\n Advanced Python (pandas, scikit-learn or similar), SQL and Spark/PySpark. You write production-quality, tested code, speak engineers' language, and can review their code and designs critically.\n Deep theoretical and practical command of machine learning, statistics and probability. You can explain why a method works, when it breaks, and when a simpler approach is the better call.\n Hands-on experience with optimization problems, such as resource or budget alloca",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "4c13ca6f96",
+   "rating": "Good",
+   "reason": "End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work.",
+   "gap": "requires MS; Spark; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ },
+ {
+  "id": "419c06ca69",
+  "key": "Tatari|Senior Research Data Scientist|https://job-boards.greenhouse.io/tatari/jobs/9001171002",
+  "track": "ds",
+  "company": "Tatari",
+  "company_meta": {
+   "stage": "Series D",
+   "raised": "unverified",
+   "investors": [
+    "Silver Lake Waterman",
+    "Industry Ventures"
+   ],
+   "what": "Data-driven TV/CTV advertising measurement; NYC office",
+   "verified": false,
+   "hq": "San Francisco, CA"
+  },
+  "vc_rank": 4,
+  "title": "Senior Research Data Scientist",
+  "url": "https://job-boards.greenhouse.io/tatari/jobs/9001171002",
+  "locations": [
+   "Los Angeles, California, United States",
+   "Los Angeles",
+   "New York",
+   "San Francisco"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-28T18:24:59-05:00",
+  "salary": "$200K–$240K",
+  "department": "Data Science",
+  "degree_mention": true,
+  "description": "Tatari is on a mission to revolutionize TV advertising. Founded in 2016 to transform the antiquated world of TV advertising through the intelligent application of AI and machine learning, Tatari helps some of the world’s fastest growing brands, including Chime, Calm, Tecovas, Manscaped, Saatva, and Liquid I.V., reach their customers with linear and streaming TV ads.\n From engineers and data scientists to product managers and media experts, our team works as one to turn TV advertising into an automated, digital-like experience, so businesses of any size can advertise on TV. Led by an executive team of former founders and senior leaders from Shazam, TrueCar, AdapTV, LiveRail, Amazon, Google, Meta, Microsoft, and Yahoo. Inc. Magazine has named us a Best Workplace three years in a row.\n The advertising industry has also taken notice. Tatari was named Ad Tech Innovation of the Year at the 2026 Convergent TV Awards and Best CTV AdTech Platform in the 8th annual MarTech Breakthrough Awards, and has earned honors from Digiday ( Best Connected TV Platform ), AdExchanger ( Most Innovative TV Advertising Technology ), and Business Insider ( Hottest AdTech Companies ). The people behind that work are recognized too: in 2026, members of our media team were honored on AdExchanger’s Top Women in Media &amp; Ad Tech List and Ad Age’s Media Buying Power List. If you are ready to do your best work and have it recognized, we would love to meet you.\n We're looking for a Senior Research Data Scientist to join our Data Science team! In this role, you'll innovate and build the models and algorithms at the core of how Tatari plans, buys and measures linear and streaming TV advertising. You'll take ambiguous business problems, turn them into well-scoped plans, and drive them end to end, from first idea to production, in close partnership with engineering, product and business teams.\n Responsibilities \n Own data science projects end to end: frame the problem, weigh approaches and trade-offs, build and validate the solution, ship it with engineering, and monitor it in production.\n Design, build and improve the machine learning, statistical and optimization models that power our products and business decisions.\n Design and analyze experiments, define success metrics, and build ongoing model monitoring so we know our models keep working.\n Bring options with clear pros and cons to the table when decisions need to be made.\n Align stakeholders who have competing priorities on an approach, and drive it to a decision and to delivery.\n Communicate results and recommendations clearly, in writing and in person, to technical and non-technical audiences.\n Raise the team's technical bar: review others' work, mentor teammates, and contribute to shared libraries and standards.\n Qualifications \n A Master's degree in a technical field (e.g., Computer Science, Statistics, Mathematics, Physics, Operations Research).\n 5+ years building machine learning or statistical models in industry or research (graduate research counts).\n Advanced Python (pandas, scikit-learn or similar), SQL and Spark/PySpark. You write production-quality, tested code, speak engineers' language, and can review their code and designs critically.\n Deep theoretical and practical command of machine learning, statistics and probability. You can explain why a method works, when it breaks, and when a simpler approach is the better call.\n Hands-on experience with optimization problems, such as resource or budget alloca",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "419c06ca69",
+   "rating": "Good",
+   "reason": "End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work.",
+   "gap": "requires MS; Spark; B2B adtech",
+   "office": "",
+   "nyc_ok": true,
+   "exclude": false,
+   "exclude_reason": "",
+   "what": "Data-driven TV/CTV advertising measurement; NYC office"
+  }
+ }
+]

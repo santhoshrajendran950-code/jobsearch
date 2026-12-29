@@ -4,6 +4,17 @@ Every morning `jobsearch.py --daily` adds a section here with the data-science /
 
 <!-- sections below are prepended by jobsearch.py; newest first -->
 
+## Tue Dec 29, 2026 — 6 new roles (0 strong · 6 good · 0 stretch)
+
+| # | Fit | Role | Company | Stage | NYC office | Posted | Salary | Why |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Good | [Lead Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001214002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks. **Gap:** requires MS/PhD; 7+ yrs; B2B adtech |
+| 2 | Good | [Lead Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001213002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks. **Gap:** requires MS/PhD; 7+ yrs; B2B adtech |
+| 3 | Good | [Lead Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001212002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | Owning TV/CTV attribution, incrementality and lift methodology overlaps directly with his DiD, synthetic control and marketing-incrementality measurement work at PrizePicks. **Gap:** requires MS/PhD; 7+ yrs; B2B adtech |
+| 4 | Good | [Senior Research Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001173002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work. **Gap:** requires MS; Spark; B2B adtech |
+| 5 | Good | [Senior Research Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001172002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work. **Gap:** requires MS; Spark; B2B adtech |
+| 6 | Good | [Senior Research Data Scientist](https://job-boards.greenhouse.io/tatari/jobs/9001171002) | Tatari<br><sub>Data-driven TV/CTV advertising measurement; NYC office</sub> | Series D<br><sub>Silver Lake Waterman, Industry Ventures · funding unverified</sub> |  | Dec 28 | $200K–$240K | End-to-end production ML, experimentation and budget-allocation optimization for ad buying match his production pipelines, A/B testing and dynamic marketing budget allocation work. **Gap:** requires MS; Spark; B2B adtech |
+
 ## Mon Dec 21, 2026 — no new roles
 
 ## Fri Dec 18, 2026 — 1 new role (0 strong · 1 good · 0 stretch)
