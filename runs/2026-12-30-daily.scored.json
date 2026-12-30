@@ -1,0 +1,45 @@
+[
+ {
+  "id": "1b3b527c5e",
+  "key": "AlphaSense|AI Deployment Lead, Investment Banking|https://job-boards.greenhouse.io/alphasense/jobs/9002817002",
+  "track": "ai",
+  "company": "AlphaSense",
+  "company_meta": {
+   "stage": "Growth",
+   "raised": "$1B+",
+   "investors": [
+    "Vitruvian Partners",
+    "J.P. Morgan Asset Management",
+    "D.E. Shaw Ventures"
+   ],
+   "what": "AI market-intelligence and search platform (pre-IPO)",
+   "verified": true,
+   "hq": "New York, NY"
+  },
+  "vc_rank": 4,
+  "title": "AI Deployment Lead, Investment Banking",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/9002817002",
+  "locations": [
+   "New York, New York, United States",
+   "Remote - United States"
+  ],
+  "workplace": "",
+  "posted_at": "2026-12-29T14:21:43-05:00",
+  "salary": null,
+  "department": "Engineering",
+  "degree_mention": false,
+  "description": "About AlphaSense:&nbsp; \n AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit www.alpha-sense.com . Come join us. \n About the Team: \n AlphaSense’s Product team stands at the forefront of innovation, developing AI-powered solutions that enable professionals to make smarter, faster, and more informed decisions. Our team, a diverse and global collective of operators, craftspeople, innovators, and visionaries, shares a passion for solving complex problems and delivering exceptional user experiences. Within Product, the SuperAnalyst team builds agentic finance capabilities, and our Forward Deployed team is how they reach customers—ex-practitioners who embed with priority accounts as trusted partners, calibrate skills to each firm’s methodology, and drive hands-on adoption. If you’re passionate about creating industry-leading AI applications that shape the future of finance, we’d love to meet you.\n About the Role: \n As an AI Deployment Lead, you are AlphaSense’s industry professional defining and driving product roadmap by working directly with marquee financial services clients. You have front-office finance experience, intuition for how to use AI in your workflows, and interest in blending product development and forward deployed adoption of AI.\n You’ll work cross-functionally across Product and GTM, leading AlphaSense’s effort to reinvent the workflows of investment banks into agentic capabilities and applications on top of our platform. This means scoping core client processes &amp; work product, building trusted client relationships, designing new AI use cases, and driving adoption. In marquee engagements, you drive towards the goal of having SuperAnalyst “fully deployed” for each bank by making SuperAnalyst core to how their teams research, pitch, model, and execute.\n &nbsp;\n What You’ll Do: \n Be the trusted expert in the room: Lead forward-deployed client engagements to build bespoke AI applications and fine-tune our product for specific workflows and outcomes. Lead GTM demos that show clients what SuperAnalyst does for their real work (company research, financial modeling, valuation, and deliverables).\n Build the relationships that drive partnership and product adoption: As the domain voice in the earliest conversations, anticipate how bankers think and build the trusted, consultative relationships that establish AlphaSense’s credibility and carry an evaluation toward a decision.\n Own the proof-of-value: Scope evaluations that feel bespoke to each bank, build and calibrate custom skills to their coverage groups, product areas, and deal workflows. Set success criteria with the prospect up front, tie them to the outcomes leade",
+  "already_in_pipeline": false,
+  "score": {
+   "id": "1b3b527c5e",
+   "rating": "Stretch",
+   "reason": "The forward-deployed AI work fits his customer-facing data and Python skills, but the role needs a front-office investment banking practitioner, which he has never been.",
+   "gap": "requires front-office IB experience",
+   "office": "NYC or Remote US",
+   "nyc_ok": true,
+   "exclude": true,
+   "exclude_reason": "requires prior investment banking career",
+   "what": "AI market-intelligence and search platform (pre-IPO)"
+  }
+ }
+]
